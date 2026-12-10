@@ -1,0 +1,219 @@
+
+=== BRCA2: balanced accuracy at 20% / 50% / 100% coverage (confident calls first) ===
+coverage                                       0.2    0.5    1.0
+config                                                          
+A_clinvar_other_genes/independent/lgbm       0.721  0.713  0.666
+A_clinvar_other_genes/independent/lr         0.701  0.686  0.660
+A_clinvar_other_genes/independent_noaf/lgbm  0.500  0.760  0.703
+A_clinvar_other_genes/independent_noaf/lr    0.535  0.795  0.715
+A_clinvar_other_genes/predictors/lgbm        0.836  0.797  0.714
+A_clinvar_other_genes/predictors/lr          0.825  0.781  0.714
+B_plus_brca1_sge/independent/lgbm            0.637  0.809  0.716
+B_plus_brca1_sge/independent/lr              0.827  0.795  0.719
+B_plus_brca1_sge/independent_noaf/lgbm       0.500  0.717  0.720
+B_plus_brca1_sge/independent_noaf/lr         0.674  0.774  0.726
+B_plus_brca1_sge/predictors/lgbm             0.849  0.833  0.757
+B_plus_brca1_sge/predictors/lr               0.592  0.820  0.773
+C_clinvar_incl_brca2/independent/lgbm        0.821  0.740  0.640
+C_clinvar_incl_brca2/independent/lr          0.774  0.695  0.641
+C_clinvar_incl_brca2/independent_noaf/lgbm   0.742  0.788  0.697
+C_clinvar_incl_brca2/independent_noaf/lr     0.521  0.798  0.707
+C_clinvar_incl_brca2/predictors/lgbm         0.859  0.794  0.716
+C_clinvar_incl_brca2/predictors/lr           0.842  0.780  0.719
+reference/-/-AlphaMissense                   0.769  0.847  0.764
+reference/-/-REVEL                           0.781  0.749  0.678
+
+=== BRCA2: predicted vs observed LOF rate by confidence third (lgbm, independent) ===
+               scheme                 side                   bin   n  mean_pred_prob  observed_lof_rate
+A_clinvar_other_genes predicted pathogenic least confident third 834           0.707              0.092
+A_clinvar_other_genes predicted pathogenic          middle third 834           0.933              0.199
+A_clinvar_other_genes predicted pathogenic  most confident third 834           0.983              0.327
+A_clinvar_other_genes     predicted benign least confident third 663           0.336              0.078
+A_clinvar_other_genes     predicted benign          middle third 662           0.092              0.032
+A_clinvar_other_genes     predicted benign  most confident third 663           0.020              0.033
+     B_plus_brca1_sge predicted pathogenic least confident third 506           0.616              0.152
+     B_plus_brca1_sge predicted pathogenic          middle third 505           0.817              0.257
+     B_plus_brca1_sge predicted pathogenic  most confident third 505           0.901              0.450
+     B_plus_brca1_sge     predicted benign least confident third 992           0.309              0.082
+     B_plus_brca1_sge     predicted benign          middle third 991           0.117              0.060
+     B_plus_brca1_sge     predicted benign  most confident third 991           0.044              0.037
+ C_clinvar_incl_brca2 predicted pathogenic least confident third 974           0.700              0.081
+ C_clinvar_incl_brca2 predicted pathogenic          middle third 973           0.923              0.150
+ C_clinvar_incl_brca2 predicted pathogenic  most confident third 973           0.988              0.329
+ C_clinvar_incl_brca2     predicted benign least confident third 524           0.181              0.061
+ C_clinvar_incl_brca2     predicted benign          middle third 523           0.013              0.033
+ C_clinvar_incl_brca2     predicted benign  most confident third 523           0.002              0.033
+
+=== BRCA2: fraction of retained variants called pathogenic, and PPV / NPV (lgbm, independent); 0 or 1 means the retained set is one-sided and balanced accuracy is fixed at 0.5 ===
+               scheme  coverage  frac_called_pathogenic   ppv   npv  balanced_accuracy
+A_clinvar_other_genes       0.2                   0.584 0.340 0.965              0.721
+A_clinvar_other_genes       0.5                   0.587 0.291 0.971              0.713
+A_clinvar_other_genes       1.0                   0.557 0.206 0.952              0.666
+     B_plus_brca1_sge       0.2                   0.024 0.545 0.966              0.637
+     B_plus_brca1_sge       0.5                   0.235 0.443 0.959              0.809
+     B_plus_brca1_sge       1.0                   0.338 0.286 0.940              0.716
+ C_clinvar_incl_brca2       0.2                   0.301 0.393 0.971              0.821
+ C_clinvar_incl_brca2       0.5                   0.511 0.313 0.966              0.740
+ C_clinvar_incl_brca2       1.0                   0.650 0.187 0.958              0.640
+
+=== BRCA2: predicted vs observed LOF rate by confidence third (lgbm, predictors) ===
+               scheme                 side                   bin    n  mean_pred_prob  observed_lof_rate
+A_clinvar_other_genes predicted pathogenic least confident third  693           0.645              0.088
+A_clinvar_other_genes predicted pathogenic          middle third  692           0.879              0.149
+A_clinvar_other_genes predicted pathogenic  most confident third  693           0.982              0.498
+A_clinvar_other_genes     predicted benign least confident third  804           0.318              0.055
+A_clinvar_other_genes     predicted benign          middle third  804           0.090              0.035
+A_clinvar_other_genes     predicted benign  most confident third  804           0.019              0.037
+     B_plus_brca1_sge predicted pathogenic least confident third  384           0.620              0.164
+     B_plus_brca1_sge predicted pathogenic          middle third  383           0.813              0.292
+     B_plus_brca1_sge predicted pathogenic  most confident third  383           0.941              0.661
+     B_plus_brca1_sge     predicted benign least confident third 1114           0.203              0.086
+     B_plus_brca1_sge     predicted benign          middle third 1113           0.050              0.049
+     B_plus_brca1_sge     predicted benign  most confident third 1113           0.023              0.029
+ C_clinvar_incl_brca2 predicted pathogenic least confident third  734           0.681              0.083
+ C_clinvar_incl_brca2 predicted pathogenic          middle third  733           0.906              0.147
+ C_clinvar_incl_brca2 predicted pathogenic  most confident third  733           0.988              0.488
+ C_clinvar_incl_brca2     predicted benign least confident third  764           0.271              0.042
+ C_clinvar_incl_brca2     predicted benign          middle third  763           0.048              0.033
+ C_clinvar_incl_brca2     predicted benign  most confident third  763           0.008              0.035
+
+=== BRCA2: fraction of retained variants called pathogenic, and PPV / NPV (lgbm, predictors); 0 or 1 means the retained set is one-sided and balanced accuracy is fixed at 0.5 ===
+               scheme  coverage  frac_called_pathogenic   ppv   npv  balanced_accuracy
+A_clinvar_other_genes       0.2                   0.473 0.602 0.966              0.836
+A_clinvar_other_genes       0.5                   0.421 0.420 0.965              0.797
+A_clinvar_other_genes       1.0                   0.463 0.245 0.958              0.714
+     B_plus_brca1_sge       0.2                   0.068 0.934 0.971              0.849
+     B_plus_brca1_sge       0.5                   0.097 0.771 0.963              0.833
+     B_plus_brca1_sge       1.0                   0.256 0.372 0.945              0.757
+ C_clinvar_incl_brca2       0.2                   0.444 0.657 0.966              0.859
+ C_clinvar_incl_brca2       0.5                   0.423 0.423 0.963              0.794
+ C_clinvar_incl_brca2       1.0                   0.490 0.240 0.963              0.716
+
+=== BRCA2: reference scores, fraction called pathogenic / PPV / NPV ===
+    reference  coverage  frac_called_pathogenic   ppv   npv  balanced_accuracy
+AlphaMissense       0.2                   0.617 0.551 0.968              0.769
+AlphaMissense       0.5                   0.295 0.520 0.966              0.847
+AlphaMissense       1.0                   0.282 0.356 0.950              0.764
+        REVEL       0.2                   0.570 0.529 0.966              0.781
+        REVEL       0.5                   0.526 0.364 0.965              0.749
+        REVEL       1.0                   0.549 0.212 0.957              0.678
+
+=== BRCA1: balanced accuracy at 20% / 50% / 100% coverage (confident calls first) ===
+coverage                                       0.2    0.5    1.0
+config                                                          
+A_clinvar_other_genes/independent/lgbm       0.898  0.780  0.689
+A_clinvar_other_genes/independent/lr         0.882  0.770  0.700
+A_clinvar_other_genes/independent_noaf/lgbm  0.534  0.840  0.747
+A_clinvar_other_genes/independent_noaf/lr    0.664  0.852  0.765
+A_clinvar_other_genes/predictors/lgbm        0.707  0.796  0.766
+A_clinvar_other_genes/predictors/lr          0.801  0.763  0.713
+B_plus_brca2_sge/independent/lgbm            0.500  0.500  0.576
+B_plus_brca2_sge/independent/lr              0.500  0.500  0.578
+B_plus_brca2_sge/independent_noaf/lgbm       0.500  0.500  0.544
+B_plus_brca2_sge/independent_noaf/lr         0.500  0.500  0.570
+B_plus_brca2_sge/predictors/lgbm             0.500  0.500  0.827
+B_plus_brca2_sge/predictors/lr               0.500  0.657  0.825
+C_clinvar_incl_brca1/independent/lgbm        0.800  0.763  0.687
+C_clinvar_incl_brca1/independent/lr          0.861  0.771  0.695
+C_clinvar_incl_brca1/independent_noaf/lgbm   0.596  0.853  0.752
+C_clinvar_incl_brca1/independent_noaf/lr     0.500  0.863  0.776
+C_clinvar_incl_brca1/predictors/lgbm         0.779  0.806  0.761
+C_clinvar_incl_brca1/predictors/lr           0.784  0.762  0.712
+D_brca2_sge_only/independent/lgbm            0.500  0.500  0.500
+D_brca2_sge_only/independent/lr              0.500  0.500  0.502
+D_brca2_sge_only/independent_noaf/lgbm       0.500  0.500  0.500
+D_brca2_sge_only/independent_noaf/lr         0.500  0.500  0.502
+D_brca2_sge_only/predictors/lgbm             0.500  0.500  0.748
+D_brca2_sge_only/predictors/lr               0.500  0.500  0.646
+reference/-/-AlphaMissense                   0.500  0.849  0.821
+reference/-/-REVEL                           0.500  0.517  0.586
+
+=== BRCA1: predicted vs observed LOF rate by confidence third (lgbm, independent) ===
+               scheme                 side                   bin   n  mean_pred_prob  observed_lof_rate
+A_clinvar_other_genes predicted pathogenic least confident third 402           0.650              0.139
+A_clinvar_other_genes predicted pathogenic          middle third 401           0.871              0.299
+A_clinvar_other_genes predicted pathogenic  most confident third 401           0.967              0.571
+A_clinvar_other_genes     predicted benign least confident third 238           0.282              0.071
+A_clinvar_other_genes     predicted benign          middle third 237           0.069              0.080
+A_clinvar_other_genes     predicted benign  most confident third 238           0.025              0.000
+     B_plus_brca2_sge predicted pathogenic least confident third  33           0.516              0.697
+     B_plus_brca2_sge predicted pathogenic          middle third  32           0.551              0.781
+     B_plus_brca2_sge predicted pathogenic  most confident third  33           0.611              0.788
+     B_plus_brca2_sge     predicted benign least confident third 607           0.282              0.442
+     B_plus_brca2_sge     predicted benign          middle third 606           0.096              0.129
+     B_plus_brca2_sge     predicted benign  most confident third 606           0.030              0.035
+ C_clinvar_incl_brca1 predicted pathogenic least confident third 414           0.678              0.121
+ C_clinvar_incl_brca1 predicted pathogenic          middle third 414           0.905              0.314
+ C_clinvar_incl_brca1 predicted pathogenic  most confident third 414           0.978              0.563
+ C_clinvar_incl_brca1     predicted benign least confident third 225           0.343              0.049
+ C_clinvar_incl_brca1     predicted benign          middle third 225           0.076              0.067
+ C_clinvar_incl_brca1     predicted benign  most confident third 225           0.021              0.009
+     D_brca2_sge_only     predicted benign least confident third 639           0.149              0.507
+     D_brca2_sge_only     predicted benign          middle third 640           0.065              0.144
+     D_brca2_sge_only     predicted benign  most confident third 638           0.027              0.039
+
+=== BRCA1: fraction of retained variants called pathogenic, and PPV / NPV (lgbm, independent); 0 or 1 means the retained set is one-sided and balanced accuracy is fixed at 0.5 ===
+               scheme  coverage  frac_called_pathogenic   ppv   npv  balanced_accuracy
+A_clinvar_other_genes       0.2                   0.402 0.617 1.000              0.898
+A_clinvar_other_genes       0.5                   0.577 0.514 0.975              0.780
+A_clinvar_other_genes       1.0                   0.628 0.336 0.950              0.689
+     B_plus_brca2_sge       0.2                   0.000   NaN 0.974              0.500
+     B_plus_brca2_sge       0.5                   0.000   NaN 0.941              0.500
+     B_plus_brca2_sge       1.0                   0.051 0.755 0.798              0.576
+ C_clinvar_incl_brca1       0.2                   0.627 0.617 0.993              0.800
+ C_clinvar_incl_brca1       0.5                   0.616 0.514 0.976              0.763
+ C_clinvar_incl_brca1       1.0                   0.648 0.333 0.959              0.687
+     D_brca2_sge_only       0.2                   0.000   NaN 0.977              0.500
+     D_brca2_sge_only       0.5                   0.000   NaN 0.943              0.500
+     D_brca2_sge_only       1.0                   0.000   NaN 0.770              0.500
+
+=== BRCA1: predicted vs observed LOF rate by confidence third (lgbm, predictors) ===
+               scheme                 side                   bin   n  mean_pred_prob  observed_lof_rate
+A_clinvar_other_genes predicted pathogenic least confident third 342           0.726              0.114
+A_clinvar_other_genes predicted pathogenic          middle third 341           0.950              0.349
+A_clinvar_other_genes predicted pathogenic  most confident third 341           0.987              0.757
+A_clinvar_other_genes     predicted benign least confident third 298           0.343              0.037
+A_clinvar_other_genes     predicted benign          middle third 297           0.111              0.040
+A_clinvar_other_genes     predicted benign  most confident third 298           0.030              0.007
+     B_plus_brca2_sge predicted pathogenic least confident third 149           0.587              0.443
+     B_plus_brca2_sge predicted pathogenic          middle third 149           0.748              0.785
+     B_plus_brca2_sge predicted pathogenic  most confident third 149           0.828              0.953
+     B_plus_brca2_sge     predicted benign least confident third 490           0.216              0.186
+     B_plus_brca2_sge     predicted benign          middle third 490           0.046              0.031
+     B_plus_brca2_sge     predicted benign  most confident third 490           0.019              0.020
+ C_clinvar_incl_brca1 predicted pathogenic least confident third 359           0.733              0.100
+ C_clinvar_incl_brca1 predicted pathogenic          middle third 359           0.956              0.331
+ C_clinvar_incl_brca1 predicted pathogenic  most confident third 359           0.991              0.752
+ C_clinvar_incl_brca1     predicted benign least confident third 281           0.304              0.021
+ C_clinvar_incl_brca1     predicted benign          middle third 279           0.066              0.018
+ C_clinvar_incl_brca1     predicted benign  most confident third 280           0.018              0.018
+     D_brca2_sge_only predicted pathogenic least confident third  87           0.545              0.770
+     D_brca2_sge_only predicted pathogenic          middle third  86           0.613              0.895
+     D_brca2_sge_only predicted pathogenic  most confident third  87           0.660              0.966
+     D_brca2_sge_only     predicted benign least confident third 553           0.234              0.322
+     D_brca2_sge_only     predicted benign          middle third 552           0.047              0.043
+     D_brca2_sge_only     predicted benign  most confident third 552           0.023              0.020
+
+=== BRCA1: fraction of retained variants called pathogenic, and PPV / NPV (lgbm, predictors); 0 or 1 means the retained set is one-sided and balanced accuracy is fixed at 0.5 ===
+               scheme  coverage  frac_called_pathogenic   ppv   npv  balanced_accuracy
+A_clinvar_other_genes       0.2                   0.856 0.762 1.000              0.707
+A_clinvar_other_genes       0.5                   0.622 0.599 0.992              0.796
+A_clinvar_other_genes       1.0                   0.534 0.406 0.972              0.766
+     B_plus_brca2_sge       0.2                   0.000   NaN 0.974              0.500
+     B_plus_brca2_sge       0.5                   0.000   NaN 0.974              0.500
+     B_plus_brca2_sge       1.0                   0.233 0.727 0.921              0.827
+ C_clinvar_incl_brca1       0.2                   0.789 0.788 1.000              0.779
+ C_clinvar_incl_brca1       0.5                   0.609 0.621 0.987              0.806
+ C_clinvar_incl_brca1       1.0                   0.562 0.395 0.981              0.761
+     D_brca2_sge_only       0.2                   0.000   NaN 0.979              0.500
+     D_brca2_sge_only       0.5                   0.000   NaN 0.972              0.500
+     D_brca2_sge_only       1.0                   0.136 0.877 0.871              0.748
+
+=== BRCA1: reference scores, fraction called pathogenic / PPV / NPV ===
+    reference  coverage  frac_called_pathogenic   ppv   npv  balanced_accuracy
+AlphaMissense       0.2                   1.000 0.743   NaN              0.500
+AlphaMissense       0.5                   0.523 0.669 0.976              0.849
+AlphaMissense       1.0                   0.416 0.497 0.966              0.821
+        REVEL       0.2                   1.000 0.692   NaN              0.500
+        REVEL       0.5                   0.975 0.427 0.917              0.517
+        REVEL       1.0                   0.849 0.266 0.972              0.586

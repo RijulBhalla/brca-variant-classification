@@ -1,0 +1,172 @@
+BRCA2 A_clinvar_other_genes: 4490 variants, 4019 unique protein changes (471 extra nucleotide variants), 32 protein changes with conflicting labels
+BRCA2 B_plus_brca1_sge: 4490 variants, 4019 unique protein changes (471 extra nucleotide variants), 32 protein changes with conflicting labels
+BRCA1 A_clinvar_other_genes: 1917 variants, 1702 unique protein changes (215 extra nucleotide variants), 5 protein changes with conflicting labels
+BRCA1 B_plus_brca2_sge: 1917 variants, 1702 unique protein changes (215 extra nucleotide variants), 5 protein changes with conflicting labels
+
+=== BRCA2: by 100-residue region (lgbm, predictors) ===
+               scheme  bin   n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes 2400 141       0.014    NaN    NaN       NaN       NaN  48   2      0.359
+A_clinvar_other_genes 2500 616       0.143  0.801  0.477     0.855     0.594 198  17      0.439
+A_clinvar_other_genes 2600 646       0.265  0.788  0.568     0.814     0.638 297  12      0.680
+A_clinvar_other_genes 2700 631       0.203  0.850  0.606     0.878     0.681 203  11      0.506
+A_clinvar_other_genes 2800 627       0.085  0.824  0.364     0.831     0.422 236  10      0.448
+A_clinvar_other_genes 2900 638       0.060  0.580  0.107     0.595     0.151 240  17      0.420
+A_clinvar_other_genes 3000 624       0.106  0.877  0.629     0.858     0.585 185   9      0.390
+A_clinvar_other_genes 3100 567       0.115  0.753  0.484     0.768     0.527 162  24      0.365
+     B_plus_brca1_sge 2400 141       0.014    NaN    NaN       NaN       NaN  18   2      0.172
+     B_plus_brca1_sge 2500 616       0.143  0.826  0.538     0.855     0.594  87  30      0.246
+     B_plus_brca1_sge 2600 646       0.265  0.825  0.689     0.814     0.638 185  34      0.471
+     B_plus_brca1_sge 2700 631       0.203  0.876  0.727     0.878     0.681 107  25      0.326
+     B_plus_brca1_sge 2800 627       0.085  0.837  0.393     0.831     0.422 125  12      0.284
+     B_plus_brca1_sge 2900 638       0.060  0.565  0.151     0.595     0.151 122  23      0.243
+     B_plus_brca1_sge 3000 624       0.106  0.893  0.646     0.858     0.585  53  18      0.199
+     B_plus_brca1_sge 3100 567       0.115  0.774  0.524     0.768     0.527  25  39      0.135
+
+=== BRCA2: named domains (approximate boundaries) ===
+               scheme                         domain    n  prevalence  auroc  auprc  am_auroc  am_auprc   fp  fn  mean_pred
+A_clinvar_other_genes DNA-binding domain (2479-3190) 4490       0.136  0.816  0.482      0.83     0.524 1569 102      0.463
+     B_plus_brca1_sge DNA-binding domain (2479-3190) 4490       0.136  0.829  0.565      0.83     0.524  722 183      0.271
+
+=== BRCA2: by flag ===
+               scheme          flag    n  prevalence  auroc  auprc  am_auroc  am_auprc   fp  fn  mean_pred
+A_clinvar_other_genes from cysteine   76       0.053    NaN    NaN       NaN       NaN   41   0      0.615
+A_clinvar_other_genes  from glycine  159       0.289  0.833  0.576     0.906     0.804   76   0      0.769
+A_clinvar_other_genes         other 3907       0.123  0.807  0.465     0.815     0.477 1318  91      0.438
+A_clinvar_other_genes   to cysteine  125       0.144  0.849  0.588     0.829     0.497   56   2      0.561
+A_clinvar_other_genes    to proline  223       0.274  0.821  0.649     0.856     0.711   78   9      0.569
+     B_plus_brca1_sge from cysteine   76       0.053    NaN    NaN       NaN       NaN   29   2      0.371
+     B_plus_brca1_sge  from glycine  159       0.289  0.909  0.822     0.906     0.804   62   0      0.610
+     B_plus_brca1_sge         other 3907       0.123  0.817  0.525     0.815     0.477  565 164      0.246
+     B_plus_brca1_sge   to cysteine  125       0.144  0.868  0.706     0.829     0.497   19   4      0.305
+     B_plus_brca1_sge    to proline  223       0.274  0.831  0.698     0.856     0.711   47  13      0.420
+
+=== BRCA2: by alt_class ===
+               scheme alt_class    n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes aliphatic 1253       0.097  0.781  0.386     0.794     0.383 456  26      0.437
+A_clinvar_other_genes  aromatic  348       0.138  0.777  0.485     0.816     0.617 113  12      0.436
+A_clinvar_other_genes  cysteine  138       0.145  0.843  0.524     0.835     0.500  62   2      0.574
+A_clinvar_other_genes   glycine  248       0.133  0.851  0.472     0.874     0.600 131   2      0.624
+A_clinvar_other_genes  negative  437       0.174  0.856  0.668     0.857     0.723 111  14      0.399
+A_clinvar_other_genes     polar 1075       0.121  0.806  0.440     0.815     0.466 377  21      0.456
+A_clinvar_other_genes  positive  768       0.158  0.836  0.497     0.831     0.541 241  16      0.462
+A_clinvar_other_genes   proline  223       0.274  0.821  0.649     0.856     0.711  78   9      0.569
+     B_plus_brca1_sge aliphatic 1253       0.097  0.794  0.511     0.794     0.383 182  51      0.221
+     B_plus_brca1_sge  aromatic  348       0.138  0.795  0.480     0.816     0.617  37  25      0.203
+     B_plus_brca1_sge  cysteine  138       0.145  0.875  0.711     0.835     0.500  24   4      0.321
+     B_plus_brca1_sge   glycine  248       0.133  0.852  0.596     0.874     0.600  55   7      0.353
+     B_plus_brca1_sge  negative  437       0.174  0.870  0.727     0.857     0.723  46  17      0.265
+     B_plus_brca1_sge     polar 1075       0.121  0.812  0.508     0.815     0.466 194  38      0.267
+     B_plus_brca1_sge  positive  768       0.158  0.847  0.564     0.831     0.541 137  28      0.315
+     B_plus_brca1_sge   proline  223       0.274  0.831  0.698     0.856     0.711  47  13      0.420
+
+=== BRCA2: by change ===
+               scheme       change    n  prevalence  auroc  auprc  am_auroc  am_auprc   fp  fn  mean_pred
+A_clinvar_other_genes class change 3474       0.158  0.823  0.513     0.834     0.554 1355  70      0.521
+A_clinvar_other_genes   same class 1016       0.062  0.693  0.169     0.739     0.223  214  32      0.264
+     B_plus_brca1_sge class change 3474       0.158  0.834  0.596     0.834     0.554  656 142      0.314
+     B_plus_brca1_sge   same class 1016       0.062  0.720  0.253     0.739     0.223   66  41      0.125
+
+=== BRCA2: most confident errors ===
+test_gene                scheme          error     variant_key  pos ref_aa alt_aa     p    am  label
+    BRCA2 A_clinvar_other_genes false negative 13:32379506:A:C 2982    Lys    Gln 0.001 0.107      1
+    BRCA2 A_clinvar_other_genes false negative 13:32370456:C:T 2796    Pro    Ser 0.002 0.091      1
+    BRCA2 A_clinvar_other_genes false positive 13:32370956:T:C 2830    Trp    Arg 0.997 0.953      0
+    BRCA2 A_clinvar_other_genes false positive 13:32370956:T:A 2830    Trp    Arg 0.997 0.953      0
+    BRCA2 A_clinvar_other_genes false positive 13:32363480:G:T 2760    Gly    Cys 0.997 0.742      0
+    BRCA2 A_clinvar_other_genes false positive 13:32363240:G:T 2680    Asp    Tyr 0.997 0.702      0
+    BRCA2 A_clinvar_other_genes false positive 13:32363480:G:C 2760    Gly    Arg 0.996 0.931      0
+    BRCA2 A_clinvar_other_genes false positive 13:32370507:G:A 2813    Gly    Arg 0.996 0.837      0
+    BRCA2 A_clinvar_other_genes false positive 13:32363465:G:A 2755    Gly    Arg 0.996 0.800      0
+    BRCA2 A_clinvar_other_genes false positive 13:32363465:G:C 2755    Gly    Arg 0.996 0.800      0
+    BRCA2      B_plus_brca1_sge false negative 13:32379506:A:C 2982    Lys    Gln 0.012 0.107      1
+    BRCA2      B_plus_brca1_sge false negative 13:32363328:G:C 2709    Ser    Thr 0.013 0.074      1
+    BRCA2      B_plus_brca1_sge false negative 13:32363518:A:C 2772    Glu    Asp 0.014 0.070      1
+    BRCA2      B_plus_brca1_sge false negative 13:32394903:G:C 3157    Glu    Asp 0.015 0.104      1
+    BRCA2      B_plus_brca1_sge false negative 13:32363204:A:G 2668    Arg    Gly 0.016 0.144      1
+    BRCA2      B_plus_brca1_sge false negative 13:32363456:A:C 2752    Ile    Leu 0.016 0.106      1
+    BRCA2      B_plus_brca1_sge false negative 13:32357768:T:G 2548    His    Gln 0.016 0.118      1
+    BRCA2      B_plus_brca1_sge false negative 13:32357838:A:T 2572    Ser    Cys 0.016 0.064      1
+    BRCA2      B_plus_brca1_sge false negative 13:32396905:A:C 3170    Asp    Ala 0.018 0.104      1
+    BRCA2      B_plus_brca1_sge false negative 13:32394928:G:C 3166    Val    Leu 0.019 0.134      1
+
+=== BRCA1: by 100-residue region (lgbm, predictors) ===
+               scheme  bin   n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes    0 581       0.253  0.885  0.737     0.908     0.816 270   4      0.698
+A_clinvar_other_genes  100   4       0.000    NaN    NaN       NaN       NaN   0   0      0.028
+A_clinvar_other_genes 1600 412       0.182  0.889  0.702     0.876     0.739  75  13      0.379
+A_clinvar_other_genes 1700 593       0.268  0.931  0.805     0.941     0.826 198   1      0.612
+A_clinvar_other_genes 1800 327       0.183  0.896  0.692     0.890     0.758  65   7      0.392
+     B_plus_brca2_sge    0 581       0.253  0.916  0.846     0.908     0.816  69  27      0.318
+     B_plus_brca2_sge  100   4       0.000    NaN    NaN       NaN       NaN   0   0      0.025
+     B_plus_brca2_sge 1600 412       0.182  0.894  0.785     0.876     0.739  16  28      0.166
+     B_plus_brca2_sge 1700 593       0.268  0.957  0.875     0.941     0.826  32  31      0.270
+     B_plus_brca2_sge 1800 327       0.183  0.898  0.796     0.890     0.758   5  30      0.141
+
+=== BRCA1: named domains (approximate boundaries) ===
+               scheme                    domain    n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes RING / N-terminus (1-109)  585       0.251  0.886  0.737     0.909     0.816 270   4      0.693
+A_clinvar_other_genes  BRCT repeats (1646-1863) 1242       0.237  0.900  0.750     0.906     0.791 338  21      0.518
+     B_plus_brca2_sge RING / N-terminus (1-109)  585       0.251  0.917  0.846     0.909     0.816  69  27      0.316
+     B_plus_brca2_sge  BRCT repeats (1646-1863) 1242       0.237  0.919  0.834     0.906     0.791  53  89      0.220
+
+=== BRCA1: by flag ===
+               scheme          flag    n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes from cysteine   86       0.640  0.947  0.968     0.996     0.998  12   0      0.805
+A_clinvar_other_genes  from glycine   79       0.342  0.913  0.763     0.930     0.884  22   0      0.611
+A_clinvar_other_genes         other 1624       0.187  0.883  0.663     0.881     0.665 539  23      0.523
+A_clinvar_other_genes   to cysteine   41       0.317  0.920  0.843     0.853     0.752  20   0      0.761
+A_clinvar_other_genes    to proline   87       0.494  0.925  0.929     0.927     0.898  15   2      0.634
+     B_plus_brca2_sge from cysteine   86       0.640  0.992  0.996     0.996     0.998   4   1      0.582
+     B_plus_brca2_sge  from glycine   79       0.342  0.939  0.886     0.930     0.884   5   8      0.314
+     B_plus_brca2_sge         other 1624       0.187  0.903  0.761     0.881     0.665 101  92      0.208
+     B_plus_brca2_sge   to cysteine   41       0.317  0.898  0.817     0.853     0.752   6   4      0.344
+     B_plus_brca2_sge    to proline   87       0.494  0.929  0.931     0.927     0.898   6  11      0.384
+
+=== BRCA1: by alt_class ===
+               scheme alt_class   n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes aliphatic 583       0.148  0.873  0.566     0.874     0.536 221   5      0.524
+A_clinvar_other_genes  aromatic 145       0.324  0.924  0.847     0.956     0.922  38   2      0.586
+A_clinvar_other_genes  cysteine  47       0.319  0.931  0.850     0.864     0.750  21   0      0.730
+A_clinvar_other_genes   glycine 107       0.355  0.899  0.863     0.939     0.929  32   1      0.646
+A_clinvar_other_genes  negative 183       0.246  0.959  0.905     0.977     0.956  43   1      0.497
+A_clinvar_other_genes     polar 439       0.189  0.881  0.670     0.879     0.730 154   4      0.557
+A_clinvar_other_genes  positive 326       0.258  0.897  0.810     0.884     0.779  84  10      0.516
+A_clinvar_other_genes   proline  87       0.494  0.925  0.929     0.927     0.898  15   2      0.634
+     B_plus_brca2_sge aliphatic 583       0.148  0.888  0.672     0.874     0.536  51  31      0.195
+     B_plus_brca2_sge  aromatic 145       0.324  0.968  0.943     0.956     0.922   3   9      0.285
+     B_plus_brca2_sge  cysteine  47       0.319  0.912  0.830     0.864     0.750   6   4      0.339
+     B_plus_brca2_sge   glycine 107       0.355  0.920  0.910     0.939     0.929   3   9      0.305
+     B_plus_brca2_sge  negative 183       0.246  0.978  0.955     0.977     0.956   6   6      0.241
+     B_plus_brca2_sge     polar 439       0.189  0.903  0.775     0.879     0.730  28  24      0.223
+     B_plus_brca2_sge  positive 326       0.258  0.907  0.827     0.884     0.779  19  22      0.247
+     B_plus_brca2_sge   proline  87       0.494  0.929  0.931     0.927     0.898   6  11      0.384
+
+=== BRCA1: by change ===
+               scheme       change    n  prevalence  auroc  auprc  am_auroc  am_auprc  fp  fn  mean_pred
+A_clinvar_other_genes class change 1428       0.277  0.895  0.761     0.901     0.797 460  20      0.595
+A_clinvar_other_genes   same class  489       0.092  0.864  0.408     0.848     0.504 148   5      0.417
+     B_plus_brca2_sge class change 1428       0.277  0.919  0.849     0.901     0.797 113  90      0.284
+     B_plus_brca2_sge   same class  489       0.092  0.884  0.644     0.848     0.504   9  26      0.111
+
+=== BRCA1: most confident errors ===
+test_gene                scheme          error     variant_key  pos ref_aa alt_aa     p    am  label
+    BRCA1 A_clinvar_other_genes false positive 17:43045751:T:G 1840    Asp    Ala 0.993 0.966      0
+    BRCA1 A_clinvar_other_genes false positive 17:43057092:T:A 1746    His    Leu 0.992 0.854      0
+    BRCA1 A_clinvar_other_genes false positive 17:43070947:C:A 1656    Gly    Val 0.992 0.882      0
+    BRCA1 A_clinvar_other_genes false positive 17:43051080:A:G 1772    Phe    Ser 0.991 0.985      0
+    BRCA1 A_clinvar_other_genes false positive 17:43106462:G:A   69    Thr    Ile 0.991 0.959      0
+    BRCA1 A_clinvar_other_genes false positive 17:43057084:G:T 1749    Pro    Thr 0.991 0.911      0
+    BRCA1 A_clinvar_other_genes false positive 17:43063906:A:T 1707    Ile    Asn 0.991 0.923      0
+    BRCA1 A_clinvar_other_genes false positive 17:43106519:T:A   50    Lys    Ile 0.990 0.884      0
+    BRCA1 A_clinvar_other_genes false positive 17:43115768:A:C   31    Ile    Ser 0.990 0.949      0
+    BRCA1 A_clinvar_other_genes false positive 17:43106483:G:A   62    Pro    Leu 0.990 0.928      0
+    BRCA1      B_plus_brca2_sge false negative 17:43063949:C:A 1693    Ala    Ser 0.010 0.099      1
+    BRCA1      B_plus_brca2_sge false negative 17:43067695:T:A 1663    Met    Leu 0.013 0.100      1
+    BRCA1      B_plus_brca2_sge false negative 17:43047643:C:A 1823    Ala    Ser 0.013 0.095      1
+    BRCA1      B_plus_brca2_sge false negative 17:43045798:A:C 1824    Ile    Met 0.015 0.094      1
+    BRCA1      B_plus_brca2_sge false negative 17:43047643:C:T 1823    Ala    Thr 0.017 0.083      1
+    BRCA1      B_plus_brca2_sge false negative 17:43047657:T:C 1818    Asp    Gly 0.020 0.084      1
+    BRCA1      B_plus_brca2_sge false negative 17:43067694:A:T 1663    Met    Lys 0.020 0.093      1
+    BRCA1      B_plus_brca2_sge false negative 17:43047643:C:G 1823    Ala    Pro 0.020 0.190      1
+    BRCA1      B_plus_brca2_sge false negative 17:43067694:A:C 1663    Met    Arg 0.020 0.093      1
+    BRCA1      B_plus_brca2_sge false negative 17:43067673:C:T 1670    Arg    Lys 0.021 0.082      1

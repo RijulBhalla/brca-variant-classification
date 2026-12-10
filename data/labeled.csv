@@ -1,0 +1,802 @@
+variant_key,AlleleID,VariationID,gene,pos,ref_aa,alt_aa,label,ClinicalSignificance,ReviewStatus
+11:108345804:T:G,18061,3022,ATM,2827,Phe,Cys,1,Likely pathogenic,reviewed by expert panel
+11:108329202:T:G,18062,3023,ATM,2424,Val,Gly,1,Pathogenic,reviewed by expert panel
+11:108272572:A:G,18066,3027,ATM,1040,Met,Val,0,Benign,reviewed by expert panel
+11:108334988:A:G,18084,3045,ATM,2677,Tyr,Cys,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108227849:C:G,18087,3048,ATM,49,Ser,Cys,0,Benign,reviewed by expert panel
+22:28725254:G:A,20631,5592,CHEK2,145,Arg,Trp,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+22:28734468:G:A,20633,5594,CHEK2,85,Pro,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32332592:A:C,24368,9329,BRCA2,372,Asn,His,0,Benign,reviewed by expert panel
+13:32363367:C:G,24379,9340,BRCA2,2722,Thr,Arg,1,Pathogenic,reviewed by expert panel
+13:32356521:T:C,24384,9345,BRCA2,2510,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43106478:A:C,32699,17660,BRCA1,64,Cys,Gly,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43106487:A:C,32700,17661,BRCA1,61,Cys,Gly,1,Pathogenic,reviewed by expert panel
+17:43092412:C:T,32709,17670,BRCA1,1040,Ser,Asn,0,Benign,reviewed by expert panel
+17:43082434:G:C,32715,17676,BRCA1,1443,Arg,Gly,0,Benign,reviewed by expert panel
+17:43093010:G:A,32720,17681,BRCA1,841,Arg,Trp,0,Benign,reviewed by expert panel
+17:43106457:T:C,32732,17693,BRCA1,71,Arg,Gly,1,Pathogenic,reviewed by expert panel
+17:43051071:A:C,32733,17694,BRCA1,1775,Met,Arg,1,Pathogenic,reviewed by expert panel
+17:43051071:A:T,32734,17695,BRCA1,1775,Met,Lys,1,Pathogenic,reviewed by expert panel
+17:43094495:G:A,45945,37389,BRCA1,346,Pro,Ser,0,Benign,reviewed by expert panel
+17:43094426:C:T,45946,37390,BRCA1,369,Asp,Asn,0,Benign,reviewed by expert panel
+17:43115744:C:T,45948,37392,BRCA1,39,Cys,Tyr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115744:C:A,45949,37393,BRCA1,39,Cys,Phe,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43094045:G:A,45972,37416,BRCA1,496,Arg,Cys,0,Benign,reviewed by expert panel
+17:43093997:G:A,45976,37420,BRCA1,512,Leu,Phe,0,Benign,reviewed by expert panel
+17:43106514:G:A,45977,37421,BRCA1,52,Leu,Phe,0,Benign,reviewed by expert panel
+17:43093883:T:G,45979,37423,BRCA1,550,Asn,His,0,Benign,reviewed by expert panel
+17:43093529:G:A,45997,37441,BRCA1,668,Leu,Phe,0,Benign,reviewed by expert panel
+17:43093376:T:C,46008,37452,BRCA1,719,Lys,Glu,0,Benign,reviewed by expert panel
+17:43093364:T:C,46010,37454,BRCA1,723,Asn,Asp,0,Benign,reviewed by expert panel
+17:43093324:T:G,46011,37455,BRCA1,736,Glu,Ala,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43093180:G:A,46020,37464,BRCA1,784,Ser,Leu,0,Benign,reviewed by expert panel
+17:43093054:G:T,46029,37473,BRCA1,826,Thr,Lys,0,Benign,reviewed by expert panel
+17:43092947:T:C,46032,37476,BRCA1,862,Lys,Glu,0,Benign,reviewed by expert panel
+17:43092862:C:A,46035,37479,BRCA1,890,Gly,Val,0,Benign,reviewed by expert panel
+17:43092796:T:C,46043,37487,BRCA1,912,Lys,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43092773:C:T,46044,37488,BRCA1,920,Val,Ile,0,Benign,reviewed by expert panel
+17:43092758:T:G,46045,37489,BRCA1,925,Ile,Leu,0,Benign,reviewed by expert panel
+17:43104258:G:C,46061,37505,BRCA1,102,Ala,Gly,0,Benign,reviewed by expert panel
+17:43092449:G:A,46062,37506,BRCA1,1028,Arg,Cys,0,Benign,reviewed by expert panel
+17:43092448:C:T,46063,37507,BRCA1,1028,Arg,His,0,Benign,reviewed by expert panel
+17:43092401:T:C,46066,37510,BRCA1,1044,Ile,Val,0,Benign,reviewed by expert panel
+17:43092204:T:G,46078,37522,BRCA1,1109,Lys,Asn,0,Benign,reviewed by expert panel
+17:43091874:C:G,46093,37537,BRCA1,1219,Glu,Asp,0,Benign,reviewed by expert panel
+17:43091818:G:A,46099,37543,BRCA1,1238,Pro,Leu,0,Benign,reviewed by expert panel
+17:43091708:T:C,46105,37549,BRCA1,1275,Ile,Val,0,Benign,reviewed by expert panel
+17:43091495:C:T,46117,37561,BRCA1,1346,Glu,Lys,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43082548:T:C,46131,37575,BRCA1,1405,Ile,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43104136:C:T,46136,37580,BRCA1,143,Glu,Lys,0,Benign,reviewed by expert panel
+17:43076488:C:T,46153,37597,BRCA1,1495,Arg,Lys,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43076488:C:A,46154,37598,BRCA1,1495,Arg,Met,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43074331:C:T,46160,37604,BRCA1,1559,Glu,Lys,1,Pathogenic,reviewed by expert panel
+17:43074331:C:G,46161,37605,BRCA1,1559,Glu,Gln,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43071098:T:C,46168,37612,BRCA1,1606,Lys,Glu,0,Benign,reviewed by expert panel
+17:43071077:T:A,46169,37613,BRCA1,1613,Ser,Cys,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43071046:G:C,46170,37614,BRCA1,1623,Ala,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43070959:A:G,46171,37615,BRCA1,1652,Met,Thr,0,Benign,reviewed by expert panel
+17:43067691:A:G,46177,37621,BRCA1,1664,Leu,Pro,0,Benign,reviewed by expert panel
+17:43067616:A:C,46181,37625,BRCA1,1689,Met,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067610:G:T,46183,37627,BRCA1,1691,Thr,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067610:G:A,46184,37628,BRCA1,1691,Thr,Ile,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067608:C:T,46188,37632,BRCA1,1692,Asp,Asn,1,Pathogenic,reviewed by expert panel
+17:43067608:C:G,46189,37633,BRCA1,1692,Asp,His,1,Pathogenic,reviewed by expert panel
+17:43063936:C:T,46191,37635,BRCA1,1697,Cys,Tyr,1,Likely pathogenic,reviewed by expert panel
+17:43063930:C:T,46192,37636,BRCA1,1699,Arg,Gln,1,Pathogenic,reviewed by expert panel
+17:43063912:A:G,46193,37637,BRCA1,1705,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063909:C:T,46194,37638,BRCA1,1706,Gly,Glu,1,Pathogenic,reviewed by expert panel
+17:43057122:A:G,46204,37648,BRCA1,1736,Val,Ala,1,Pathogenic,reviewed by expert panel
+17:43057087:C:A,46206,37650,BRCA1,1748,Gly,Cys,1,Likely pathogenic,reviewed by expert panel
+17:43051098:A:C,46212,37656,BRCA1,1766,Ile,Ser,1,Pathogenic,reviewed by expert panel
+17:43049164:C:A,46216,37660,BRCA1,1788,Gly,Val,1,Pathogenic,reviewed by expert panel
+17:43099786:T:C,46217,37661,BRCA1,179,Tyr,Cys,0,Benign,reviewed by expert panel
+17:43124044:A:G,46220,37664,BRCA1,18,Met,Thr,1,Pathogenic,reviewed by expert panel
+17:43047702:C:G,46224,37668,BRCA1,1803,Gly,Ala,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43047676:G:C,46226,37670,BRCA1,1812,Pro,Ala,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43047657:T:C,46228,37672,BRCA1,1818,Asp,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045761:A:G,46235,37679,BRCA1,1837,Trp,Arg,1,Pathogenic,reviewed by expert panel
+17:43045759:C:A,46236,37680,BRCA1,1837,Trp,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045749:T:G,46237,37681,BRCA1,1841,Ser,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43097266:C:T,46240,37684,BRCA1,191,Val,Ile,0,Benign,reviewed by expert panel
+17:43095875:T:C,46245,37689,BRCA1,214,Asp,Gly,0,Benign,reviewed by expert panel
+17:43094704:G:C,46262,37706,BRCA1,276,Thr,Arg,0,Benign,reviewed by expert panel
+17:43094585:T:C,46265,37709,BRCA1,316,Ser,Gly,0,Benign,reviewed by expert panel
+13:32398558:A:G,46275,37719,BRCA2,3349,Thr,Ala,0,Benign,reviewed by expert panel
+13:32398624:A:G,46276,37720,BRCA2,3371,Thr,Ala,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32398666:C:T,46277,37721,BRCA2,3385,Arg,Cys,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32319134:A:G,46290,37734,BRCA2,42,Tyr,Cys,0,Benign,reviewed by expert panel
+13:32332863:A:G,46294,37738,BRCA2,462,Glu,Gly,0,Benign,reviewed by expert panel
+13:32332991:A:G,46300,37744,BRCA2,505,Ile,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32319176:A:C,46307,37751,BRCA2,56,Asn,Thr,0,Benign,reviewed by expert panel
+13:32333222:A:C,46309,37753,BRCA2,582,Thr,Pro,0,Benign,reviewed by expert panel
+13:32333288:A:G,46316,37760,BRCA2,604,Lys,Glu,0,Benign,reviewed by expert panel
+13:32333343:C:T,46323,37767,BRCA2,622,Ala,Val,0,Benign,reviewed by expert panel
+13:32333367:C:T,46324,37768,BRCA2,630,Thr,Ile,0,Benign,reviewed by expert panel
+13:32336319:C:G,46326,37770,BRCA2,655,Pro,Arg,0,Benign,reviewed by expert panel
+13:32336675:A:G,46337,37781,BRCA2,774,Thr,Ala,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32337158:G:C,46357,37801,BRCA2,935,Asp,His,0,Benign,reviewed by expert panel
+13:32337410:C:G,46373,37817,BRCA2,1019,Leu,Val,0,Benign,reviewed by expert panel
+13:32337659:A:T,46389,37833,BRCA2,1102,Asn,Tyr,0,Benign,reviewed by expert panel
+13:32338037:A:G,46408,37852,BRCA2,1228,Asn,Asp,0,Benign,reviewed by expert panel
+13:32338224:G:A,46419,37863,BRCA2,1290,Cys,Tyr,0,Benign,reviewed by expert panel
+13:32338271:G:A,46422,37866,BRCA2,1306,Val,Ile,0,Benign,reviewed by expert panel
+13:32316463:G:T,46427,37871,BRCA2,1,Met,Ile,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32338449:G:A,46434,37878,BRCA2,1365,Cys,Tyr,0,Benign,reviewed by expert panel
+13:32338542:A:G,46442,37886,BRCA2,1396,Gln,Arg,0,Benign,reviewed by expert panel
+13:32338940:G:A,46466,37910,BRCA2,1529,Gly,Arg,0,Benign,reviewed by expert panel
+13:32339025:C:G,46473,37917,BRCA2,1557,Thr,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32339425:A:C,46498,37942,BRCA2,1690,Lys,Asn,0,Benign,reviewed by expert panel
+13:32339450:G:A,46502,37946,BRCA2,1699,Asp,Asn,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32339553:C:T,46506,37950,BRCA2,1733,Ser,Phe,0,Benign,reviewed by expert panel
+13:32339667:G:A,46514,37958,BRCA2,1771,Gly,Asp,0,Benign,reviewed by expert panel
+13:32339907:T:G,46528,37972,BRCA2,1851,Ile,Ser,0,Benign,reviewed by expert panel
+13:32339989:C:G,46539,37983,BRCA2,1878,Asn,Lys,0,Benign,reviewed by expert panel
+13:32326548:A:G,46542,37986,BRCA2,189,Asp,Gly,1,Likely pathogenic,reviewed by expert panel
+13:32340065:C:G,46546,37990,BRCA2,1904,Leu,Val,0,Benign,reviewed by expert panel
+13:32340123:A:C,46551,37995,BRCA2,1923,Asp,Ala,0,Benign,reviewed by expert panel
+13:32340140:A:G,46553,37997,BRCA2,1929,Ile,Val,0,Benign,reviewed by expert panel
+13:32340234:G:A,46559,38003,BRCA2,1960,Cys,Tyr,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32340498:A:T,46578,38022,BRCA2,2048,Asn,Ile,0,Benign,reviewed by expert panel
+13:32340575:C:A,46584,38028,BRCA2,2074,His,Asn,0,Benign,reviewed by expert panel
+13:32340645:C:T,46588,38032,BRCA2,2097,Thr,Met,0,Benign,reviewed by expert panel
+13:32326613:G:C,46591,38035,BRCA2,211,Val,Leu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32340678:G:A,46593,38037,BRCA2,2108,Arg,His,0,Benign,reviewed by expert panel
+13:32340693:A:G,46595,38039,BRCA2,2113,Asn,Ser,0,Benign,reviewed by expert panel
+13:32329474:T:G,46614,38058,BRCA2,221,Phe,Leu,0,Likely benign,reviewed by expert panel
+13:32341103:A:G,46620,38064,BRCA2,2250,Thr,Ala,0,Benign,reviewed by expert panel
+13:32344569:A:G,46626,38070,BRCA2,2285,Ile,Val,0,Benign,reviewed by expert panel
+13:32346896:G:A,46633,38077,BRCA2,2336,Arg,His,1,Pathogenic,reviewed by expert panel
+13:32354905:C:G,46637,38081,BRCA2,2351,Ala,Gly,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32355003:C:A,46642,38086,BRCA2,2384,Gln,Lys,0,Benign,reviewed by expert panel
+13:32356536:C:T,46658,38102,BRCA2,2515,Thr,Ile,0,Benign,reviewed by expert panel
+13:32362585:A:G,46679,38123,BRCA2,2623,His,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362595:G:C,46681,38125,BRCA2,2626,Trp,Cys,1,Pathogenic,reviewed by expert panel
+13:32362692:A:G,46686,38130,BRCA2,2659,Arg,Gly,1,Pathogenic,reviewed by expert panel
+13:32362693:G:A,46687,38131,BRCA2,2659,Arg,Lys,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363196:A:G,46690,38134,BRCA2,2665,Asp,Gly,0,Benign,reviewed by expert panel
+13:32363216:A:G,46691,38135,BRCA2,2672,Ile,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32363229:T:C,46692,38136,BRCA2,2676,Met,Thr,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32363265:T:C,46693,38137,BRCA2,2688,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363370:A:G,46697,38141,BRCA2,2723,Asp,Gly,1,Pathogenic,reviewed by expert panel
+13:32363389:G:T,46698,38142,BRCA2,2729,Lys,Asn,0,Benign,reviewed by expert panel
+13:32332309:T:G,46708,38152,BRCA2,277,Asn,Lys,0,Benign,reviewed by expert panel
+13:32370420:C:T,46711,38155,BRCA2,2784,Arg,Trp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32370448:G:A,46713,38157,BRCA2,2793,Gly,Glu,1,Likely pathogenic,reviewed by expert panel
+13:32370448:G:T,46714,38158,BRCA2,2793,Gly,Val,1,Likely pathogenic,reviewed by expert panel
+13:32370556:A:G,46717,38161,BRCA2,2829,Gln,Arg,1,Pathogenic,reviewed by expert panel
+13:32376739:G:A,46736,38180,BRCA2,2901,Gly,Asp,0,Benign,reviewed by expert panel
+13:32379326:A:G,46742,38186,BRCA2,2922,Ser,Gly,0,Benign,reviewed by expert panel
+13:32379479:C:T,46749,38193,BRCA2,2973,Arg,Cys,0,Benign,reviewed by expert panel
+13:32379768:G:A,46756,38200,BRCA2,2991,Arg,His,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32379800:G:A,46757,38201,BRCA2,3002,Glu,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32379812:T:G,46758,38202,BRCA2,3006,Tyr,Asp,1,Pathogenic,reviewed by expert panel
+13:32379834:C:T,46761,38205,BRCA2,3013,Thr,Ile,0,Benign,reviewed by expert panel
+13:32380124:G:A,46776,38220,BRCA2,3079,Val,Ile,0,Benign,reviewed by expert panel
+13:32394724:T:C,46783,38227,BRCA2,3098,Tyr,His,0,Benign,reviewed by expert panel
+13:32394734:T:G,46786,38230,BRCA2,3101,Leu,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32394803:A:T,46789,38233,BRCA2,3124,Asn,Ile,1,Pathogenic,reviewed by expert panel
+13:32332421:T:A,46797,38241,BRCA2,315,Cys,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32396988:T:C,46808,38252,BRCA2,3198,Cys,Arg,0,Benign,reviewed by expert panel
+13:32397001:C:T,46810,38254,BRCA2,3202,Pro,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32397030:G:C,46813,38257,BRCA2,3212,Gly,Arg,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32332442:A:C,46814,38258,BRCA2,322,Lys,Gln,0,Benign,reviewed by expert panel
+11:108317374:C:A,48348,39749,ATM,2067,Ala,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32398747:A:G,49979,41540,BRCA2,3412,Ile,Val,0,Benign,reviewed by expert panel
+13:32332629:C:T,49980,41541,BRCA2,384,Ser,Phe,0,Benign,reviewed by expert panel
+13:32332992:T:C,49981,41542,BRCA2,505,Ile,Thr,0,Benign,reviewed by expert panel
+13:32333270:A:G,49982,41543,BRCA2,598,Thr,Ala,0,Benign,reviewed by expert panel
+13:32336705:A:G,49983,41544,BRCA2,784,Met,Val,0,Benign,reviewed by expert panel
+13:32337326:A:G,49984,41545,BRCA2,991,Asn,Asp,0,Benign,reviewed by expert panel
+13:32337870:C:T,49985,41546,BRCA2,1172,Ser,Leu,0,Benign,reviewed by expert panel
+13:32337936:G:A,49987,41548,BRCA2,1194,Gly,Asp,0,Benign,reviewed by expert panel
+13:32338613:G:T,49988,41549,BRCA2,1420,Asp,Tyr,0,Benign,reviewed by expert panel
+13:32339134:A:C,49990,41551,BRCA2,1593,Glu,Asp,0,Benign,reviewed by expert panel
+13:32340099:C:T,49995,41556,BRCA2,1915,Thr,Met,0,Benign,reviewed by expert panel
+13:32340455:C:T,49997,41558,BRCA2,2034,Arg,Cys,0,Benign,reviewed by expert panel
+13:32340677:C:T,49998,41559,BRCA2,2108,Arg,Cys,0,Benign,reviewed by expert panel
+13:32340702:A:G,50000,41561,BRCA2,2116,His,Arg,0,Benign,reviewed by expert panel
+13:32355172:A:G,50001,41562,BRCA2,2440,His,Arg,0,Benign,reviewed by expert panel
+13:32363351:G:T,50003,41564,BRCA2,2717,Ala,Ser,0,Benign,reviewed by expert panel
+13:32363384:G:A,50004,41565,BRCA2,2728,Val,Ile,0,Benign,reviewed by expert panel
+13:32332343:A:C,50006,41567,BRCA2,289,Asn,His,0,Benign,reviewed by expert panel
+13:32379392:A:T,50008,41569,BRCA2,2944,Ile,Phe,0,Benign,reviewed by expert panel
+13:32379413:G:A,50009,41570,BRCA2,2951,Ala,Thr,0,Benign,reviewed by expert panel
+13:32398243:G:A,50011,41572,BRCA2,3244,Val,Ile,0,Benign,reviewed by expert panel
+17:43094464:T:C,50242,41803,BRCA1,356,Gln,Arg,0,Benign,reviewed by expert panel
+17:43094298:A:C,50243,41804,BRCA1,411,Asp,Glu,0,Benign,reviewed by expert panel
+17:43094044:C:T,50244,41805,BRCA1,496,Arg,His,0,Benign,reviewed by expert panel
+17:43093742:C:T,50245,41806,BRCA1,597,Glu,Lys,0,Benign,reviewed by expert panel
+17:43093454:C:T,50247,41808,BRCA1,693,Asp,Asn,0,Benign,reviewed by expert panel
+17:43093216:A:G,50248,41809,BRCA1,772,Val,Ala,0,Benign,reviewed by expert panel
+17:43093073:T:C,50249,41810,BRCA1,820,Lys,Glu,0,Benign,reviewed by expert panel
+17:43092935:G:A,50250,41811,BRCA1,866,Arg,Cys,0,Benign,reviewed by expert panel
+17:43092919:G:A,50251,41812,BRCA1,871,Pro,Leu,0,Benign,reviewed by expert panel
+17:43092507:C:T,50253,41814,BRCA1,1008,Met,Ile,0,Benign,reviewed by expert panel
+17:43092418:T:C,50254,41815,BRCA1,1038,Glu,Gly,0,Benign,reviewed by expert panel
+17:43092235:G:A,50255,41816,BRCA1,1099,Pro,Leu,0,Benign,reviewed by expert panel
+17:43092113:T:C,50256,41817,BRCA1,1140,Ser,Gly,0,Benign,reviewed by expert panel
+17:43091983:T:C,50257,41818,BRCA1,1183,Lys,Arg,0,Benign,reviewed by expert panel
+17:43091492:T:C,50260,41821,BRCA1,1347,Arg,Gly,0,Benign,reviewed by expert panel
+17:43104138:G:T,50262,41823,BRCA1,142,Pro,His,0,Benign,reviewed by expert panel
+17:43074486:C:G,50264,41825,BRCA1,1507,Arg,Thr,0,Benign,reviewed by expert panel
+17:43074471:C:A,50265,41826,BRCA1,1512,Ser,Ile,0,Benign,reviewed by expert panel
+17:43071077:T:C,50266,41827,BRCA1,1613,Ser,Gly,0,Benign,reviewed by expert panel
+17:43071031:A:G,50267,41828,BRCA1,1628,Met,Thr,0,Benign,reviewed by expert panel
+17:43070958:C:T,50269,41830,BRCA1,1652,Met,Ile,0,Benign,reviewed by expert panel
+17:43094795:A:C,50274,41835,BRCA1,246,Leu,Val,0,Benign,reviewed by expert panel
+13:32398634:C:T,65715,51047,BRCA2,3374,Thr,Ile,0,Benign,reviewed by expert panel
+13:32332518:A:G,65728,51060,BRCA2,347,Gln,Arg,0,Benign,reviewed by expert panel
+13:32332601:C:T,65734,51066,BRCA2,375,Pro,Ser,0,Benign,reviewed by expert panel
+13:32332659:A:C,65745,51077,BRCA2,394,Glu,Ala,0,Benign,reviewed by expert panel
+13:32319130:C:T,65753,51085,BRCA2,41,Pro,Ser,0,Benign,reviewed by expert panel
+13:32332832:C:A,65775,51107,BRCA2,452,Leu,Ile,0,Benign,reviewed by expert panel
+13:32333140:T:G,65837,51169,BRCA2,554,Cys,Trp,0,Benign,reviewed by expert panel
+13:32333241:A:G,65854,51186,BRCA2,588,Asn,Ser,0,Likely benign,reviewed by expert panel
+13:32333264:G:C,65860,51192,BRCA2,596,Asp,His,0,Benign,reviewed by expert panel
+13:32333276:T:C,65865,51197,BRCA2,600,Tyr,His,0,Benign,reviewed by expert panel
+13:32333282:G:A,65868,51200,BRCA2,602,Gly,Arg,0,Benign,reviewed by expert panel
+13:32336493:A:T,65917,51249,BRCA2,713,Gln,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32319232:G:C,65926,51258,BRCA2,75,Ala,Pro,0,Benign,reviewed by expert panel
+13:32336771:G:C,65946,51278,BRCA2,806,Asp,His,0,Benign,reviewed by expert panel
+13:32337035:G:A,65994,51326,BRCA2,894,Val,Ile,0,Benign,reviewed by expert panel
+13:32337053:A:G,65996,51328,BRCA2,900,Asn,Asp,0,Benign,reviewed by expert panel
+13:32337141:T:C,66011,51343,BRCA2,929,Leu,Ser,0,Benign,reviewed by expert panel
+13:32337158:G:A,66017,51349,BRCA2,935,Asp,Asn,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32337227:A:G,66032,51364,BRCA2,958,Ser,Gly,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32337315:A:T,66047,51379,BRCA2,987,Asn,Ile,0,Benign,reviewed by expert panel
+13:32337342:T:G,66049,51381,BRCA2,996,Leu,Arg,0,Benign,reviewed by expert panel
+13:32316462:T:C,66052,51384,BRCA2,1,Met,Thr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32316462:T:G,66053,51385,BRCA2,1,Met,Arg,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32325081:A:C,66096,51428,BRCA2,108,Asn,His,0,Benign,reviewed by expert panel
+13:32337800:A:G,66133,51465,BRCA2,1149,Met,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32337923:C:T,66156,51488,BRCA2,1190,Arg,Trp,0,Benign,reviewed by expert panel
+13:32337930:T:G,66158,51490,BRCA2,1192,Phe,Cys,0,Benign,reviewed by expert panel
+13:32338194:A:T,66205,51537,BRCA2,1280,Asp,Val,0,Benign,reviewed by expert panel
+13:32316463:G:A,66247,51579,BRCA2,1,Met,Ile,1,Pathogenic,reviewed by expert panel
+13:32338401:T:C,66254,51586,BRCA2,1349,Ile,Thr,0,Benign,reviewed by expert panel
+13:32338416:C:T,66256,51588,BRCA2,1354,Thr,Met,0,Benign,reviewed by expert panel
+13:32338445:A:C,66260,51592,BRCA2,1364,Ile,Leu,0,Benign,reviewed by expert panel
+13:32338596:C:T,66284,51616,BRCA2,1414,Thr,Met,0,Benign,reviewed by expert panel
+13:32338626:C:G,66291,51623,BRCA2,1424,Ser,Cys,0,Benign,reviewed by expert panel
+13:32326115:A:G,66312,51644,BRCA2,147,Gln,Arg,0,Benign,reviewed by expert panel
+13:32338791:G:C,66316,51648,BRCA2,1479,Ser,Thr,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32338925:T:G,66344,51676,BRCA2,1524,Phe,Val,0,Benign,reviewed by expert panel
+13:32339073:G:A,66370,51702,BRCA2,1573,Cys,Tyr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32326150:G:A,66379,51711,BRCA2,159,Val,Met,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32326268:C:A,66425,51757,BRCA2,168,Pro,Thr,0,Benign,reviewed by expert panel
+13:32316513:G:A,66523,51855,BRCA2,18,Arg,His,0,Benign,reviewed by expert panel
+13:32339810:C:T,66533,51865,BRCA2,1819,Pro,Ser,0,Benign,reviewed by expert panel
+13:32339995:T:G,66564,51896,BRCA2,1880,Asn,Lys,0,Benign,reviewed by expert panel
+13:32340107:C:T,66595,51927,BRCA2,1918,His,Tyr,0,Benign,reviewed by expert panel
+13:32340108:A:G,66596,51928,BRCA2,1918,His,Arg,0,Benign,reviewed by expert panel
+13:32326613:G:A,66726,52058,BRCA2,211,Val,Ile,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32340810:C:A,66776,52108,BRCA2,2152,Ser,Tyr,0,Benign,reviewed by expert panel
+13:32316527:G:T,66853,52185,BRCA2,23,Asp,Tyr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32344651:A:T,66888,52220,BRCA2,2312,Asp,Val,0,Benign,reviewed by expert panel
+13:32346832:A:C,66891,52223,BRCA2,2315,Ile,Leu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32346842:G:A,66893,52225,BRCA2,2318,Arg,Gln,0,Benign,reviewed by expert panel
+13:32346896:G:C,66909,52241,BRCA2,2336,Arg,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32346896:G:T,66910,52242,BRCA2,2336,Arg,Leu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32354870:G:C,66917,52249,BRCA2,2339,Lys,Asn,0,Benign,reviewed by expert panel
+13:32354910:G:C,66928,52260,BRCA2,2353,Gly,Arg,0,Benign,reviewed by expert panel
+13:32355085:A:C,66962,52294,BRCA2,2411,Lys,Thr,0,Benign,reviewed by expert panel
+13:32355160:A:T,66974,52306,BRCA2,2436,Asn,Ile,0,Benign,reviewed by expert panel
+13:32355268:A:C,66990,52322,BRCA2,2472,Lys,Thr,0,Benign,reviewed by expert panel
+13:32356497:G:A,67013,52345,BRCA2,2502,Arg,His,0,Benign,reviewed by expert panel
+13:32356526:C:T,67017,52349,BRCA2,2512,Leu,Phe,0,Benign,reviewed by expert panel
+13:32357877:G:A,67068,52400,BRCA2,2585,Gly,Arg,1,Likely pathogenic,reviewed by expert panel
+13:32362536:A:C,67090,52422,BRCA2,2607,Thr,Pro,1,Likely pathogenic,reviewed by expert panel
+13:32362543:G:A,67091,52423,BRCA2,2609,Gly,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362596:A:T,67098,52430,BRCA2,2627,Ile,Phe,1,Pathogenic,reviewed by expert panel
+13:32362657:T:C,67111,52443,BRCA2,2647,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362675:T:C,67115,52447,BRCA2,2653,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362681:A:G,67118,52450,BRCA2,2655,Gln,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362693:G:C,67123,52455,BRCA2,2659,Arg,Thr,1,Pathogenic,reviewed by expert panel
+13:32363180:T:G,67126,52458,BRCA2,2660,Tyr,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363189:G:A,67129,52461,BRCA2,2663,Glu,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363190:A:T,67130,52462,BRCA2,2663,Glu,Val,1,Pathogenic,reviewed by expert panel
+13:32363211:C:T,67139,52471,BRCA2,2670,Ser,Leu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363225:A:G,67143,52475,BRCA2,2675,Ile,Val,1,Pathogenic,reviewed by expert panel
+13:32363259:T:C,67157,52489,BRCA2,2686,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363364:T:A,67181,52513,BRCA2,2721,Leu,His,1,Likely pathogenic,reviewed by expert panel
+13:32363369:G:C,67183,52515,BRCA2,2723,Asp,His,1,Pathogenic,reviewed by expert panel
+13:32363370:A:C,67184,52516,BRCA2,2723,Asp,Ala,1,Pathogenic,reviewed by expert panel
+13:32363373:G:T,67185,52517,BRCA2,2724,Gly,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363379:A:G,67188,52520,BRCA2,2726,Tyr,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363445:G:A,67203,52535,BRCA2,2748,Gly,Asp,1,Pathogenic,reviewed by expert panel
+13:32363510:G:A,67210,52542,BRCA2,2770,Ala,Thr,0,Benign,reviewed by expert panel
+13:32370432:T:C,67231,52563,BRCA2,2788,Trp,Arg,1,Likely pathogenic,reviewed by expert panel
+13:32370445:T:C,67236,52568,BRCA2,2792,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+13:32370447:G:A,67237,52569,BRCA2,2793,Gly,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32370971:T:C,67274,52606,BRCA2,2835,Ser,Pro,0,Benign,reviewed by expert panel
+13:32370993:G:A,67279,52611,BRCA2,2842,Arg,His,0,Benign,reviewed by expert panel
+13:32332334:T:C,67290,52622,BRCA2,286,Ser,Pro,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32379467:G:A,67365,52697,BRCA2,2969,Val,Met,0,Benign,reviewed by expert panel
+13:32380043:C:T,67431,52763,BRCA2,3052,Arg,Trp,1,Pathogenic,reviewed by expert panel
+13:32380064:A:G,67435,52767,BRCA2,3059,Lys,Glu,0,Benign,reviewed by expert panel
+13:32380076:C:T,67438,52770,BRCA2,3063,Pro,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32319100:T:C,67443,52775,BRCA2,31,Trp,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32380116:G:A,67448,52780,BRCA2,3076,Gly,Glu,1,Likely pathogenic,reviewed by expert panel
+13:32394717:C:G,67473,52805,BRCA2,3095,Asp,Glu,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32394806:T:A,67491,52823,BRCA2,3125,Leu,His,1,Likely pathogenic,reviewed by expert panel
+13:32396905:A:G,67529,52861,BRCA2,3170,Asp,Gly,0,Benign,reviewed by expert panel
+13:32396934:C:T,67533,52865,BRCA2,3180,Leu,Phe,0,Benign,reviewed by expert panel
+13:32332456:C:A,67566,52898,BRCA2,326,Ser,Arg,0,Benign,reviewed by expert panel
+13:32398388:C:T,67578,52910,BRCA2,3292,Pro,Leu,0,Benign,reviewed by expert panel
+17:43094530:G:A,68766,54099,BRCA1,334,Pro,Leu,0,Benign,reviewed by expert panel
+17:43115750:G:T,68798,54131,BRCA1,37,Thr,Lys,1,Pathogenic,reviewed by expert panel
+17:43115750:G:C,68799,54132,BRCA1,37,Thr,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43094394:A:C,68810,54143,BRCA1,379,Ile,Met,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43115745:A:T,68818,54151,BRCA1,39,Cys,Ser,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115745:A:G,68819,54152,BRCA1,39,Cys,Arg,1,Pathogenic,reviewed by expert panel
+17:43115745:A:C,68820,54153,BRCA1,39,Cys,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115738:T:C,68833,54166,BRCA1,41,His,Arg,1,Pathogenic,reviewed by expert panel
+17:43115730:A:T,68858,54191,BRCA1,44,Cys,Ser,1,Pathogenic,reviewed by expert panel
+17:43115729:C:T,68866,54199,BRCA1,44,Cys,Tyr,1,Pathogenic,reviewed by expert panel
+17:43115729:C:A,68867,54200,BRCA1,44,Cys,Phe,1,Pathogenic,reviewed by expert panel
+17:43094148:A:T,68895,54228,BRCA1,461,Phe,Leu,0,Benign,reviewed by expert panel
+17:43106528:C:T,68913,54246,BRCA1,47,Cys,Tyr,1,Pathogenic,reviewed by expert panel
+17:43106528:C:A,68914,54247,BRCA1,47,Cys,Phe,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43094113:T:C,68915,54248,BRCA1,473,Asn,Ser,0,Benign,reviewed by expert panel
+17:43094113:T:A,68916,54249,BRCA1,473,Asn,Ile,0,Benign,reviewed by expert panel
+17:43094104:T:C,68918,54251,BRCA1,476,His,Arg,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43094075:A:G,68925,54258,BRCA1,486,Phe,Leu,0,Benign,reviewed by expert panel
+17:43094073:A:T,68926,54259,BRCA1,486,Phe,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43094020:C:T,68945,54278,BRCA1,504,Arg,His,0,Benign,reviewed by expert panel
+17:43093915:G:A,68977,54310,BRCA1,539,Thr,Met,0,Benign,reviewed by expert panel
+17:43093828:G:A,68996,54329,BRCA1,568,Pro,Leu,0,Benign,reviewed by expert panel
+17:43106487:A:T,69026,54359,BRCA1,61,Cys,Ser,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43106487:A:G,69027,54360,BRCA1,61,Cys,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43106486:C:T,69031,54364,BRCA1,61,Cys,Tyr,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43093697:T:C,69034,54367,BRCA1,612,Arg,Gly,0,Benign,reviewed by expert panel
+17:43093666:G:A,69038,54371,BRCA1,622,Ala,Val,0,Benign,reviewed by expert panel
+17:43106478:A:G,69061,54394,BRCA1,64,Cys,Arg,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43106477:C:T,69067,54400,BRCA1,64,Cys,Tyr,1,Pathogenic,reviewed by expert panel
+17:43093607:C:G,69068,54401,BRCA1,642,Asp,His,0,Benign,reviewed by expert panel
+17:43093604:T:C,69069,54402,BRCA1,643,Ser,Gly,0,Benign,reviewed by expert panel
+17:43106469:C:A,69098,54431,BRCA1,67,Asp,Tyr,0,Benign,reviewed by expert panel
+17:43124096:T:C,69099,54432,BRCA1,1,Met,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43093448:C:A,69123,54456,BRCA1,695,Asp,Tyr,0,Benign,reviewed by expert panel
+17:43106456:C:T,69138,54471,BRCA1,71,Arg,Lys,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43093351:G:A,69153,54486,BRCA1,727,Pro,Leu,0,Benign,reviewed by expert panel
+17:43093245:T:A,69189,54522,BRCA1,762,Arg,Ser,0,Benign,reviewed by expert panel
+17:43093184:T:C,69208,54541,BRCA1,783,Ile,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43093119:C:G,69228,54561,BRCA1,804,Gln,His,0,Benign,reviewed by expert panel
+17:43093103:T:A,69234,54567,BRCA1,810,Asn,Tyr,0,Benign,reviewed by expert panel
+17:43093009:C:T,69258,54591,BRCA1,841,Arg,Gln,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43092965:A:G,69271,54604,BRCA1,856,Tyr,His,0,Benign,reviewed by expert panel
+17:43092934:C:T,69280,54613,BRCA1,866,Arg,His,0,Benign,reviewed by expert panel
+17:43104883:C:T,69371,54704,BRCA1,96,Asp,Asn,1,Likely pathogenic,reviewed by expert panel
+17:43092647:C:T,69376,54709,BRCA1,962,Glu,Lys,0,Benign,reviewed by expert panel
+17:43092596:G:A,69394,54727,BRCA1,979,Arg,Cys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43124095:A:G,69412,54745,BRCA1,1,Met,Thr,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43124095:A:C,69413,54746,BRCA1,1,Met,Arg,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43092509:T:C,69422,54755,BRCA1,1008,Met,Val,0,Benign,reviewed by expert panel
+17:43092388:C:A,69444,54777,BRCA1,1048,Gly,Val,0,Benign,reviewed by expert panel
+17:43104249:T:C,69447,54780,BRCA1,105,Tyr,Cys,0,Benign,reviewed by expert panel
+17:43092229:C:T,69497,54830,BRCA1,1101,Ser,Asn,0,Benign,reviewed by expert panel
+17:43092115:C:A,69540,54873,BRCA1,1139,Ser,Ile,0,Benign,reviewed by expert panel
+17:43092083:G:A,69554,54887,BRCA1,1150,Pro,Ser,0,Benign,reviewed by expert panel
+17:43092068:C:G,69558,54891,BRCA1,1155,Asp,His,0,Benign,reviewed by expert panel
+17:43091990:C:T,69578,54911,BRCA1,1181,Val,Ile,0,Benign,reviewed by expert panel
+17:43091931:C:G,69597,54930,BRCA1,1200,Gln,His,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43091931:C:A,69598,54931,BRCA1,1200,Gln,His,0,Benign,reviewed by expert panel
+17:43091930:C:T,69599,54932,BRCA1,1201,Gly,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43091923:C:T,69602,54935,BRCA1,1203,Arg,Gln,0,Benign,reviewed by expert panel
+17:43091891:C:T,69615,54948,BRCA1,1214,Glu,Lys,0,Benign,reviewed by expert panel
+17:43091823:A:C,69637,54970,BRCA1,1236,Asn,Lys,0,Benign,reviewed by expert panel
+17:43104193:T:C,69638,54971,BRCA1,124,Ile,Val,0,Benign,reviewed by expert panel
+17:43091807:T:C,69649,54982,BRCA1,1242,Thr,Ala,0,Benign,reviewed by expert panel
+17:43091792:C:T,69652,54985,BRCA1,1247,Val,Ile,0,Benign,reviewed by expert panel
+17:43091783:C:T,69654,54987,BRCA1,1250,Glu,Lys,0,Benign,reviewed by expert panel
+17:43091734:C:G,69676,55009,BRCA1,1266,Ser,Thr,0,Benign,reviewed by expert panel
+17:43091683:T:C,69695,55028,BRCA1,1283,His,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43104167:G:T,69731,55064,BRCA1,132,Asn,Lys,0,Benign,reviewed by expert panel
+17:43104166:G:A,69734,55067,BRCA1,133,Arg,Cys,0,Benign,reviewed by expert panel
+17:43124094:C:A,69739,55072,BRCA1,1,Met,Ile,1,Pathogenic,reviewed by expert panel
+17:43091485:G:A,69752,55085,BRCA1,1349,Thr,Met,0,Benign,reviewed by expert panel
+17:43091450:T:G,69766,55099,BRCA1,1361,Met,Leu,0,Benign,reviewed by expert panel
+17:43090997:C:T,69778,55111,BRCA1,1378,Val,Ile,0,Benign,reviewed by expert panel
+17:43082557:G:A,69807,55140,BRCA1,1402,His,Tyr,0,Benign,reviewed by expert panel
+17:43082529:A:G,69814,55147,BRCA1,1411,Met,Thr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43082506:C:G,69821,55154,BRCA1,1419,Glu,Gln,0,Benign,reviewed by expert panel
+17:43076570:T:G,69860,55193,BRCA1,1468,Asn,His,0,Benign,reviewed by expert panel
+17:43074406:C:T,69902,55235,BRCA1,1534,Val,Met,0,Benign,reviewed by expert panel
+17:43074370:C:T,69912,55245,BRCA1,1546,Asp,Asn,0,Benign,reviewed by expert panel
+17:43074370:C:A,69913,55246,BRCA1,1546,Asp,Tyr,0,Benign,reviewed by expert panel
+17:43099859:G:C,69914,55247,BRCA1,155,Gln,Glu,0,Benign,reviewed by expert panel
+17:43071232:G:A,69926,55259,BRCA1,1561,Thr,Ile,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43071223:A:G,69929,55262,BRCA1,1564,Leu,Pro,0,Benign,reviewed by expert panel
+17:43071185:A:G,69939,55272,BRCA1,1577,Ser,Pro,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43071164:C:A,69946,55279,BRCA1,1584,Ala,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43071148:C:T,69951,55284,BRCA1,1589,Arg,His,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43071074:G:A,69968,55301,BRCA1,1614,Pro,Ser,0,Benign,reviewed by expert panel
+17:43071004:G:A,69981,55314,BRCA1,1637,Pro,Leu,0,Benign,reviewed by expert panel
+17:43070950:G:A,70000,55333,BRCA1,1655,Ser,Phe,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43070929:A:G,70006,55339,BRCA1,1662,Phe,Ser,0,Benign,reviewed by expert panel
+17:43067638:C:T,70028,55361,BRCA1,1682,Glu,Lys,0,Benign,reviewed by expert panel
+17:43067629:T:C,70031,55364,BRCA1,1685,Thr,Ala,1,Pathogenic,reviewed by expert panel
+17:43067628:G:A,70032,55365,BRCA1,1685,Thr,Ile,1,Pathogenic,reviewed by expert panel
+17:43067624:A:T,70033,55366,BRCA1,1686,His,Gln,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067610:G:C,70040,55373,BRCA1,1691,Thr,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063951:T:A,70050,55383,BRCA1,1692,Asp,Val,1,Likely pathogenic,reviewed by expert panel
+17:43063937:A:G,70059,55392,BRCA1,1697,Cys,Arg,1,Pathogenic,reviewed by expert panel
+17:43099814:G:A,70060,55393,BRCA1,170,Arg,Trp,0,Benign,reviewed by expert panel
+17:43063931:G:A,70063,55396,BRCA1,1699,Arg,Trp,1,Pathogenic,reviewed by expert panel
+17:43063930:C:A,70065,55398,BRCA1,1699,Arg,Leu,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063928:T:C,70066,55399,BRCA1,1700,Thr,Ala,1,Likely pathogenic,reviewed by expert panel
+17:43063909:C:G,70073,55406,BRCA1,1706,Gly,Ala,0,Benign,reviewed by expert panel
+17:43063903:G:T,70074,55407,BRCA1,1708,Ala,Glu,1,Pathogenic,reviewed by expert panel
+17:43063888:A:G,70079,55412,BRCA1,1713,Val,Ala,1,Likely pathogenic,reviewed by expert panel
+17:43063885:A:C,70080,55413,BRCA1,1714,Val,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063883:T:G,70081,55414,BRCA1,1715,Ser,Arg,1,Pathogenic,reviewed by expert panel
+17:43063883:T:A,70082,55415,BRCA1,1715,Ser,Cys,1,Likely pathogenic,reviewed by expert panel
+17:43063882:C:T,70083,55416,BRCA1,1715,Ser,Asn,1,Pathogenic,reviewed by expert panel
+17:43063881:G:C,70085,55418,BRCA1,1715,Ser,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063372:C:A,70102,55435,BRCA1,1718,Trp,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063368:T:C,70105,55438,BRCA1,1720,Thr,Ala,0,Benign,reviewed by expert panel
+17:43057131:T:C,70120,55453,BRCA1,1733,Asp,Gly,0,Benign,reviewed by expert panel
+17:43057122:A:C,70123,55456,BRCA1,1736,Val,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057117:C:T,70128,55461,BRCA1,1738,Gly,Arg,1,Pathogenic,reviewed by expert panel
+17:43057116:C:T,70129,55462,BRCA1,1738,Gly,Glu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057114:C:A,70131,55464,BRCA1,1739,Asp,Tyr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057113:T:C,70132,55465,BRCA1,1739,Asp,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057113:T:A,70133,55466,BRCA1,1739,Asp,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057086:C:T,70143,55476,BRCA1,1748,Gly,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057077:C:T,70148,55481,BRCA1,1751,Arg,Gln,0,Benign,reviewed by expert panel
+17:43057077:C:G,70149,55482,BRCA1,1751,Arg,Pro,1,Likely pathogenic,reviewed by expert panel
+17:43057075:C:G,70150,55483,BRCA1,1752,Ala,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057071:C:G,70155,55488,BRCA1,1753,Arg,Thr,1,Likely pathogenic,reviewed by expert panel
+17:43051113:A:G,70172,55505,BRCA1,1761,Phe,Ser,1,Pathogenic,reviewed by expert panel
+17:43051104:A:G,70177,55510,BRCA1,1764,Leu,Pro,1,Pathogenic,reviewed by expert panel
+17:43051063:C:T,70197,55530,BRCA1,1778,Asp,Asn,1,Pathogenic,reviewed by expert panel
+17:43049188:A:G,70208,55541,BRCA1,1780,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43049165:C:A,70217,55550,BRCA1,1788,Gly,Cys,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43049162:C:T,70219,55552,BRCA1,1789,Ala,Thr,1,Likely pathogenic,reviewed by expert panel
+17:43124044:A:T,70226,55559,BRCA1,18,Met,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43047699:A:T,70235,55568,BRCA1,1804,Val,Asp,0,Benign,reviewed by expert panel
+17:43047685:C:A,70240,55573,BRCA1,1809,Val,Phe,1,Likely pathogenic,reviewed by expert panel
+17:43047654:T:C,70252,55585,BRCA1,1819,Asn,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43047643:C:T,70255,55588,BRCA1,1823,Ala,Thr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045773:C:T,70265,55598,BRCA1,1833,Val,Met,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045761:A:C,70274,55607,BRCA1,1837,Trp,Gly,1,Pathogenic,reviewed by expert panel
+17:43045757:A:T,70278,55611,BRCA1,1838,Val,Glu,1,Pathogenic,reviewed by expert panel
+17:43045748:C:T,70280,55613,BRCA1,1841,Ser,Asn,1,Likely pathogenic,reviewed by expert panel
+17:43045743:C:G,70281,55614,BRCA1,1843,Ala,Pro,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045739:A:C,70282,55615,BRCA1,1844,Leu,Arg,0,Benign,reviewed by expert panel
+17:43045712:T:C,70294,55627,BRCA1,1853,Tyr,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045709:A:G,70298,55631,BRCA1,1854,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+17:43045704:G:A,70299,55632,BRCA1,1856,Pro,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43045694:G:C,70301,55634,BRCA1,1859,Pro,Arg,0,Benign,reviewed by expert panel
+17:43097280:G:T,70302,55635,BRCA1,186,Ser,Tyr,0,Benign,reviewed by expert panel
+17:43045685:T:A,70304,55637,BRCA1,1862,His,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43124032:A:G,70323,55656,BRCA1,22,Leu,Ser,1,Pathogenic,reviewed by expert panel
+17:43124027:A:G,70341,55674,BRCA1,24,Cys,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43094815:T:C,70344,55677,BRCA1,239,His,Arg,0,Benign,reviewed by expert panel
+17:43124026:C:T,70345,55678,BRCA1,24,Cys,Tyr,1,Likely pathogenic,reviewed by expert panel
+17:43094720:C:T,70387,55720,BRCA1,271,Val,Met,0,Benign,reviewed by expert panel
+17:43094708:C:T,70392,55725,BRCA1,275,Gly,Ser,0,Benign,reviewed by expert panel
+17:43094707:C:T,70393,55726,BRCA1,275,Gly,Asp,0,Benign,reviewed by expert panel
+17:43094692:G:C,70398,55731,BRCA1,280,Ala,Gly,0,Benign,reviewed by expert panel
+17:43094640:C:T,70410,55743,BRCA1,297,Met,Ile,0,Benign,reviewed by expert panel
+17:43093006:T:C,97069,91592,BRCA1,842,Glu,Gly,0,Benign,reviewed by expert panel
+17:43074462:C:T,97109,91632,BRCA1,1515,Gly,Glu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43049170:A:G,97126,91649,BRCA1,1786,Leu,Pro,1,Pathogenic,reviewed by expert panel
+17:43045754:A:G,97133,91656,BRCA1,1839,Leu,Ser,1,Pathogenic,reviewed by expert panel
+13:32371100:G:A,97207,91730,BRCA2,2878,Glu,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32376699:C:T,97209,91732,BRCA2,2888,Arg,Cys,0,Benign,reviewed by expert panel
+13:32332619:G:A,97224,91747,BRCA2,381,Asp,Asn,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32398679:C:T,102663,96760,BRCA2,3389,Ser,Phe,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32332644:C:A,102665,96762,BRCA2,389,Pro,Gln,0,Benign,reviewed by expert panel
+13:32337110:G:A,102685,96782,BRCA2,919,Glu,Lys,0,Benign,reviewed by expert panel
+13:32339525:A:G,102720,96817,BRCA2,1724,Ile,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32356461:T:C,102755,96852,BRCA2,2490,Ile,Thr,0,Benign,reviewed by expert panel
+13:32356551:G:A,102756,96853,BRCA2,2520,Arg,Gln,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32362528:T:C,102762,96859,BRCA2,2604,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+13:32379848:A:G,102780,96877,BRCA2,3018,Ser,Gly,1,Pathogenic,reviewed by expert panel
+17:43094530:G:T,102796,96893,BRCA1,334,Pro,His,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43091713:T:C,102820,96917,BRCA1,1273,Gln,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43049188:A:C,102852,96949,BRCA1,1780,Leu,Arg,1,Likely pathogenic,reviewed by expert panel
+17:43063362:A:G,131329,125791,BRCA1,1722,Ser,Pro,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32333016:A:G,131485,125947,BRCA2,513,Lys,Arg,0,Benign,reviewed by expert panel
+13:32363390:G:C,131706,126168,BRCA2,2730,Ala,Pro,1,Likely pathogenic,reviewed by expert panel
+13:32379878:G:C,131737,126199,BRCA2,3028,Ala,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32380116:G:T,131741,126203,BRCA2,3076,Gly,Val,1,Pathogenic,reviewed by expert panel
+16:23634870:T:C,132123,126613,PALB2,559,Gln,Arg,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23630140:C:G,132140,126630,PALB2,672,Glu,Gln,0,Benign,reviewed by expert panel
+16:23630019:G:A,132147,126637,PALB2,712,Ala,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23626394:G:A,132179,126669,PALB2,864,Pro,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23624049:C:T,132192,126682,PALB2,932,Val,Met,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23622972:C:T,132209,126699,PALB2,998,Gly,Glu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23621421:C:G,132218,126708,PALB2,1018,Glu,Asp,0,Benign,reviewed by expert panel
+16:23607965:C:G,132236,126726,PALB2,1083,Glu,Asp,0,Benign,reviewed by expert panel
+16:23635825:T:C,132275,126765,PALB2,241,Asn,Asp,0,Benign,reviewed by expert panel
+16:23635621:T:C,132290,126780,PALB2,309,Ile,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108248940:A:G,132786,127329,ATM,358,Asn,Ser,0,Benign,reviewed by expert panel
+11:108252824:C:T,132800,127343,ATM,604,Pro,Ser,0,Benign,reviewed by expert panel
+11:108257592:A:C,132806,127349,ATM,788,Ser,Arg,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108271261:T:C,132819,127362,ATM,978,Ser,Pro,0,Benign,reviewed by expert panel
+11:108235708:A:G,132830,127373,ATM,124,Ile,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108284405:G:A,132834,127377,ATM,1309,Ala,Thr,0,Benign,reviewed by expert panel
+11:108297326:A:G,132852,127395,ATM,1650,Asn,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108301698:C:T,132860,127403,ATM,1743,Thr,Ile,1,Pathogenic,reviewed by expert panel
+11:108310218:G:C,132869,127412,ATM,1941,Val,Leu,0,Likely benign,reviewed by expert panel
+11:108329112:C:T,132894,127437,ATM,2394,Ser,Leu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108345818:C:T,132916,127459,ATM,2832,Arg,Cys,1,Likely pathogenic,reviewed by expert panel
+22:28725338:T:C,133528,128071,CHEK2,117,Arg,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108254034:T:C,133903,128454,ATM,707,Ser,Pro,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108235716:T:A,133904,128455,ATM,126,Asp,Glu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108289623:C:T,133905,128456,ATM,1420,Leu,Phe,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108304735:G:A,133907,128458,ATM,1853,Asp,Asn,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108244000:G:C,136433,132685,ATM,182,Val,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108272729:C:G,136443,132695,ATM,1054,Pro,Arg,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108267276:T:C,136484,132736,ATM,858,Phe,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108251006:G:A,137341,133602,ATM,514,Gly,Asp,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108251865:C:G,137343,133604,ATM,546,Leu,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108259051:C:A,137346,133607,ATM,814,Asp,Glu,0,Benign,"criteria provided, multiple submitters, no conflicts"
+11:108267318:C:T,137349,133610,ATM,872,Pro,Ser,0,Benign,reviewed by expert panel
+11:108279589:A:G,137354,133615,ATM,1128,Gln,Arg,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108289005:C:T,137358,133619,ATM,1380,His,Tyr,0,Benign,"criteria provided, multiple submitters, no conflicts"
+11:108307915:G:A,137363,133624,ATM,1898,Arg,Gln,0,Likely benign,reviewed by expert panel
+11:108229267:A:C,137364,133625,ATM,92,Lys,Thr,0,Likely benign,reviewed by expert panel
+11:108315904:A:G,137367,133628,ATM,2030,Ile,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108317409:G:A,137368,133629,ATM,2079,Val,Ile,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108327664:T:C,137370,133631,ATM,2332,Leu,Pro,0,Benign,reviewed by expert panel
+13:32336826:T:C,137473,133734,BRCA2,824,Leu,Ser,0,Likely benign,reviewed by expert panel
+13:32355250:T:C,137477,133738,BRCA2,2466,Val,Ala,0,Benign,"criteria provided, multiple submitters, no conflicts"
+22:28695159:A:C,137631,133892,CHEK2,448,Ile,Ser,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108312440:G:A,150504,140790,ATM,1983,Ser,Asn,0,Benign,"criteria provided, multiple submitters, no conflicts"
+11:108315863:A:G,150537,140823,ATM,2016,Asp,Gly,1,Likely pathogenic,reviewed by expert panel
+13:32363370:A:T,150689,140975,BRCA2,2723,Asp,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32379839:A:G,150818,141104,BRCA2,3015,Lys,Glu,0,Benign,reviewed by expert panel
+11:108247029:A:G,150837,141123,ATM,323,Ile,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32357883:C:T,151049,141335,BRCA2,2587,Leu,Phe,0,Benign,reviewed by expert panel
+11:108272852:G:A,151236,141522,ATM,1095,Arg,Lys,1,Likely pathogenic,reviewed by expert panel
+11:108365360:G:A,151348,141634,ATM,3008,Arg,His,1,Likely pathogenic,reviewed by expert panel
+13:32355041:G:T,151443,141729,BRCA2,2396,Leu,Phe,0,Benign,reviewed by expert panel
+11:108335082:T:A,151474,141760,ATM,2708,Asp,Glu,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+22:28695800:T:G,151532,141818,CHEK2,390,Tyr,Ser,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108365359:C:T,151901,142187,ATM,3008,Arg,Cys,1,Likely pathogenic,reviewed by expert panel
+16:23630127:A:G,152024,142310,PALB2,676,Ile,Thr,0,Benign,reviewed by expert panel
+22:28711994:A:G,152162,142448,CHEK2,236,Leu,Pro,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+22:28725070:C:T,152238,142524,CHEK2,167,Gly,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32340087:A:G,152404,142690,BRCA2,1911,Asp,Gly,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108335105:T:C,152414,142700,ATM,2716,Val,Ala,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32357809:T:G,152498,142784,BRCA2,2562,Phe,Cys,1,Likely pathogenic,reviewed by expert panel
+11:108335080:G:A,152505,142791,ATM,2708,Asp,Asn,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108244022:G:A,152706,142992,ATM,189,Arg,Lys,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108227625:A:G,180376,181942,ATM,1,Met,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108227779:G:C,180378,181944,ATM,26,Glu,Gln,0,Likely benign,reviewed by expert panel
+11:108254011:A:G,180407,181850,ATM,699,Glu,Gly,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108284328:T:C,180449,181994,ATM,1283,Leu,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108289759:T:C,180457,181996,ATM,1465,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+11:108310222:C:T,180478,181999,ATM,1942,Ala,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108315911:G:A,180483,181974,ATM,2032,Arg,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108325416:C:T,180494,181981,ATM,2227,Arg,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108333955:C:A,180510,181984,ATM,2666,Thr,Asn,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108335104:G:T,180512,181985,ATM,2716,Val,Phe,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32326499:G:C,180554,182177,BRCA2,173,Gly,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045742:G:T,180812,182082,BRCA1,1843,Ala,Glu,1,Likely pathogenic,reviewed by expert panel
+17:43067625:T:C,181314,183179,BRCA1,1686,His,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108227625:A:C,183067,187213,ATM,1,Met,Leu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108227626:T:C,183068,187275,ATM,1,Met,Thr,1,Pathogenic,reviewed by expert panel
+11:108252858:T:C,183163,187501,ATM,615,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+11:108271074:T:G,183214,186574,ATM,950,Leu,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108272591:T:C,183226,186558,ATM,1046,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+11:108331498:G:C,183399,187613,ATM,2524,Ala,Pro,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108343246:G:A,183426,186351,ATM,2765,Gly,Ser,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108353805:A:G,183448,186276,ATM,2904,Glu,Gly,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32357926:A:G,183991,185651,BRCA2,2601,Tyr,Cys,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32370424:C:T,184027,185253,BRCA2,2785,Pro,Leu,0,Likely benign,reviewed by expert panel
+17:43045698:T:G,184864,183951,BRCA1,1858,Ile,Leu,0,Benign,reviewed by expert panel
+17:43093301:C:T,185029,187051,BRCA1,744,Ala,Thr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43094534:T:C,185085,184709,BRCA1,333,Thr,Ala,0,Benign,reviewed by expert panel
+17:43106456:C:A,185125,185705,BRCA1,71,Arg,Met,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115727:T:G,185127,183950,BRCA1,45,Lys,Gln,0,Benign,reviewed by expert panel
+17:43115759:G:A,185129,186913,BRCA1,34,Pro,Leu,1,Likely pathogenic,reviewed by expert panel
+11:108227627:G:A,186796,188901,ATM,1,Met,Ile,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108353826:C:T,196445,199662,ATM,2911,Thr,Ile,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32338148:T:A,205909,209217,BRCA2,1265,Cys,Ser,0,Benign,reviewed by expert panel
+13:32338964:G:A,205910,209218,BRCA2,1537,Glu,Lys,0,Benign,reviewed by expert panel
+11:108333943:T:A,212912,216025,ATM,2662,Val,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32394734:T:C,213090,216263,BRCA2,3101,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+17:43104122:C:G,222678,220023,BRCA1,147,Leu,Phe,0,Likely benign,reviewed by expert panel
+17:43104882:T:C,222681,220258,BRCA1,96,Asp,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43090970:A:G,226198,224433,BRCA1,1387,Ser,Pro,0,Likely benign,reviewed by expert panel
+17:43106476:A:C,226211,224427,BRCA1,64,Cys,Trp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057127:A:C,227558,225711,BRCA1,1734,Phe,Leu,1,Likely pathogenic,reviewed by expert panel
+11:108259064:T:C,227920,226114,ATM,819,Cys,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108245000:C:T,233943,229794,ATM,292,Pro,Leu,1,Likely pathogenic,reviewed by expert panel
+11:108272532:G:T,234072,234132,ATM,1026,Trp,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108330314:T:G,234318,231789,ATM,2470,Tyr,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108335063:T:G,234354,232389,ATM,2702,Ile,Arg,1,Likely pathogenic,reviewed by expert panel
+11:108345889:T:G,234387,231399,ATM,2855,Ser,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108353831:G:T,234400,230841,ATM,2913,Asp,Tyr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108365440:C:T,234433,232110,ATM,3035,Leu,Phe,1,Likely pathogenic,reviewed by expert panel
+13:32357919:G:A,234956,231552,BRCA2,2599,Glu,Lys,1,Likely pathogenic,reviewed by expert panel
+13:32362543:G:T,234957,232537,BRCA2,2609,Gly,Val,1,Likely pathogenic,reviewed by expert panel
+13:32362597:T:A,234958,230735,BRCA2,2627,Ile,Asn,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363367:C:A,234971,230821,BRCA2,2722,Thr,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32380106:G:T,235030,229909,BRCA2,3073,Asp,Tyr,1,Likely pathogenic,reviewed by expert panel
+16:23607864:C:T,235163,232594,PALB2,1117,Arg,Lys,1,Pathogenic,reviewed by expert panel
+17:43057129:A:T,235941,232047,BRCA1,1734,Phe,Ile,1,Likely pathogenic,reviewed by expert panel
+17:43063918:T:C,235945,232915,BRCA1,1703,Tyr,Cys,1,Likely pathogenic,reviewed by expert panel
+17:43090944:C:G,235979,232793,BRCA1,1395,Gln,His,1,Likely pathogenic,reviewed by expert panel
+17:43092733:C:G,236054,233288,BRCA1,933,Gly,Ala,0,Benign,reviewed by expert panel
+17:43094372:A:T,236139,231852,BRCA1,387,Ser,Thr,0,Benign,reviewed by expert panel
+17:43094792:T:C,236155,232600,BRCA1,247,Asn,Asp,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43115738:T:A,236179,230862,BRCA1,41,His,Leu,1,Likely pathogenic,reviewed by expert panel
+17:43124023:G:A,236182,232955,BRCA1,25,Pro,Leu,1,Likely pathogenic,reviewed by expert panel
+11:108332037:G:T,241022,236779,ATM,2596,Glu,Asp,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+16:23641156:A:G,242396,241558,PALB2,1,Met,Thr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057087:C:G,242759,240819,BRCA1,1748,Gly,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067658:G:A,242767,240811,BRCA1,1675,Thr,Ile,0,Benign,reviewed by expert panel
+16:23641157:T:C,244980,246182,PALB2,1,Met,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43076488:C:G,245029,245697,BRCA1,1495,Arg,Thr,1,Pathogenic,reviewed by expert panel
+17:43124065:A:C,245057,245973,BRCA1,11,Val,Gly,1,Likely pathogenic,reviewed by expert panel
+13:32394717:C:A,247260,252859,BRCA2,3095,Asp,Glu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063919:A:C,247285,252884,BRCA1,1703,Tyr,Asp,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063910:C:G,262100,267219,BRCA1,1706,Gly,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43063910:C:T,262101,267221,BRCA1,1706,Gly,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43051098:A:T,262926,267594,BRCA1,1766,Ile,Asn,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43106456:C:G,262989,267512,BRCA1,71,Arg,Thr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115743:A:C,262993,267497,BRCA1,39,Cys,Trp,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+16:23641155:C:T,358911,371919,PALB2,1,Met,Ile,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43070951:A:G,360718,373826,BRCA1,1655,Ser,Pro,1,Likely pathogenic,reviewed by expert panel
+13:32340896:G:A,375595,387276,BRCA2,2181,Gly,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108301706:G:A,398353,407510,ATM,1746,Gly,Arg,1,Pathogenic,reviewed by expert panel
+11:108335080:G:C,398447,407682,ATM,2708,Asp,His,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32341053:C:T,399312,409574,BRCA2,2233,Ala,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32362684:T:A,399364,409564,BRCA2,2656,Leu,Gln,1,Likely pathogenic,reviewed by expert panel
+13:32336837:T:C,399686,409559,BRCA2,828,Tyr,His,0,Likely benign,reviewed by expert panel
+13:32362593:T:A,399882,409541,BRCA2,2626,Trp,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115739:G:T,402573,409353,BRCA1,41,His,Asn,1,Likely pathogenic,reviewed by expert panel
+17:43051086:C:A,404710,417832,BRCA1,1770,Gly,Val,1,Pathogenic,reviewed by expert panel
+11:108317412:T:G,408186,421954,ATM,2080,Tyr,Asp,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108345810:C:T,408246,418777,ATM,2829,Pro,Leu,1,Likely pathogenic,reviewed by expert panel
+13:32357911:G:A,408983,421439,BRCA2,2596,Gly,Glu,1,Likely pathogenic,reviewed by expert panel
+13:32362591:G:T,408984,419217,BRCA2,2625,Arg,Ile,1,Likely pathogenic,reviewed by expert panel
+17:43045759:C:G,409942,421244,BRCA1,1837,Trp,Cys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115760:G:A,410034,418671,BRCA1,34,Pro,Ser,1,Likely pathogenic,reviewed by expert panel
+17:43124017:C:G,410036,418064,BRCA1,27,Cys,Ser,1,Likely pathogenic,reviewed by expert panel
+11:108345819:G:T,421820,430406,ATM,2832,Arg,Leu,1,Pathogenic,reviewed by expert panel
+13:32362593:T:C,421961,429208,BRCA2,2626,Trp,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32316462:T:A,424717,431282,BRCA2,1,Met,Lys,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43124094:C:T,424868,431194,BRCA1,1,Met,Ile,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32394805:C:T,427435,433840,BRCA2,3125,Leu,Phe,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045713:A:T,427518,433738,BRCA1,1853,Tyr,Asn,1,Likely pathogenic,reviewed by expert panel
+17:43067622:A:C,427536,433721,BRCA1,1687,Val,Gly,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32337281:T:A,429493,434527,BRCA2,976,Ser,Thr,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32337282:C:T,429494,434528,BRCA2,976,Ser,Phe,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32362574:G:C,432370,438744,BRCA2,2619,Trp,Cys,1,Likely pathogenic,reviewed by expert panel
+13:32394796:G:C,432830,439019,BRCA2,3122,Ala,Pro,1,Likely pathogenic,reviewed by expert panel
+17:43051113:A:C,432894,440481,BRCA1,1761,Phe,Cys,1,Likely pathogenic,reviewed by expert panel
+13:32332759:C:G,434961,441324,BRCA2,427,Asp,Glu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108332838:C:T,444715,449346,ATM,2622,Ala,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108244868:G:T,460822,453684,ATM,248,Arg,Leu,1,Likely pathogenic,reviewed by expert panel
+13:32380044:G:T,462872,462517,BRCA2,3052,Arg,Leu,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32337239:C:T,463014,462280,BRCA2,962,His,Tyr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43091864:G:A,467716,462619,BRCA1,1223,Leu,Phe,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43104883:C:G,468071,462596,BRCA1,96,Asp,His,1,Likely pathogenic,reviewed by expert panel
+17:43106477:C:G,468251,462571,BRCA1,64,Cys,Ser,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108251975:C:G,475618,482674,ATM,582,Phe,Leu,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108335108:A:G,475911,481225,ATM,2717,Lys,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108330261:T:C,476077,481101,ATM,2452,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+13:32333210:G:C,476659,482997,BRCA2,578,Gly,Arg,0,Likely benign,reviewed by expert panel
+13:32333274:C:T,476660,481597,BRCA2,599,Ser,Phe,0,Benign,reviewed by expert panel
+13:32336758:C:A,476711,485423,BRCA2,801,Asn,Lys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32339607:A:C,476848,479319,BRCA2,1751,Tyr,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32357911:G:T,476857,483092,BRCA2,2596,Gly,Val,1,Pathogenic,reviewed by expert panel
+13:32357920:A:G,476859,483130,BRCA2,2599,Glu,Gly,1,Likely pathogenic,reviewed by expert panel
+13:32338505:T:G,476999,481593,BRCA2,1384,Leu,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32332550:G:A,477173,480892,BRCA2,358,Val,Met,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32370445:T:G,477236,481525,BRCA2,2792,Leu,Arg,1,Likely pathogenic,reviewed by expert panel
+13:32338793:T:C,477318,479343,BRCA2,1480,Tyr,His,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32363366:A:G,477510,479367,BRCA2,2722,Thr,Ala,1,Likely pathogenic,reviewed by expert panel
+17:43067632:T:C,478569,485376,BRCA1,1684,Thr,Ala,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43091596:G:C,478651,479229,BRCA1,1312,Thr,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43094294:A:C,478690,479198,BRCA1,413,Leu,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43093324:T:C,478731,481433,BRCA1,736,Glu,Gly,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43124017:C:A,478848,481469,BRCA1,27,Cys,Phe,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057114:C:T,479256,479223,BRCA1,1739,Asp,Asn,0,Likely benign,reviewed by expert panel
+11:108317377:T:C,482836,489568,ATM,2068,Leu,Ser,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32363211:C:G,482844,489785,BRCA2,2670,Ser,Trp,1,Pathogenic,reviewed by expert panel
+13:32362672:T:G,482947,489784,BRCA2,2652,Val,Gly,1,Likely pathogenic,reviewed by expert panel
+11:108281168:G:T,484300,490539,ATM,1192,Lys,Asn,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32376688:A:T,484602,491359,BRCA2,2884,Tyr,Phe,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108345870:G:C,484709,490737,ATM,2849,Arg,Pro,1,Likely pathogenic,reviewed by expert panel
+17:43091705:A:C,506086,506525,BRCA1,1276,Leu,Val,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32333153:G:A,508879,518255,BRCA2,559,Asp,Asn,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32340185:A:G,527976,531537,BRCA2,1944,Lys,Glu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32338128:T:G,528111,531276,BRCA2,1258,Ile,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43067626:G:A,531064,531444,BRCA1,1686,His,Tyr,1,Likely pathogenic,reviewed by expert panel
+17:43124044:A:C,531135,531241,BRCA1,18,Met,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057093:G:C,531162,531399,BRCA1,1746,His,Asp,1,Likely pathogenic,reviewed by expert panel
+17:43063358:A:G,531292,531248,BRCA1,1723,Ile,Thr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32363367:C:T,535743,545487,BRCA2,2722,Thr,Ile,1,Likely pathogenic,reviewed by expert panel
+11:108332762:G:T,545732,557639,ATM,2597,Asp,Tyr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362584:C:T,568460,573433,BRCA2,2623,His,Tyr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115739:G:A,569193,580736,BRCA1,41,His,Tyr,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362564:C:T,618146,630829,BRCA2,2616,Ser,Phe,1,Pathogenic,reviewed by expert panel
+13:32398751:C:T,618211,631384,BRCA2,3413,Thr,Ile,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43063874:A:C,618559,627968,BRCA1,1718,Trp,Gly,1,Likely pathogenic,reviewed by expert panel
+17:43063886:C:A,618561,631061,BRCA1,1714,Val,Phe,1,Likely pathogenic,reviewed by expert panel
+17:43092619:T:C,618626,628452,BRCA1,971,His,Arg,0,Benign,reviewed by expert panel
+11:108335003:C:G,639644,644144,ATM,2682,Thr,Ser,1,Pathogenic,reviewed by expert panel
+11:108335882:A:C,639649,646274,ATM,2730,Gln,Pro,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43049167:C:T,645920,662455,BRCA1,1787,Cys,Tyr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43094057:T:C,646028,660456,BRCA1,492,Ile,Val,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43106529:A:G,646060,651975,BRCA1,47,Cys,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43124027:A:C,646063,649351,BRCA1,24,Cys,Gly,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43124027:A:T,646064,638952,BRCA1,24,Cys,Ser,1,Likely pathogenic,reviewed by expert panel
+13:32379348:T:G,656204,669147,BRCA2,2929,Leu,Trp,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43057072:T:C,789611,801086,BRCA1,1753,Arg,Gly,1,Likely pathogenic,reviewed by expert panel
+13:32336923:T:A,791311,802928,BRCA2,856,Asn,Lys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32340938:G:A,791323,802940,BRCA2,2195,Gly,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32376771:G:A,800790,812552,BRCA2,2912,Ala,Thr,0,Benign,reviewed by expert panel
+17:43091450:T:A,800791,812551,BRCA1,1361,Met,Leu,0,Benign,reviewed by expert panel
+17:43094640:C:A,800792,812549,BRCA1,297,Met,Ile,0,Benign,reviewed by expert panel
+11:108343247:G:T,810693,827559,ATM,2765,Gly,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32337932:G:T,811484,823949,BRCA2,1193,Ala,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32339502:A:G,811561,825477,BRCA2,1716,Tyr,Cys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32362572:T:C,811694,827289,BRCA2,2619,Trp,Arg,1,Likely pathogenic,reviewed by expert panel
+17:43091536:C:T,813710,824466,BRCA1,1332,Gly,Glu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43104887:C:A,813906,821868,BRCA1,94,Gln,His,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43124017:C:T,813918,827453,BRCA1,27,Cys,Tyr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108227683:C:G,837599,864485,ATM,20,Ala,Gly,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32355189:A:G,840806,848086,BRCA2,2446,Lys,Glu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43045761:A:T,845361,853483,BRCA1,1837,Trp,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43045748:C:A,853159,869004,BRCA1,1841,Ser,Ile,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43047643:C:A,853268,868922,BRCA1,1823,Ala,Ser,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057101:C:T,853746,867253,BRCA1,1743,Gly,Glu,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057117:C:G,853771,865165,BRCA1,1738,Gly,Arg,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43057123:C:A,853783,867843,BRCA1,1736,Val,Phe,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067616:A:T,854042,864899,BRCA1,1689,Met,Lys,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43067626:G:C,854060,867583,BRCA1,1686,His,Asp,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43071017:T:C,854406,865661,BRCA1,1633,Ser,Gly,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43104882:T:A,854438,868827,BRCA1,96,Asp,Val,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43115779:A:C,854866,867463,BRCA1,27,Cys,Trp,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43124041:T:G,854909,867727,BRCA1,19,Gln,Pro,1,Likely pathogenic,reviewed by expert panel
+11:108332852:T:C,858805,870645,ATM,2627,Tyr,His,1,Likely pathogenic,reviewed by expert panel
+13:32362585:A:T,912318,922959,BRCA2,2623,His,Leu,1,Likely pathogenic,reviewed by expert panel
+11:108345889:T:A,947286,961847,ATM,2855,Ser,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362605:A:C,983649,995948,BRCA2,2630,Lys,Gln,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32362609:T:C,995562,1005003,BRCA2,2631,Leu,Pro,1,Pathogenic,reviewed by expert panel
+11:108272816:A:G,1009387,1013733,ATM,1083,His,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108343253:T:C,1009466,1023669,ATM,2767,Leu,Pro,1,Likely pathogenic,reviewed by expert panel
+11:108271258:T:C,1015220,1027443,ATM,977,Cys,Arg,1,Likely pathogenic,reviewed by expert panel
+13:32338154:G:A,1038226,1050590,BRCA2,1267,Asp,Asn,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108335854:G:A,1046997,1054111,ATM,2721,Asp,Asn,1,Likely pathogenic,reviewed by expert panel
+13:32379412:G:C,1157136,1169136,BRCA2,2950,Lys,Asn,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32363445:G:T,1161031,1171382,BRCA2,2748,Gly,Val,1,Likely pathogenic,reviewed by expert panel
+13:32339568:C:T,1164442,1175141,BRCA2,1738,Thr,Ile,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32380088:C:T,1230149,1582641,BRCA2,3067,Pro,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108335108:A:C,1368874,1495088,ATM,2717,Lys,Thr,1,Likely pathogenic,reviewed by expert panel
+11:108249102:G:C,1449478,1507188,ATM,412,Trp,Ser,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108343371:G:T,1451526,1481088,ATM,2806,Met,Ile,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32370556:A:C,1478167,1484629,BRCA2,2829,Gln,Pro,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32338876:G:C,1530229,1671339,BRCA2,1507,Gln,His,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32379401:G:A,1578375,1651000,BRCA2,2947,Glu,Lys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32379510:A:T,1678529,1686523,BRCA2,2983,Asp,Val,0,Likely benign,reviewed by expert panel
+17:43091803:C:G,1707313,1708959,BRCA1,1243,Arg,Thr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43092473:G:A,1708159,1709805,BRCA1,1020,Pro,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32338414:A:C,1708402,1710049,BRCA2,1353,Glu,Asp,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23641111:T:G,1770738,1713226,PALB2,16,Lys,Thr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43091981:C:T,1786280,1732593,BRCA1,1184,Gly,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32338442:A:C,1787534,1737670,BRCA2,1363,Asn,His,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43091927:A:G,1796217,1733143,BRCA1,1202,Tyr,His,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43104150:A:C,1797390,1738154,BRCA1,138,Leu,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32339837:A:G,1800109,1747811,BRCA2,1828,Lys,Glu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32340561:T:C,1804047,1752192,BRCA2,2069,Leu,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32339164:C:A,1805385,1743239,BRCA2,1603,Asn,Lys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32340137:G:C,1810535,1749615,BRCA2,1928,Glu,Gln,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32340163:G:T,1810741,1749822,BRCA2,1936,Met,Ile,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32341181:C:G,1815156,1755661,BRCA2,2276,Pro,Ala,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108327758:G:C,1819075,1757070,ATM,2363,Lys,Asn,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+17:43094063:G:A,1833188,1773294,BRCA1,490,Pro,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32336598:A:G,1844368,1788306,BRCA2,748,Tyr,Cys,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32336292:G:A,1846348,1782985,BRCA2,646,Ser,Asn,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32336487:G:T,1847184,1786435,BRCA2,711,Cys,Phe,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32337057:T:C,1849156,1794947,BRCA2,901,Leu,Pro,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43092828:A:C,1849167,1794958,BRCA1,901,Phe,Leu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43094458:A:G,1849779,1784220,BRCA1,358,Leu,Pro,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32336878:A:T,1851617,1792567,BRCA2,841,Arg,Ser,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43092629:G:C,1854387,1797469,BRCA1,968,Pro,Ala,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43092670:A:T,1855543,1796968,BRCA1,954,Leu,Gln,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+16:23641156:A:C,1855953,1798683,PALB2,1,Met,Arg,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108332899:A:T,1984584,1929577,ATM,2642,Arg,Ser,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32332428:C:G,2062111,2004176,BRCA2,317,Thr,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108343247:G:C,2143415,2082903,ATM,2765,Gly,Ala,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32319101:G:C,2154117,2098802,BRCA2,31,Trp,Ser,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+22:28725070:C:G,2750804,2583233,CHEK2,167,Gly,Arg,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108227627:G:C,3307620,3148372,ATM,1,Met,Ile,1,Pathogenic,"criteria provided, multiple submitters, no conflicts"
+16:23626260:T:G,3574693,3413470,PALB2,908,Lys,Asn,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+11:108272852:G:C,4170286,4056348,ATM,1095,Arg,Thr,1,Likely pathogenic,reviewed by expert panel
+13:32370452:C:A,4740711,4628351,BRCA2,2794,Phe,Leu,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32370529:T:C,4740772,4628412,BRCA2,2820,Val,Ala,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32333195:G:A,4740940,4628581,BRCA2,573,Ala,Thr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43094577:A:C,4746872,4625758,BRCA1,318,His,Gln,0,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts"
+13:32370557:G:C,4798936,4687466,BRCA2,2829,Gln,His,1,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+11:108353820:G:C,4827878,4709882,ATM,2909,Arg,Thr,1,Likely pathogenic,"criteria provided, multiple submitters, no conflicts"
+13:32379843:C:A,4942621,4826890,BRCA2,3016,Ser,Tyr,0,Likely benign,"criteria provided, multiple submitters, no conflicts"
+17:43093031:C:T,4946411,4828051,BRCA1,834,Gly,Arg,0,Likely benign,"criteria provided, multiple submitters, no conflicts"

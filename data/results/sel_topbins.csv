@@ -1,0 +1,241 @@
+test_gene,scheme,setting,model,side,bin,n,mean_pred_prob,observed_lof_rate
+BRCA2,A_clinvar_other_genes,independent,lgbm,predicted pathogenic,least confident third,834,0.7072105037144117,0.09232613908872901
+BRCA2,A_clinvar_other_genes,independent,lgbm,predicted pathogenic,middle third,834,0.933469845757146,0.19904076738609114
+BRCA2,A_clinvar_other_genes,independent,lgbm,predicted pathogenic,most confident third,834,0.9825640006639598,0.3273381294964029
+BRCA2,A_clinvar_other_genes,independent,lgbm,predicted benign,least confident third,663,0.3360242373938156,0.0784313725490196
+BRCA2,A_clinvar_other_genes,independent,lgbm,predicted benign,middle third,662,0.09242084852811532,0.03172205438066465
+BRCA2,A_clinvar_other_genes,independent,lgbm,predicted benign,most confident third,663,0.0197443869194943,0.033182503770739065
+BRCA2,A_clinvar_other_genes,independent,lr,predicted pathogenic,least confident third,848,0.704461755375838,0.07075471698113207
+BRCA2,A_clinvar_other_genes,independent,lr,predicted pathogenic,middle third,848,0.9376993022909857,0.1580188679245283
+BRCA2,A_clinvar_other_genes,independent,lr,predicted pathogenic,most confident third,848,0.9904616425331229,0.3785377358490566
+BRCA2,A_clinvar_other_genes,independent,lr,predicted benign,least confident third,649,0.34903326960637093,0.06471494607087827
+BRCA2,A_clinvar_other_genes,independent,lr,predicted benign,middle third,648,0.1199074474077487,0.046296296296296294
+BRCA2,A_clinvar_other_genes,independent,lr,predicted benign,most confident third,649,0.01740286217518749,0.03697996918335902
+BRCA2,A_clinvar_other_genes,independent_noaf,lgbm,predicted pathogenic,least confident third,549,0.6377661074686961,0.12750455373406194
+BRCA2,A_clinvar_other_genes,independent_noaf,lgbm,predicted pathogenic,middle third,549,0.8158460456225153,0.26229508196721313
+BRCA2,A_clinvar_other_genes,independent_noaf,lgbm,predicted pathogenic,most confident third,548,0.9081797985540121,0.40875912408759124
+BRCA2,A_clinvar_other_genes,independent_noaf,lgbm,predicted benign,least confident third,948,0.2638854420632609,0.08544303797468354
+BRCA2,A_clinvar_other_genes,independent_noaf,lgbm,predicted benign,middle third,948,0.05543845113862362,0.060126582278481014
+BRCA2,A_clinvar_other_genes,independent_noaf,lgbm,predicted benign,most confident third,948,0.019198047688961578,0.03691983122362869
+BRCA2,A_clinvar_other_genes,independent_noaf,lr,predicted pathogenic,least confident third,561,0.6141439567920083,0.11586452762923351
+BRCA2,A_clinvar_other_genes,independent_noaf,lr,predicted pathogenic,middle third,558,0.8012859444095722,0.24910394265232974
+BRCA2,A_clinvar_other_genes,independent_noaf,lr,predicted pathogenic,most confident third,560,0.9178751976531089,0.44821428571428573
+BRCA2,A_clinvar_other_genes,independent_noaf,lr,predicted benign,least confident third,938,0.30839205791409,0.06823027718550106
+BRCA2,A_clinvar_other_genes,independent_noaf,lr,predicted benign,middle third,936,0.06973463736400841,0.05982905982905983
+BRCA2,A_clinvar_other_genes,independent_noaf,lr,predicted benign,most confident third,937,0.008586981598348717,0.0384204909284952
+BRCA2,A_clinvar_other_genes,predictors,lgbm,predicted pathogenic,least confident third,693,0.6454988744105495,0.08802308802308802
+BRCA2,A_clinvar_other_genes,predictors,lgbm,predicted pathogenic,middle third,692,0.8789219400521843,0.14884393063583815
+BRCA2,A_clinvar_other_genes,predictors,lgbm,predicted pathogenic,most confident third,693,0.9824739001495012,0.49783549783549785
+BRCA2,A_clinvar_other_genes,predictors,lgbm,predicted benign,least confident third,804,0.3176337666183699,0.05472636815920398
+BRCA2,A_clinvar_other_genes,predictors,lgbm,predicted benign,middle third,804,0.08959698341728582,0.03482587064676617
+BRCA2,A_clinvar_other_genes,predictors,lgbm,predicted benign,most confident third,804,0.01913079516629541,0.03731343283582089
+BRCA2,A_clinvar_other_genes,predictors,lr,predicted pathogenic,least confident third,721,0.670870965522507,0.08460471567267684
+BRCA2,A_clinvar_other_genes,predictors,lr,predicted pathogenic,middle third,721,0.9184251437060299,0.14147018030513175
+BRCA2,A_clinvar_other_genes,predictors,lr,predicted pathogenic,most confident third,721,0.9922671053230082,0.49514563106796117
+BRCA2,A_clinvar_other_genes,predictors,lr,predicted benign,least confident third,776,0.314334580580016,0.05025773195876289
+BRCA2,A_clinvar_other_genes,predictors,lr,predicted benign,middle third,775,0.06768067833006482,0.03354838709677419
+BRCA2,A_clinvar_other_genes,predictors,lr,predicted benign,most confident third,776,0.00772448917645415,0.03350515463917526
+BRCA2,B_plus_brca1_sge,independent,lgbm,predicted pathogenic,least confident third,506,0.6158507278185053,0.15217391304347827
+BRCA2,B_plus_brca1_sge,independent,lgbm,predicted pathogenic,middle third,505,0.8165159943876509,0.25742574257425743
+BRCA2,B_plus_brca1_sge,independent,lgbm,predicted pathogenic,most confident third,505,0.9009592870982767,0.4495049504950495
+BRCA2,B_plus_brca1_sge,independent,lgbm,predicted benign,least confident third,992,0.3087264645447553,0.08165322580645161
+BRCA2,B_plus_brca1_sge,independent,lgbm,predicted benign,middle third,991,0.1174418784421921,0.05953582240161453
+BRCA2,B_plus_brca1_sge,independent,lgbm,predicted benign,most confident third,991,0.044179809187395044,0.03733602421796166
+BRCA2,B_plus_brca1_sge,independent,lr,predicted pathogenic,least confident third,534,0.5990943518271664,0.13295880149812733
+BRCA2,B_plus_brca1_sge,independent,lr,predicted pathogenic,middle third,533,0.7746486023074746,0.28142589118198874
+BRCA2,B_plus_brca1_sge,independent,lr,predicted pathogenic,most confident third,534,0.915056916184443,0.42696629213483145
+BRCA2,B_plus_brca1_sge,independent,lr,predicted benign,least confident third,963,0.3280987657110575,0.0778816199376947
+BRCA2,B_plus_brca1_sge,independent,lr,predicted benign,middle third,963,0.10464823681059243,0.055036344755970926
+BRCA2,B_plus_brca1_sge,independent,lr,predicted benign,most confident third,963,0.02368668063342226,0.035306334371754934
+BRCA2,B_plus_brca1_sge,independent_noaf,lgbm,predicted pathogenic,least confident third,445,0.6229108715026394,0.1752808988764045
+BRCA2,B_plus_brca1_sge,independent_noaf,lgbm,predicted pathogenic,middle third,443,0.7895643236632099,0.2866817155756208
+BRCA2,B_plus_brca1_sge,independent_noaf,lgbm,predicted pathogenic,most confident third,444,0.864082793551431,0.47072072072072074
+BRCA2,B_plus_brca1_sge,independent_noaf,lgbm,predicted benign,least confident third,1053,0.2827180524318965,0.09211775878442545
+BRCA2,B_plus_brca1_sge,independent_noaf,lgbm,predicted benign,middle third,1052,0.08502688031057719,0.06273764258555133
+BRCA2,B_plus_brca1_sge,independent_noaf,lgbm,predicted benign,most confident third,1053,0.0322719734803734,0.032288698955365625
+BRCA2,B_plus_brca1_sge,independent_noaf,lr,predicted pathogenic,least confident third,447,0.5763701356151406,0.1610738255033557
+BRCA2,B_plus_brca1_sge,independent_noaf,lr,predicted pathogenic,middle third,446,0.7343483203626603,0.3273542600896861
+BRCA2,B_plus_brca1_sge,independent_noaf,lr,predicted pathogenic,most confident third,447,0.8804271965223032,0.4541387024608501
+BRCA2,B_plus_brca1_sge,independent_noaf,lr,predicted benign,least confident third,1050,0.3198650208189079,0.08952380952380952
+BRCA2,B_plus_brca1_sge,independent_noaf,lr,predicted benign,middle third,1050,0.1036429728148693,0.054285714285714284
+BRCA2,B_plus_brca1_sge,independent_noaf,lr,predicted benign,most confident third,1050,0.02727886551210358,0.037142857142857144
+BRCA2,B_plus_brca1_sge,predictors,lgbm,predicted pathogenic,least confident third,384,0.620223371146752,0.1640625
+BRCA2,B_plus_brca1_sge,predictors,lgbm,predicted pathogenic,middle third,383,0.8134757751677937,0.2924281984334204
+BRCA2,B_plus_brca1_sge,predictors,lgbm,predicted pathogenic,most confident third,383,0.9411623895237411,0.660574412532637
+BRCA2,B_plus_brca1_sge,predictors,lgbm,predicted benign,least confident third,1114,0.20346346750854402,0.08617594254937164
+BRCA2,B_plus_brca1_sge,predictors,lgbm,predicted benign,middle third,1113,0.05005479473592928,0.04941599281221923
+BRCA2,B_plus_brca1_sge,predictors,lgbm,predicted benign,most confident third,1113,0.023465485228462264,0.028751123090745734
+BRCA2,B_plus_brca1_sge,predictors,lr,predicted pathogenic,least confident third,356,0.590999488942255,0.23595505617977527
+BRCA2,B_plus_brca1_sge,predictors,lr,predicted pathogenic,middle third,355,0.7969590705600005,0.3464788732394366
+BRCA2,B_plus_brca1_sge,predictors,lr,predicted pathogenic,most confident third,356,0.9321090067115008,0.6348314606741573
+BRCA2,B_plus_brca1_sge,predictors,lr,predicted benign,least confident third,1141,0.2646726275658072,0.0876424189307625
+BRCA2,B_plus_brca1_sge,predictors,lr,predicted benign,middle third,1141,0.0516460463460616,0.03418054338299737
+BRCA2,B_plus_brca1_sge,predictors,lr,predicted benign,most confident third,1141,0.013138905699494313,0.03418054338299737
+BRCA2,C_clinvar_incl_brca2,independent,lgbm,predicted pathogenic,least confident third,974,0.7001242616767882,0.0811088295687885
+BRCA2,C_clinvar_incl_brca2,independent,lgbm,predicted pathogenic,middle third,973,0.9229352115654657,0.1500513874614594
+BRCA2,C_clinvar_incl_brca2,independent,lgbm,predicted pathogenic,most confident third,973,0.987894205811028,0.328879753340185
+BRCA2,C_clinvar_incl_brca2,independent,lgbm,predicted benign,least confident third,524,0.1812571456339736,0.061068702290076333
+BRCA2,C_clinvar_incl_brca2,independent,lgbm,predicted benign,middle third,523,0.012567214805840119,0.032504780114722756
+BRCA2,C_clinvar_incl_brca2,independent,lgbm,predicted benign,most confident third,523,0.002480871643233216,0.032504780114722756
+BRCA2,C_clinvar_incl_brca2,independent,lr,predicted pathogenic,least confident third,938,0.7108707946381282,0.06609808102345416
+BRCA2,C_clinvar_incl_brca2,independent,lr,predicted pathogenic,middle third,937,0.9295517006321659,0.14087513340448238
+BRCA2,C_clinvar_incl_brca2,independent,lr,predicted pathogenic,most confident third,938,0.986978424011404,0.3603411513859275
+BRCA2,C_clinvar_incl_brca2,independent,lr,predicted benign,least confident third,559,0.3179927844418782,0.06976744186046512
+BRCA2,C_clinvar_incl_brca2,independent,lr,predicted benign,middle third,559,0.07155325812697073,0.03577817531305903
+BRCA2,C_clinvar_incl_brca2,independent,lr,predicted benign,most confident third,559,0.006346917419721591,0.03577817531305903
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lgbm,predicted pathogenic,least confident third,609,0.6348677490654182,0.10837438423645321
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lgbm,predicted pathogenic,middle third,609,0.8387829874078695,0.270935960591133
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lgbm,predicted pathogenic,most confident third,609,0.9421681733920085,0.37110016420361247
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lgbm,predicted benign,least confident third,888,0.29328302640033554,0.08333333333333333
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lgbm,predicted benign,middle third,888,0.07042983729573096,0.059684684684684686
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lgbm,predicted benign,most confident third,887,0.015744641087884956,0.030439684329199548
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lr,predicted pathogenic,least confident third,597,0.6206234639314032,0.10552763819095477
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lr,predicted pathogenic,middle third,596,0.8253160442107829,0.2348993288590604
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lr,predicted pathogenic,most confident third,596,0.9374249490929989,0.43456375838926176
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lr,predicted benign,least confident third,901,0.3098409798915862,0.06770255271920089
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lr,predicted benign,middle third,900,0.06267167180094878,0.06
+BRCA2,C_clinvar_incl_brca2,independent_noaf,lr,predicted benign,most confident third,900,0.005246359906957269,0.03777777777777778
+BRCA2,C_clinvar_incl_brca2,predictors,lgbm,predicted pathogenic,least confident third,734,0.6809872947731207,0.08310626702997276
+BRCA2,C_clinvar_incl_brca2,predictors,lgbm,predicted pathogenic,middle third,733,0.9058247860640644,0.14733969986357434
+BRCA2,C_clinvar_incl_brca2,predictors,lgbm,predicted pathogenic,most confident third,733,0.9880473827216051,0.48840381991814463
+BRCA2,C_clinvar_incl_brca2,predictors,lgbm,predicted benign,least confident third,764,0.27134958952536103,0.041884816753926704
+BRCA2,C_clinvar_incl_brca2,predictors,lgbm,predicted benign,middle third,763,0.04819989613085197,0.0327653997378768
+BRCA2,C_clinvar_incl_brca2,predictors,lgbm,predicted benign,most confident third,763,0.008218507605661889,0.035386631716906945
+BRCA2,C_clinvar_incl_brca2,predictors,lr,predicted pathogenic,least confident third,725,0.7850928394254598,0.09379310344827586
+BRCA2,C_clinvar_incl_brca2,predictors,lr,predicted pathogenic,middle third,723,0.940292940726763,0.17012448132780084
+BRCA2,C_clinvar_incl_brca2,predictors,lr,predicted pathogenic,most confident third,724,0.9933497817131616,0.46408839779005523
+BRCA2,C_clinvar_incl_brca2,predictors,lr,predicted benign,least confident third,773,0.24667406365652306,0.04139715394566624
+BRCA2,C_clinvar_incl_brca2,predictors,lr,predicted benign,middle third,773,0.04850591048554375,0.03363518758085381
+BRCA2,C_clinvar_incl_brca2,predictors,lr,predicted benign,most confident third,772,0.004070074440324523,0.03367875647668394
+BRCA1,A_clinvar_other_genes,independent,lgbm,predicted pathogenic,least confident third,402,0.6499498171128968,0.13930348258706468
+BRCA1,A_clinvar_other_genes,independent,lgbm,predicted pathogenic,middle third,401,0.8711150010402622,0.29925187032418954
+BRCA1,A_clinvar_other_genes,independent,lgbm,predicted pathogenic,most confident third,401,0.967146552532295,0.571072319201995
+BRCA1,A_clinvar_other_genes,independent,lgbm,predicted benign,least confident third,238,0.2819999641863962,0.07142857142857142
+BRCA1,A_clinvar_other_genes,independent,lgbm,predicted benign,middle third,237,0.06915722472617375,0.08016877637130802
+BRCA1,A_clinvar_other_genes,independent,lgbm,predicted benign,most confident third,238,0.024871908827767915,0.0
+BRCA1,A_clinvar_other_genes,independent,lr,predicted pathogenic,least confident third,393,0.6229591476790421,0.13486005089058525
+BRCA1,A_clinvar_other_genes,independent,lr,predicted pathogenic,middle third,392,0.835517702401493,0.30612244897959184
+BRCA1,A_clinvar_other_genes,independent,lr,predicted pathogenic,most confident third,393,0.9518215647510212,0.5954198473282443
+BRCA1,A_clinvar_other_genes,independent,lr,predicted benign,least confident third,248,0.3959210513661047,0.07258064516129033
+BRCA1,A_clinvar_other_genes,independent,lr,predicted benign,middle third,245,0.16605458486516853,0.044897959183673466
+BRCA1,A_clinvar_other_genes,independent,lr,predicted benign,most confident third,246,0.02448142586860137,0.02032520325203252
+BRCA1,A_clinvar_other_genes,independent_noaf,lgbm,predicted pathogenic,least confident third,243,0.6064369129576945,0.34156378600823045
+BRCA1,A_clinvar_other_genes,independent_noaf,lgbm,predicted pathogenic,middle third,242,0.7934750729954011,0.4669421487603306
+BRCA1,A_clinvar_other_genes,independent_noaf,lgbm,predicted pathogenic,most confident third,243,0.89957279171815,0.5720164609053497
+BRCA1,A_clinvar_other_genes,independent_noaf,lgbm,predicted benign,least confident third,397,0.3553260203820981,0.16876574307304787
+BRCA1,A_clinvar_other_genes,independent_noaf,lgbm,predicted benign,middle third,396,0.11405596636869617,0.06313131313131314
+BRCA1,A_clinvar_other_genes,independent_noaf,lgbm,predicted benign,most confident third,396,0.02154572576541541,0.03535353535353535
+BRCA1,A_clinvar_other_genes,independent_noaf,lr,predicted pathogenic,least confident third,236,0.5919227437292678,0.2923728813559322
+BRCA1,A_clinvar_other_genes,independent_noaf,lr,predicted pathogenic,middle third,236,0.7616048757507478,0.4872881355932203
+BRCA1,A_clinvar_other_genes,independent_noaf,lr,predicted pathogenic,most confident third,236,0.8804645435346399,0.673728813559322
+BRCA1,A_clinvar_other_genes,independent_noaf,lr,predicted benign,least confident third,403,0.36889648913096734,0.13399503722084366
+BRCA1,A_clinvar_other_genes,independent_noaf,lr,predicted benign,middle third,403,0.15506594873899632,0.07692307692307693
+BRCA1,A_clinvar_other_genes,independent_noaf,lr,predicted benign,most confident third,403,0.02471338969430137,0.03225806451612903
+BRCA1,A_clinvar_other_genes,predictors,lgbm,predicted pathogenic,least confident third,342,0.7264821418550903,0.11403508771929824
+BRCA1,A_clinvar_other_genes,predictors,lgbm,predicted pathogenic,middle third,341,0.9504038148170084,0.3489736070381232
+BRCA1,A_clinvar_other_genes,predictors,lgbm,predicted pathogenic,most confident third,341,0.9867020861495136,0.7565982404692082
+BRCA1,A_clinvar_other_genes,predictors,lgbm,predicted benign,least confident third,298,0.34280431512798815,0.03691275167785235
+BRCA1,A_clinvar_other_genes,predictors,lgbm,predicted benign,middle third,297,0.11088864161124515,0.04040404040404041
+BRCA1,A_clinvar_other_genes,predictors,lgbm,predicted benign,most confident third,298,0.029781799417961247,0.006711409395973154
+BRCA1,A_clinvar_other_genes,predictors,lr,predicted pathogenic,least confident third,402,0.6543708409159602,0.06218905472636816
+BRCA1,A_clinvar_other_genes,predictors,lr,predicted pathogenic,middle third,402,0.8909663872842294,0.26865671641791045
+BRCA1,A_clinvar_other_genes,predictors,lr,predicted pathogenic,most confident third,402,0.9825834184003308,0.7189054726368159
+BRCA1,A_clinvar_other_genes,predictors,lr,predicted benign,least confident third,237,0.3927348191384182,0.046413502109704644
+BRCA1,A_clinvar_other_genes,predictors,lr,predicted benign,middle third,238,0.15398273834208537,0.029411764705882353
+BRCA1,A_clinvar_other_genes,predictors,lr,predicted benign,most confident third,236,0.03220889502802163,0.00423728813559322
+BRCA1,B_plus_brca2_sge,independent,lgbm,predicted pathogenic,least confident third,33,0.516472614787923,0.696969696969697
+BRCA1,B_plus_brca2_sge,independent,lgbm,predicted pathogenic,middle third,32,0.5510992873095544,0.78125
+BRCA1,B_plus_brca2_sge,independent,lgbm,predicted pathogenic,most confident third,33,0.6112178231733737,0.7878787878787878
+BRCA1,B_plus_brca2_sge,independent,lgbm,predicted benign,least confident third,607,0.282294044630395,0.4415156507413509
+BRCA1,B_plus_brca2_sge,independent,lgbm,predicted benign,middle third,606,0.09619319371592377,0.12871287128712872
+BRCA1,B_plus_brca2_sge,independent,lgbm,predicted benign,most confident third,606,0.03041868125889721,0.034653465346534656
+BRCA1,B_plus_brca2_sge,independent,lr,predicted pathogenic,least confident third,30,0.5404129405718021,0.8
+BRCA1,B_plus_brca2_sge,independent,lr,predicted pathogenic,middle third,30,0.5968286640653163,0.7333333333333333
+BRCA1,B_plus_brca2_sge,independent,lr,predicted pathogenic,most confident third,30,0.6905781062776579,0.9333333333333333
+BRCA1,B_plus_brca2_sge,independent,lr,predicted benign,least confident third,609,0.26186380942256254,0.42036124794745483
+BRCA1,B_plus_brca2_sge,independent,lr,predicted benign,middle third,609,0.08126769411459353,0.14942528735632185
+BRCA1,B_plus_brca2_sge,independent,lr,predicted benign,most confident third,609,0.026261683375281262,0.03284072249589491
+BRCA1,B_plus_brca2_sge,independent_noaf,lgbm,predicted pathogenic,least confident third,19,0.5096411371701468,0.7368421052631579
+BRCA1,B_plus_brca2_sge,independent_noaf,lgbm,predicted pathogenic,middle third,17,0.5385497221038908,0.8235294117647058
+BRCA1,B_plus_brca2_sge,independent_noaf,lgbm,predicted pathogenic,most confident third,18,0.5999884518333914,0.7777777777777778
+BRCA1,B_plus_brca2_sge,independent_noaf,lgbm,predicted benign,least confident third,621,0.28534580946287547,0.47987117552334946
+BRCA1,B_plus_brca2_sge,independent_noaf,lgbm,predicted benign,middle third,622,0.08898843546202692,0.12861736334405144
+BRCA1,B_plus_brca2_sge,independent_noaf,lgbm,predicted benign,most confident third,620,0.029473889551722768,0.03387096774193549
+BRCA1,B_plus_brca2_sge,independent_noaf,lr,predicted pathogenic,least confident third,27,0.5251709740250214,0.8518518518518519
+BRCA1,B_plus_brca2_sge,independent_noaf,lr,predicted pathogenic,middle third,26,0.586212156673927,0.8076923076923077
+BRCA1,B_plus_brca2_sge,independent_noaf,lr,predicted pathogenic,most confident third,26,0.6582762345420421,0.8461538461538461
+BRCA1,B_plus_brca2_sge,independent_noaf,lr,predicted benign,least confident third,613,0.26378731901440344,0.4355628058727569
+BRCA1,B_plus_brca2_sge,independent_noaf,lr,predicted benign,middle third,612,0.08403557642670076,0.1454248366013072
+BRCA1,B_plus_brca2_sge,independent_noaf,lr,predicted benign,most confident third,613,0.027331910241988833,0.03099510603588907
+BRCA1,B_plus_brca2_sge,predictors,lgbm,predicted pathogenic,least confident third,149,0.5865060760950203,0.4429530201342282
+BRCA1,B_plus_brca2_sge,predictors,lgbm,predicted pathogenic,middle third,149,0.7483638573795498,0.785234899328859
+BRCA1,B_plus_brca2_sge,predictors,lgbm,predicted pathogenic,most confident third,149,0.8276898710813472,0.9530201342281879
+BRCA1,B_plus_brca2_sge,predictors,lgbm,predicted benign,least confident third,490,0.21605168098338692,0.18571428571428572
+BRCA1,B_plus_brca2_sge,predictors,lgbm,predicted benign,middle third,490,0.045529881794319965,0.030612244897959183
+BRCA1,B_plus_brca2_sge,predictors,lgbm,predicted benign,most confident third,490,0.018829524175893404,0.02040816326530612
+BRCA1,B_plus_brca2_sge,predictors,lr,predicted pathogenic,least confident third,143,0.5686222015562747,0.6013986013986014
+BRCA1,B_plus_brca2_sge,predictors,lr,predicted pathogenic,middle third,142,0.6904838284327158,0.7323943661971831
+BRCA1,B_plus_brca2_sge,predictors,lr,predicted pathogenic,most confident third,142,0.8190161283542571,0.9084507042253521
+BRCA1,B_plus_brca2_sge,predictors,lr,predicted benign,least confident third,497,0.2550749089194036,0.19517102615694165
+BRCA1,B_plus_brca2_sge,predictors,lr,predicted benign,middle third,496,0.05537317541054831,0.038306451612903226
+BRCA1,B_plus_brca2_sge,predictors,lr,predicted benign,most confident third,497,0.017329798998791883,0.012072434607645875
+BRCA1,C_clinvar_incl_brca1,independent,lgbm,predicted pathogenic,least confident third,414,0.6779017247034593,0.12077294685990338
+BRCA1,C_clinvar_incl_brca1,independent,lgbm,predicted pathogenic,middle third,414,0.9051007525279781,0.3140096618357488
+BRCA1,C_clinvar_incl_brca1,independent,lgbm,predicted pathogenic,most confident third,414,0.9780229865774421,0.5628019323671497
+BRCA1,C_clinvar_incl_brca1,independent,lgbm,predicted benign,least confident third,225,0.3426154605735046,0.04888888888888889
+BRCA1,C_clinvar_incl_brca1,independent,lgbm,predicted benign,middle third,225,0.07573114696771378,0.06666666666666667
+BRCA1,C_clinvar_incl_brca1,independent,lgbm,predicted benign,most confident third,225,0.02136308763589771,0.008888888888888889
+BRCA1,C_clinvar_incl_brca1,independent,lr,predicted pathogenic,least confident third,402,0.668921020017361,0.1417910447761194
+BRCA1,C_clinvar_incl_brca1,independent,lr,predicted pathogenic,middle third,402,0.8788250203304049,0.2810945273631841
+BRCA1,C_clinvar_incl_brca1,independent,lr,predicted pathogenic,most confident third,402,0.9661359663348043,0.5970149253731343
+BRCA1,C_clinvar_incl_brca1,independent,lr,predicted benign,least confident third,237,0.36734383687172506,0.05485232067510549
+BRCA1,C_clinvar_incl_brca1,independent,lr,predicted benign,middle third,237,0.11520201328945495,0.05063291139240506
+BRCA1,C_clinvar_incl_brca1,independent,lr,predicted benign,most confident third,237,0.018706541259180975,0.02531645569620253
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lgbm,predicted pathogenic,least confident third,232,0.5805641249601143,0.35344827586206895
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lgbm,predicted pathogenic,middle third,231,0.7331778649322392,0.45454545454545453
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lgbm,predicted pathogenic,most confident third,231,0.8565902977537179,0.6233766233766234
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lgbm,predicted benign,least confident third,408,0.38721829221946175,0.17401960784313725
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lgbm,predicted benign,middle third,407,0.17889769294364974,0.06142506142506143
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lgbm,predicted benign,most confident third,408,0.043867675141619496,0.03431372549019608
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lr,predicted pathogenic,least confident third,228,0.580956789201215,0.29385964912280704
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lr,predicted pathogenic,middle third,227,0.7387717972254793,0.5330396475770925
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lr,predicted pathogenic,most confident third,227,0.8490370462213988,0.6872246696035242
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lr,predicted benign,least confident third,412,0.3784767427536437,0.13592233009708737
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lr,predicted benign,middle third,411,0.16800861172658418,0.06569343065693431
+BRCA1,C_clinvar_incl_brca1,independent_noaf,lr,predicted benign,most confident third,412,0.029039868219291453,0.03398058252427184
+BRCA1,C_clinvar_incl_brca1,predictors,lgbm,predicted pathogenic,least confident third,359,0.7333900184222903,0.10027855153203342
+BRCA1,C_clinvar_incl_brca1,predictors,lgbm,predicted pathogenic,middle third,359,0.95603145077612,0.33147632311977715
+BRCA1,C_clinvar_incl_brca1,predictors,lgbm,predicted pathogenic,most confident third,359,0.9911000556377367,0.7520891364902507
+BRCA1,C_clinvar_incl_brca1,predictors,lgbm,predicted benign,least confident third,281,0.30417282786324756,0.021352313167259787
+BRCA1,C_clinvar_incl_brca1,predictors,lgbm,predicted benign,middle third,279,0.06580185922218525,0.017921146953405017
+BRCA1,C_clinvar_incl_brca1,predictors,lgbm,predicted benign,most confident third,280,0.01788099947126547,0.017857142857142856
+BRCA1,C_clinvar_incl_brca1,predictors,lr,predicted pathogenic,least confident third,409,0.6920903777477918,0.06845965770171149
+BRCA1,C_clinvar_incl_brca1,predictors,lr,predicted pathogenic,middle third,409,0.928722356796203,0.26405867970660146
+BRCA1,C_clinvar_incl_brca1,predictors,lr,predicted pathogenic,most confident third,409,0.9931539625569746,0.7090464547677262
+BRCA1,C_clinvar_incl_brca1,predictors,lr,predicted benign,least confident third,230,0.35470313131888975,0.030434782608695653
+BRCA1,C_clinvar_incl_brca1,predictors,lr,predicted benign,middle third,230,0.10117311353899015,0.02608695652173913
+BRCA1,C_clinvar_incl_brca1,predictors,lr,predicted benign,most confident third,230,0.01784258585272127,0.008695652173913044
+BRCA1,D_brca2_sge_only,independent,lgbm,predicted benign,least confident third,639,0.14915796332710127,0.5070422535211268
+BRCA1,D_brca2_sge_only,independent,lgbm,predicted benign,middle third,640,0.06473841904935698,0.14375
+BRCA1,D_brca2_sge_only,independent,lgbm,predicted benign,most confident third,638,0.02743006231051575,0.03918495297805643
+BRCA1,D_brca2_sge_only,independent,lr,predicted benign,least confident third,639,0.18031704978370566,0.49295774647887325
+BRCA1,D_brca2_sge_only,independent,lr,predicted benign,middle third,638,0.05761574376970623,0.15673981191222572
+BRCA1,D_brca2_sge_only,independent,lr,predicted benign,most confident third,638,0.021039041357432887,0.03761755485893417
+BRCA1,D_brca2_sge_only,independent_noaf,lgbm,predicted benign,least confident third,639,0.14705600324544588,0.5054773082942097
+BRCA1,D_brca2_sge_only,independent_noaf,lgbm,predicted benign,middle third,639,0.0638168478217992,0.14241001564945227
+BRCA1,D_brca2_sge_only,independent_noaf,lgbm,predicted benign,most confident third,639,0.027506244249304628,0.04225352112676056
+BRCA1,D_brca2_sge_only,independent_noaf,lr,predicted benign,least confident third,639,0.18002785179740832,0.49608763693270735
+BRCA1,D_brca2_sge_only,independent_noaf,lr,predicted benign,middle third,639,0.05702243346680012,0.15336463223787167
+BRCA1,D_brca2_sge_only,independent_noaf,lr,predicted benign,most confident third,637,0.02087178780216141,0.03767660910518053
+BRCA1,D_brca2_sge_only,predictors,lgbm,predicted pathogenic,least confident third,87,0.5453390414416841,0.7701149425287356
+BRCA1,D_brca2_sge_only,predictors,lgbm,predicted pathogenic,middle third,86,0.612599608609435,0.8953488372093024
+BRCA1,D_brca2_sge_only,predictors,lgbm,predicted pathogenic,most confident third,87,0.659859589535376,0.9655172413793104
+BRCA1,D_brca2_sge_only,predictors,lgbm,predicted benign,least confident third,553,0.23364903844472493,0.321880650994575
+BRCA1,D_brca2_sge_only,predictors,lgbm,predicted benign,middle third,552,0.04680868134435851,0.043478260869565216
+BRCA1,D_brca2_sge_only,predictors,lgbm,predicted benign,most confident third,552,0.02264326517517144,0.019927536231884056
+BRCA1,D_brca2_sge_only,predictors,lr,predicted pathogenic,least confident third,53,0.5302649544116925,0.7169811320754716
+BRCA1,D_brca2_sge_only,predictors,lr,predicted pathogenic,middle third,52,0.5963975945938812,0.9038461538461539
+BRCA1,D_brca2_sge_only,predictors,lr,predicted pathogenic,most confident third,52,0.677192017110334,0.9615384615384616
+BRCA1,D_brca2_sge_only,predictors,lr,predicted benign,least confident third,587,0.284704700236946,0.4497444633730835
+BRCA1,D_brca2_sge_only,predictors,lr,predicted benign,middle third,586,0.06669726014092106,0.05460750853242321
+BRCA1,D_brca2_sge_only,predictors,lr,predicted benign,most confident third,587,0.02233781304152848,0.017035775127768313

@@ -1,0 +1,53 @@
+=== AUPRC (collapsed to protein changes; AlphaMissense-scored variants only; paired 95% bootstrap CIs) ===
+ gene     setting model  n_pc                    A                    B        AlphaMissense                    B-AM                   B-A
+BRCA2 independent  lgbm  3755 0.322 [0.284, 0.364] 0.389 [0.345, 0.436] 0.582 [0.530, 0.629] -0.193 [-0.240, -0.142]  0.067 [0.033, 0.101]
+BRCA2 independent    lr  3755 0.361 [0.321, 0.405] 0.377 [0.336, 0.422] 0.582 [0.535, 0.629] -0.204 [-0.251, -0.156] 0.016 [-0.010, 0.044]
+BRCA2  predictors  lgbm  3755 0.513 [0.465, 0.561] 0.608 [0.563, 0.653] 0.582 [0.534, 0.631]   0.027 [-0.006, 0.058]  0.095 [0.061, 0.130]
+BRCA2  predictors    lr  3755 0.531 [0.481, 0.581] 0.581 [0.534, 0.626] 0.582 [0.534, 0.626]  -0.000 [-0.039, 0.038]  0.050 [0.022, 0.076]
+BRCA1 independent  lgbm  1696 0.537 [0.486, 0.590] 0.623 [0.573, 0.674] 0.789 [0.748, 0.827] -0.167 [-0.214, -0.115]  0.085 [0.042, 0.131]
+BRCA1 independent    lr  1696 0.616 [0.565, 0.669] 0.627 [0.575, 0.674] 0.789 [0.750, 0.826] -0.163 [-0.207, -0.115] 0.010 [-0.016, 0.034]
+BRCA1  predictors  lgbm  1696 0.734 [0.683, 0.780] 0.822 [0.787, 0.856] 0.789 [0.748, 0.825]    0.032 [0.010, 0.057]  0.088 [0.055, 0.122]
+BRCA1  predictors    lr  1696 0.761 [0.720, 0.800] 0.790 [0.750, 0.825] 0.789 [0.751, 0.824]   0.001 [-0.029, 0.029]  0.029 [0.009, 0.049]
+=== Seed variability (per-repeat AUPRC, uncollapsed) ===
+                                     mean    std  count
+test_gene setting     model scheme                     
+BRCA1     independent lgbm  A       0.524  0.026      3
+                            B       0.599  0.032      3
+                      lr    A       0.598  0.027      3
+                            B       0.615  0.018      3
+          predictors  lgbm  A       0.710  0.003      3
+                            B       0.824  0.005      3
+                      lr    A       0.749  0.015      3
+                            B       0.791  0.003      3
+BRCA2     independent lgbm  A       0.309  0.006      3
+                            B       0.376  0.002      3
+                      lr    A       0.341  0.011      3
+                            B       0.367  0.001      3
+          predictors  lgbm  A       0.494  0.022      3
+                            B       0.596  0.007      3
+                      lr    A       0.513  0.011      3
+                            B       0.562  0.007      3
+=== B minus AlphaMissense within subgroups (lgbm, predictors) ===
+test_gene   kind                          group    n  n_pos  auprc_B  auprc_AM   diff     lo    hi  p_gt0
+    BRCA2 region                           2500  503     62    0.541     0.612 -0.071 -0.175 0.039  0.104
+    BRCA2 region                           2600  537    136    0.734     0.681  0.052 -0.002 0.109  0.972
+    BRCA2 region                           2700  543    106    0.768     0.736  0.033 -0.023 0.091  0.850
+    BRCA2 region                           2800  529     39    0.349     0.399 -0.050 -0.167 0.061  0.208
+    BRCA2 region                           2900  537     29    0.181     0.194 -0.013 -0.090 0.067  0.388
+    BRCA2 region                           3000  528     55    0.684     0.656  0.028 -0.046 0.107  0.778
+    BRCA2 region                           3100  460     47    0.613     0.643 -0.031 -0.108 0.039  0.219
+    BRCA2 change                   class change 2932    431    0.637     0.608  0.029 -0.005 0.064  0.952
+    BRCA2 change                     same class  823     43    0.285     0.282  0.003 -0.100 0.105  0.518
+    BRCA2   flag                     to proline  196     50    0.752     0.748  0.004 -0.070 0.086  0.504
+    BRCA2   flag                   from glycine  128     34    0.874     0.823  0.051 -0.030 0.143  0.893
+    BRCA2 domain DNA-binding domain (2479-3190) 3755    474    0.608     0.582  0.027 -0.003 0.058  0.959
+    BRCA1 region                              0  512    128    0.828     0.833 -0.005 -0.042 0.032  0.422
+    BRCA1 region                           1600  364     71    0.793     0.758  0.036 -0.006 0.086  0.950
+    BRCA1 region                           1700  524    145    0.879     0.846  0.034 -0.007 0.080  0.942
+    BRCA1 region                           1800  293     55    0.776     0.742  0.035 -0.007 0.082  0.942
+    BRCA1 change                     same class  400     35    0.551     0.515  0.036 -0.058 0.132  0.786
+    BRCA1 change                   class change 1296    364    0.843     0.811  0.032  0.008 0.057  0.996
+    BRCA1   flag                     to proline   87     43    0.931     0.898  0.033 -0.019 0.121  0.703
+    BRCA1   flag                   from glycine   73     24    0.870     0.863  0.007 -0.060 0.075  0.571
+    BRCA1 domain      RING / N-terminus (1-109)  515    128    0.828     0.833 -0.005 -0.044 0.031  0.432
+    BRCA1 domain       BRCT repeats (1646-1863) 1101    271    0.833     0.800  0.033  0.006 0.062  0.995

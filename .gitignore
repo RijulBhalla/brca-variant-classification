@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large raw data downloads
+*.tsv
+*.gz
+*.tbi
+*.xlsx
+
+# Secrets and local files
+.env
+*.log
+.DS_Store
+Thumbs.db
