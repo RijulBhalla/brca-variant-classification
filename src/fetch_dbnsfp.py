@@ -12,6 +12,11 @@ Step 2 - fetch rows for the variants in labeled.csv (+ vus.csv):
     python fetch_dbnsfp.py --url "<link>" --tbi dbNSFP5.4a_grch38.gz.tbi ^
         --variants smoke/labeled.csv smoke/vus.csv --out dbnsfp_raw.tsv
 
+Region mode (no variant list; used to build an external set whose genomic keys are not known yet):
+    python fetch_dbnsfp.py --url "<link>" --tbi dbNSFP5.4a_grch38.gz.tbi ^
+        --region 22:28687000-28745000 --gene CHEK2 --out chek2/dbnsfp_chek2_region.tsv
+    keeps EVERY dbNSFP row in the region (optionally only rows whose genename lists --gene).
+
 Safety: if the server ignores Range requests (answers 200 instead of 206) the script stops
 immediately instead of letting a ~50 GB download start. Do not paste your private link into
 reports or repositories. ClinVar-derived dbNSFP columns are excluded (label leakage).
@@ -208,6 +213,8 @@ def main():
     ap.add_argument("--variants", nargs="+", help="CSV(s) with gene and variant_key columns")
     ap.add_argument("--cols", default=None, help="comma-separated column names/patterns to keep")
     ap.add_argument("--all-cols", action="store_true", help="keep every non-ClinVar column")
+    ap.add_argument("--region", default=None, help="chrom:start-end (1-based, GRCh38). Keeps every row in the region instead of looking up a variant list")
+    ap.add_argument("--gene", default=None, help="with --region: keep only rows whose genename contains this symbol")
     ap.add_argument("--out", default="dbnsfp_raw.tsv")
     a = ap.parse_args()
 
@@ -219,7 +226,7 @@ def main():
                 print(f"{i:4d}  {n}")
         print(f"\n{len(names)} columns. Downloaded {src.n_bytes / 1e3:.0f} KB.")
         return
-    if not a.variants:
+    if not a.variants and not a.region:
         sys.exit("--variants is required unless --list-columns is used")
 
     # essential columns
@@ -239,6 +246,10 @@ def main():
             (keep.extend(hits) if hits else unmatched.append(p))
     keep = [i for i in dict.fromkeys(keep) if "clinvar" not in names[i].lower()]   # no label leakage
     out_names = [names[i].lstrip("#") for i in keep]
+
+    if a.region:
+        run_region(a, src, ix, keep, out_names, names)
+        return
 
     # variants -> per-gene regions + wanted keys
     frames = []
@@ -290,6 +301,36 @@ def main():
         print("WARNING: fewer than 80% of variants matched. Possible causes: chromosome naming, "
               "different coordinates, or variants that are not nsSNVs in dbNSFP.")
 
+
+def run_region(a, src, ix, keep, out_names, names):
+    """Write every row in chrom:start-end (optionally only those listing --gene in genename)"""
+    try:
+        chrom, rng = a.region.replace(",", "").split(":")
+        lo, hi = (int(x) for x in rng.split("-"))
+    except ValueError:
+        sys.exit("ERROR: --region must look like 22:28687000-28745000")
+    gi = find_col(names, ["genename"])
+    if a.gene and gi is None:
+        sys.exit("ERROR: --gene needs a 'genename' column in dbNSFP")
+    lines = fetch_lines(src, tbx_cache(a.tbi), chrom, lo, hi)
+    n = 0
+    with open(a.out, "w", newline="") as fh:
+        w = csv.writer(fh, delimiter="\t")
+        w.writerow(["variant_key"] + out_names)
+        for line in lines:
+            f = line.split("\t")
+            p = int(f[ix["pos"]])
+            if p < lo or p > hi:    # tabix returns whole blocks; trim to the region
+                continue
+            if a.gene and a.gene.lower() not in [g.lower() for g in f[gi].split(";")]:
+                continue
+            key = (f[ix["chr"]].replace("chr", ""), p, f[ix["ref"]], f[ix["alt"]])
+            w.writerow([":".join(map(str, key))] + [f[i] for i in keep])
+            n += 1
+    print(f"Region {a.region}: {len(lines)} rows scanned, {n} written to {a.out} "
+          f"({src.n_bytes / 1e6:.1f} MB downloaded in {src.n_requests} requests).")
+    if n == 0:
+        print("WARNING: no rows written. Check the region, chromosome naming, and --gene spelling.")
 
 _TBX = {}
 

@@ -25,9 +25,11 @@ Run every script from the `project/` directory, for example `python src/robustne
 | `data/annotations_findlay.csv` | dbNSFP annotations for the BRCA1 SGE variants. |
 | `data/brca2_variants.csv` | BRCA2 SGE test variants with functional labels (Sahu et al.). |
 | `data/annotations_brca2.csv` | dbNSFP annotations for the BRCA2 SGE variants. |
+| `data/chek2_variants.csv` | CHEK2 yeast-complementation test variants with functional labels (third external set; prepared, evaluation pending). |
+| `data/annotations_chek2.csv` | dbNSFP annotations for the CHEK2 test variants. |
 | `data/results/` | Small result files used by the report and notebook (`rb_main.csv`, `ea_top_errors.csv`, `lc_summary.csv`, `table_*.csv`). |
 
-Large raw downloads are not included (see "Data sources" below).
+Large raw downloads are not included. Put them in `data/raw/` (ignored by git; see "Data sources" below).
 
 ## src/ (all code)
 
@@ -37,11 +39,12 @@ Large raw downloads are not included (see "Data sources" below).
 |---|---|
 | `src/curate_clinvar.py` | Filters the ClinVar `variant_summary` file to single-nucleotide missense variants in the five genes and builds the labeled set (`labeled.csv`) and the VUS set. |
 | `src/list_dbnsfp_columns.py` | Lists the column names of the dbNSFP file by reading only its header. |
-| `src/fetch_dbnsfp.py` | Fetches the dbNSFP rows for our variants with tabix range requests (no full download). |
+| `src/fetch_dbnsfp.py` | Fetches the dbNSFP rows for our variants with tabix range requests (no full download); `--region` mode fetches every row of a gene region. |
 | `src/prepare_annotations.py` | Turns the raw dbNSFP rows into `annotations.csv`, one row per variant, matching transcripts by protein change. |
 | `src/add_extra_scores.py` | Turns raw dbNSFP rows for 16 extra score columns into `annotations_extra.csv`. |
 | `src/prepare_findlay.py` | Converts the Findlay et al. 2018 BRCA1 SGE supplement into the external test table. |
 | `src/prepare_brca2.py` | Converts the Sahu et al. BRCA2 SGE supplement into the second external test table (all classes or `--labels strong`). |
+| `src/prepare_chek2.py` | Converts the CHK2 yeast-complementation map (tables S5 and S6) into a third external test table, mapping single-nucleotide changes to GRCh38 through dbNSFP's canonical transcript. |
 | `src/make_synthetic.py` | Generates small synthetic data used only to smoke-test the scripts. |
 
 **Core modeling (features, splits, models, calibration, metrics)**
@@ -90,6 +93,7 @@ python src/run_baseline.py ...             # Section 5.1 to 5.3
 python src/run_ablations.py ...            # Section 5.2
 python src/prepare_findlay.py ...          # external data
 python src/prepare_brca2.py --labels strong ...
+python src/prepare_chek2.py ...            # third external set (data prepared; evaluation pending)
 python src/eval_brca1.py ...               # Section 5.4
 python src/eval_brca2.py ...               # Section 5.7
 python src/eval_reverse.py ...
@@ -111,3 +115,6 @@ Each script prints its full usage with `--help`.
 - dbNSFP 5.4a (GRCh38) and its `.tbi` index: https://www.dbnsfp.org
 - Findlay et al. 2018 supplementary table (BRCA1 SGE), Nature 562:217-222.
 - Sahu et al. supplementary table (BRCA2 SGE).
+- CHK2 missense variant effect map (yeast complementation), tables S5 (`mmc2.csv`) and S6 (`mmc3.csv`) from the article's supplement: https://pmc.ncbi.nlm.nih.gov/articles/PMC11639082/ (also MaveDB `urn:mavedb:00001205-a-1`). Check each dataset's licence before redistributing it.
+
+Expected layout of `data/raw/` (not committed): `variant_summary.txt.gz` (ClinVar snapshot of 25 Nov 2026), `NIHMS1501643-supplement-2.xlsx` (Findlay), `41586_2024_8388_MOESM3_ESM.xlsx` (Sahu), `mmc2.csv`, `mmc3.csv` (CHK2) and `dbNSFP5.4a_grch38.gz.tbi` (index; the dbNSFP data file itself is read over a private link, kept in the `DBNSFP_URL` environment variable).
