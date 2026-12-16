@@ -2,8 +2,8 @@
 on genes it has not seen?
 
 Usage:
-  python selective_external.py --preds results/brca2/b2_predictions.csv results/reverse/rv_predictions.csv ^
-      --names BRCA2 BRCA1 --annotations annotations.csv findlay/annotations_findlay.csv brca2/annotations_brca2.csv ^
+  python src/selective_external.py --preds results/brca2/b2_predictions.csv results/reverse/rv_predictions.csv ^
+      --names BRCA2 BRCA1 --annotations data/annotations.csv data/annotations_findlay.csv data/annotations_brca2.csv ^
       --out results/selective [--plot-model lgbm --plot-setting independent]
 
 Inputs are the prediction files written by eval_brca2.py (b2_predictions.csv) and eval_reverse.py

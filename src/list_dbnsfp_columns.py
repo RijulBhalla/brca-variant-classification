@@ -1,7 +1,7 @@
 """List the column names in your dbNSFP file by reading only its header (one small range request).
 
 Usage:
-  python list_dbnsfp_columns.py --url "<link>/dbNSFP5.4a_grch38.gz" --out dbnsfp_columns.txt
+  python src/list_dbnsfp_columns.py --url "%DBNSFP_URL%" --out dbnsfp_columns.txt
 
 Prints the columns that look like variant-effect scores, gene constraint, domains or structure, grouped by
 keyword, and writes ALL column names to --out. Paste the printed output back. (--file reads a local .gz instead.)

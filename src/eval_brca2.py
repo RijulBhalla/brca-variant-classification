@@ -1,9 +1,9 @@
 """Second external test: a gene the model has never seen (BRCA2, Sahu et al. DNA-binding-domain SGE).
 
 Usage (after prepare_brca2.py and annotating the BRCA2 variants):
-  python eval_brca2.py --labeled real/labeled.csv --annotations annotations.csv ^
-      --findlay findlay/findlay_variants.csv --findlay-annotations findlay/annotations_findlay.csv ^
-      --brca2 brca2/brca2_variants.csv --brca2-annotations brca2/annotations_brca2.csv --out results/brca2
+  python src/eval_brca2.py --labeled data/labeled.csv --annotations data/annotations.csv ^
+      --findlay data/findlay_variants.csv --findlay-annotations data/annotations_findlay.csv ^
+      --brca2 data/brca2_variants.csv --brca2-annotations data/annotations_brca2.csv --out results/brca2
 
 Test set: BRCA2 missense variants with a functional label (1 = loss of function). Training schemes:
   A_clinvar_other_genes      ClinVar labels of BRCA1, PALB2, ATM, CHEK2 only (BRCA2 completely unseen)
@@ -177,7 +177,7 @@ def main(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--findlay", required=True)
     ap.add_argument("--findlay-annotations", required=True)
     ap.add_argument("--brca2", required=True)

@@ -1,13 +1,13 @@
-"""Turn the raw dbNSFP rows fetched for extra score columns into annotations_extra.csv (one row per variant).
+"""Turn the raw dbNSFP rows fetched for extra score columns into data/annotations_extra.csv (one row per variant).
 
 Step 1 (fetch; same tool you already use, only the --cols differ):
-  python fetch_dbnsfp.py --url "https://dist.genos.us/academic/c88d62/dbNSFP5.4a_grch38.gz" --tbi dbNSFP5.4a_grch38.gz.tbi ^
-      --variants real/labeled.csv findlay/findlay_variants.csv brca2/brca2_variants.csv ^
+  python src/fetch_dbnsfp.py --url "https://dist.genos.us/academic/c88d62/dbNSFP5.4a_grch38.gz" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
+      --variants data/labeled.csv data/findlay_variants.csv data/brca2_variants.csv ^
       --cols "aaref,aaalt,aapos,genename,Ensembl_transcriptid,GPN_MSA_score,popEVE_score,MutFormer_score,PrimateAI_score,LIST-S2_score,SIFT4G_score,PROVEAN_score,MutationAssessor_score,MetaRNN_score,ClinPred_score,BayesDel_noAF_score,CADD_phred,MutPred2_score,DEOGEN2_score,gMVP_score,Polyphen2_HVAR_score,M-CAP_score,VEST4_score" ^
-      --out dbnsfp_extra_raw.tsv
+      --out data/dbnsfp_extra_raw.tsv
 Step 2:
-  python add_extra_scores.py --raw dbnsfp_extra_raw.tsv --variants real/labeled.csv findlay/findlay_variants.csv ^
-      brca2/brca2_variants.csv --out annotations_extra.csv
+  python src/add_extra_scores.py --raw data/dbnsfp_extra_raw.tsv --variants data/labeled.csv data/findlay_variants.csv ^
+      data/brca2_variants.csv --out data/annotations_extra.csv
 
 dbNSFP stores one value per transcript, separated by ';'. For each variant we take the value belonging to the
 transcript whose amino-acid change (reference, alternate, position) matches the variant's own protein change;
@@ -87,5 +87,5 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--raw", required=True)
     ap.add_argument("--variants", nargs="+", required=True)
-    ap.add_argument("--out", default="annotations_extra.csv")
+    ap.add_argument("--out", default="data/annotations_extra.csv")
     main(ap.parse_args())

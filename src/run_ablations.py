@@ -1,8 +1,8 @@
 """Run every ablation x model, make reports, score published predictors, and build summary tables.
 
 Usage:
-  python run_ablations.py --labeled real/labeled.csv --annotations annotations.csv --out results
-  python run_ablations.py ... --models lr lgbm --configs independent independent_noaf   (subset)
+  python src/run_ablations.py --labeled data/labeled.csv --annotations data/annotations.csv --out results
+  python src/run_ablations.py ... --models lr lgbm --configs independent independent_noaf   (subset)
 
 Outputs (in --out):
   <model>/<config>/...        everything run_baseline.py + make_report.py write
@@ -80,7 +80,7 @@ def main(labeled, annotations, out, models, configs):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--labeled", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--out", default="results")
     ap.add_argument("--models", nargs="+", default=["lr", "lgbm", "mlp"], choices=["lr", "lgbm", "mlp"])
     ap.add_argument("--configs", nargs="+", default=list(CONFIGS), choices=list(CONFIGS))

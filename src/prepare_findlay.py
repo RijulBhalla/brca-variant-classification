@@ -1,13 +1,13 @@
 """Prepare the Findlay et al. 2018 BRCA1 saturation-genome-editing (SGE) data as an external test set.
 
 Step 0 - look at the file (Excel supplementary table or CSV):
-    python prepare_findlay.py --findlay findlay_table.xlsx --list-columns
+    python src/prepare_findlay.py --findlay data/raw/NIHMS1501643-supplement-2.xlsx --list-columns
 Step 1 - build the test set (needs your private dbNSFP link, same as fetch_dbnsfp.py):
-    python prepare_findlay.py --findlay findlay_table.xlsx --url "<link>/dbNSFP5.4a_grch38.gz" ^
-        --tbi dbNSFP5.4a_grch38.gz.tbi --labeled real/labeled.csv --vus real/vus.csv --out-dir findlay
+    python src/prepare_findlay.py --findlay data/raw/NIHMS1501643-supplement-2.xlsx --url "%DBNSFP_URL%" ^
+        --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi --labeled data/labeled.csv --vus data/vus.csv --out-dir data
 Step 2 - annotate it with the existing script:
-    python prepare_annotations.py --raw findlay/dbnsfp_findlay_raw.tsv ^
-        --variants findlay/findlay_variants.csv --out findlay/annotations_findlay.csv
+    python src/prepare_annotations.py --raw data/dbnsfp_findlay_raw.tsv ^
+        --variants data/findlay_variants.csv --out data/annotations_findlay.csv
 
 What it does
   * keeps single-nucleotide missense variants (protein change parsed from the protein column)
@@ -236,7 +236,7 @@ def main(a):
         print(f"  accuracy of 'LOF == pathogenic' on the overlap: {(ov['label'] == ov['clinvar_label']).mean():.3f} "
               f"(near 1 means the label direction is right; near 0 means flipped)")
     print(f"\nWrote {a.out_dir}/findlay_variants.csv and dbnsfp_findlay_raw.tsv. Next:\n"
-          f"  python prepare_annotations.py --raw {a.out_dir}/dbnsfp_findlay_raw.tsv "
+          f"  python src/prepare_annotations.py --raw {a.out_dir}/dbnsfp_findlay_raw.tsv "
           f"--variants {a.out_dir}/findlay_variants.csv --out {a.out_dir}/annotations_findlay.csv")
 
 
@@ -249,7 +249,7 @@ if __name__ == "__main__":
                     help="genome build of the coordinates in the Findlay table")
     ap.add_argument("--url"); ap.add_argument("--tbi")
     ap.add_argument("--labeled", default=None); ap.add_argument("--vus", default=None)
-    ap.add_argument("--out-dir", default="findlay")
+    ap.add_argument("--out-dir", default="data")
     ap.add_argument("--chrom", default="17")
     ap.add_argument("--region-start", type=int, default=43040000, help="GRCh38 BRCA1 region to scan")
     ap.add_argument("--region-end", type=int, default=43130000)

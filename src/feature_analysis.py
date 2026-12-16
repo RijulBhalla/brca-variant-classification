@@ -1,9 +1,9 @@
 """How does the NUMBER and COMPOSITION of features change accuracy in this problem?
 
 Usage (same inputs as eval_brca2.py):
-  python feature_analysis.py --labeled real/labeled.csv --annotations annotations.csv ^
-      --findlay findlay/findlay_variants.csv --findlay-annotations findlay/annotations_findlay.csv ^
-      --brca2 brca2/brca2_variants.csv --brca2-annotations brca2/annotations_brca2.csv ^
+  python src/feature_analysis.py --labeled data/labeled.csv --annotations data/annotations.csv ^
+      --findlay data/findlay_variants.csv --findlay-annotations data/annotations_findlay.csv ^
+      --brca2 data/brca2_variants.csv --brca2-annotations data/annotations_brca2.csv ^
       --out results/features
 
 Three evaluation targets, always trained on ClinVar labels of OTHER genes (the target gene is unseen):
@@ -19,7 +19,7 @@ Experiments (--only f1,f2,f3,f4,f5 to run a subset):
       external scores reported along the path                    -> fa_greedy.csv
   f4  training-set fraction x feature set (is it data or features?) -> fa_datasize.csv
   f5  PCA with k components on the non-predictor pool            -> fa_pca.csv
-  f6  extra published scores (needs --extra annotations_extra.csv from add_extra_scores.py): which score groups
+  f6  extra published scores (needs --extra data/annotations_extra.csv from add_extra_scores.py): which score groups
       add information to REVEL/AlphaMissense/ESM1b                  -> fa_extra_groups.csv
   f7  each extra score alone and added to the three published scores (marginal value) -> fa_extra_single.csv
 Models: logistic regression for f2-f5 (fast, raw probabilities, AUPRC); f1 also reports Platt-calibrated metrics
@@ -301,7 +301,7 @@ if __name__ == "__main__":
     ap.add_argument("--only", default="f1,f2,f3,f4,f5", help="add f6,f7 (needs --extra) or run only those")
     ap.add_argument("--min-coverage", type=float, default=0.0,
                     help="f6/f7: drop extra scores missing for more than this fraction on any target (use 0.9)")
-    ap.add_argument("--extra", help="annotations_extra.csv from add_extra_scores.py (enables f6/f7)")
+    ap.add_argument("--extra", help="data/annotations_extra.csv from add_extra_scores.py (enables f6/f7)")
     ap.add_argument("--models", nargs="+", default=["lr"])
     ap.add_argument("--draws", type=int, default=30, help="random subsets per k in f2")
     ap.add_argument("--reps", type=int, default=5, help="subsampling repeats per cell in f4")

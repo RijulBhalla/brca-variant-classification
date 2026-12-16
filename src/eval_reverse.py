@@ -1,9 +1,9 @@
 """Reverse cross-gene test: do functional labels from BRCA2 help on BRCA1 (a gene the model has not seen)?
 
 Usage:
-  python eval_reverse.py --labeled real/labeled.csv --annotations annotations.csv ^
-      --findlay findlay/findlay_variants.csv --findlay-annotations findlay/annotations_findlay.csv ^
-      --brca2 brca2_strong/brca2_variants.csv --brca2-annotations brca2/annotations_brca2.csv ^
+  python src/eval_reverse.py --labeled data/labeled.csv --annotations data/annotations.csv ^
+      --findlay data/findlay_variants.csv --findlay-annotations data/annotations_findlay.csv ^
+      --brca2 data/brca2_variants.csv --brca2-annotations data/annotations_brca2.csv ^
       --out results/reverse
 
 Test set: the 1,917 BRCA1 SGE variants (Findlay). Training schemes (BRCA1 ClinVar labels are always excluded
@@ -122,7 +122,7 @@ def main(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--findlay", required=True)
     ap.add_argument("--findlay-annotations", required=True)
     ap.add_argument("--brca2", required=True)

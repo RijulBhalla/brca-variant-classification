@@ -6,8 +6,8 @@ acid), preferring MANE and Ensembl-canonical transcripts, and reads the per-tran
 scores from that transcript. Conservation and frequency values are position-level.
 
 Usage:
-    python prepare_annotations.py --raw dbnsfp_raw.tsv --variants real/labeled.csv real/vus.csv ^
-        --out annotations.csv
+    python src/prepare_annotations.py --raw dbnsfp_raw.tsv --variants data/labeled.csv data/vus.csv ^
+        --out data/annotations.csv
 
 Output columns: variant_key, in_dbnsfp, tx_matched, chosen_transcript, n_raw_rows,
   conservation (phyloP*, phastCons*, GERP*), frequency (af_*, af_observed),
@@ -156,6 +156,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", required=True)
     ap.add_argument("--variants", nargs="+", required=True)
-    ap.add_argument("--out", default="annotations.csv")
+    ap.add_argument("--out", default="data/annotations.csv")
     a = ap.parse_args()
     main(a.raw, a.variants, a.out)

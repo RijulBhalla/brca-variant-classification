@@ -1,9 +1,9 @@
 """Learning curve for functional labels: how many saturation-editing labels from ANOTHER gene are needed?
 
 Usage:
-  python label_learning_curve.py --labeled real/labeled.csv --annotations annotations.csv ^
-      --findlay findlay/findlay_variants.csv --findlay-annotations findlay/annotations_findlay.csv ^
-      --brca2 brca2_strong/brca2_variants.csv --brca2-annotations brca2/annotations_brca2.csv ^
+  python src/label_learning_curve.py --labeled data/labeled.csv --annotations data/annotations.csv ^
+      --findlay data/findlay_variants.csv --findlay-annotations data/annotations_findlay.csv ^
+      --brca2 data/brca2_variants.csv --brca2-annotations data/annotations_brca2.csv ^
       --out results/labelcurve [--models lgbm --settings predictors independent --reps 5 --no-tune]
 
 Two directions (the test gene is never trained on in any form):
@@ -138,7 +138,7 @@ def main(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--findlay", required=True)
     ap.add_argument("--findlay-annotations", required=True)
     ap.add_argument("--brca2", required=True)

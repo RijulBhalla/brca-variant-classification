@@ -2,9 +2,9 @@
 Trains a classifier on grouped splits, calibrates it (calibrate.py), evaluates (evaluate.py).
 
 Usage examples:
-  python run_baseline.py --labeled real/labeled.csv --setting independent --model lr --out results/lr/independent
-  python run_baseline.py --labeled real/labeled.csv --setting independent --no-af --model lgbm --out ...
-  python run_baseline.py --labeled real/labeled.csv --setting independent --max-af 0.01 --out ...
+  python src/run_baseline.py --labeled data/labeled.csv --setting independent --model lr --out results/lr/independent
+  python src/run_baseline.py --labeled data/labeled.csv --setting independent --no-af --model lgbm --out ...
+  python src/run_baseline.py --labeled data/labeled.csv --setting independent --max-af 0.01 --out ...
 
 --setting     substitution | independent | predictors   (see modeling.py)
 --model       lr | lgbm | mlp
@@ -104,7 +104,7 @@ def run(labeled, out, annotations, setting="substitution", model="lr", use_af=Tr
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--setting", choices=["substitution", "independent", "predictors"],
                     default="substitution")
     ap.add_argument("--model", choices=["lr", "lgbm", "mlp"], default="lr")

@@ -7,8 +7,8 @@ calibration and test variants come from different protein regions. No model is r
 Ranking (AUPRC) cannot change under a monotone map; this measures ECE and Brier only.
 
 Usage:
-  python recalibration_curve.py --predictions results/v2/v2_predictions.csv ^
-      --findlay findlay/findlay_variants.csv --out results/v2 [--reps 100]"""
+  python src/recalibration_curve.py --predictions results/v2/v2_predictions.csv ^
+      --findlay data/findlay_variants.csv --out results/v2 [--reps 100]"""
 
 import argparse
 

@@ -2,8 +2,8 @@
 functional data (BRCA1 saturation genome editing, SGE) fix it?
 
 Usage:
-  python research_v2.py --labeled real/labeled.csv --vus real/vus.csv --annotations annotations.csv ^
-      --findlay findlay/findlay_variants.csv --findlay-annotations findlay/annotations_findlay.csv ^
+  python src/research_v2.py --labeled data/labeled.csv --vus data/vus.csv --annotations data/annotations.csv ^
+      --findlay data/findlay_variants.csv --findlay-annotations data/annotations_findlay.csv ^
       --out results/v2 [--models lr,lgbm] [--settings independent,independent_noaf,predictors] ^
       [--repeats 3] [--fracs 0.1,0.25,0.5,1.0] [--no-tune]
 
@@ -258,7 +258,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
     ap.add_argument("--vus", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--findlay", required=True)
     ap.add_argument("--findlay-annotations", required=True)
     ap.add_argument("--out", default="results/v2")

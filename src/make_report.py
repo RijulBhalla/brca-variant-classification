@@ -1,5 +1,5 @@
 """Turn the run_baseline.py outputs into readable tables and figures.
-Usage: python make_report.py --results real/results
+Usage: python src/make_report.py --results real/results
 Writes into the same folder: summary_table.csv, fig_auprc_by_gene.png,
 fig_reliability.png, fig_selective.png, and prints the main table."""
 

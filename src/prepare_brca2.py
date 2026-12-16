@@ -4,13 +4,13 @@ external test set (a gene the model never sees).
 Input: the supplementary workbook (Table S3: 'MAVE functional scores and functional categories of
 6959 BRCA2 DBD SNVs'; GRCh38 coordinates are given, so no liftover is needed).
 
-  python prepare_brca2.py --sahu 41586_2024_8388_MOESM3_ESM.xlsx --labeled real/labeled.csv ^
-      --vus real/vus.csv --out-dir brca2 [--labels all|strong]
+  python src/prepare_brca2.py --sahu data/raw/41586_2024_8388_MOESM3_ESM.xlsx --labeled data/labeled.csv ^
+      --vus data/vus.csv --out-dir data [--labels all|strong]
 Then annotate with the existing scripts (same private dbNSFP link as before):
-  python fetch_dbnsfp.py --url "<link>/dbNSFP5.4a_grch38.gz" --tbi dbNSFP5.4a_grch38.gz.tbi ^
-      --variants brca2/brca2_variants.csv --out brca2/dbnsfp_brca2_raw.tsv
-  python prepare_annotations.py --raw brca2/dbnsfp_brca2_raw.tsv --variants brca2/brca2_variants.csv ^
-      --out brca2/annotations_brca2.csv
+  python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
+      --variants data/brca2_variants.csv --out data/dbnsfp_brca2_raw.tsv
+  python src/prepare_annotations.py --raw data/dbnsfp_brca2_raw.tsv --variants data/brca2_variants.csv ^
+      --out data/annotations_brca2.csv
 
 Labels (missense SNVs only; the model never sees the functional scores):
   --labels all    : functional category P strong / P moderate / P supporting -> 1,
@@ -82,6 +82,6 @@ if __name__ == "__main__":
     ap.add_argument("--sahu", required=True)
     ap.add_argument("--labeled", required=True)
     ap.add_argument("--vus", required=True)
-    ap.add_argument("--out-dir", default="brca2")
+    ap.add_argument("--out-dir", default="data")
     ap.add_argument("--labels", choices=["all", "strong"], default="all")
     main(ap.parse_args())

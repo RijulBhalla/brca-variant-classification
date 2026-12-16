@@ -5,16 +5,16 @@ each genomic region. We request only those byte ranges over HTTPS (HTTP Range re
 decompress them, and keep the rows matching your variant_keys. Pure Python (no pysam/tabix).
 
 Step 1 - look at the columns (downloads ~one small block):
-    python fetch_dbnsfp.py --url "<your private link>/dbNSFP5.4a_grch38.gz" ^
-        --tbi dbNSFP5.4a_grch38.gz.tbi --list-columns
+    python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" ^
+        --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi --list-columns
     (add  --grep revel  to filter the list)
 Step 2 - fetch rows for the variants in labeled.csv (+ vus.csv):
-    python fetch_dbnsfp.py --url "<link>" --tbi dbNSFP5.4a_grch38.gz.tbi ^
-        --variants smoke/labeled.csv smoke/vus.csv --out dbnsfp_raw.tsv
+    python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
+        --variants data/labeled.csv data/vus.csv --out dbnsfp_raw.tsv
 
 Region mode (no variant list; used to build an external set whose genomic keys are not known yet):
-    python fetch_dbnsfp.py --url "<link>" --tbi dbNSFP5.4a_grch38.gz.tbi ^
-        --region 22:28687000-28745000 --gene CHEK2 --out chek2/dbnsfp_chek2_region.tsv
+    python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
+        --region 22:28687000-28745000 --gene CHEK2 --out data/dbnsfp_chek2_region.tsv
     keeps EVERY dbNSFP row in the region (optionally only rows whose genename lists --gene).
 
 Safety: if the server ignores Range requests (answers 200 instead of 206) the script stops
@@ -215,7 +215,7 @@ def main():
     ap.add_argument("--all-cols", action="store_true", help="keep every non-ClinVar column")
     ap.add_argument("--region", default=None, help="chrom:start-end (1-based, GRCh38). Keeps every row in the region instead of looking up a variant list")
     ap.add_argument("--gene", default=None, help="with --region: keep only rows whose genename contains this symbol")
-    ap.add_argument("--out", default="dbnsfp_raw.tsv")
+    ap.add_argument("--out", default="data/dbnsfp_raw.tsv")
     a = ap.parse_args()
 
     src = Source(a.url)

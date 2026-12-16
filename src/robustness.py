@@ -1,9 +1,9 @@
 """Robustness of the headline comparisons on the external (saturation-editing) test sets.
 
 Usage:
-  python robustness.py --preds results/brca2/b2_predictions.csv results/reverse/rv_predictions.csv ^
-      --names BRCA2 BRCA1 --variants brca2_strong/brca2_variants.csv findlay/findlay_variants.csv ^
-      --annotations annotations.csv findlay/annotations_findlay.csv brca2/annotations_brca2.csv ^
+  python src/robustness.py --preds results/brca2/b2_predictions.csv results/reverse/rv_predictions.csv ^
+      --names BRCA2 BRCA1 --variants data/brca2_variants.csv data/findlay_variants.csv ^
+      --annotations data/annotations.csv data/annotations_findlay.csv data/annotations_brca2.csv ^
       --out results/robust [--models lgbm lr --settings predictors independent --boot 2000]
 
 Fixes three weaknesses of the earlier tables:

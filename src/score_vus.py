@@ -1,7 +1,7 @@
 """Score the ClinVar VUS set (vus.csv) with a model trained on the labeled variants.
 
 Usage:
-  python score_vus.py --labeled real/labeled.csv --vus real/vus.csv --annotations annotations.csv ^
+  python src/score_vus.py --labeled data/labeled.csv --vus data/vus.csv --annotations data/annotations.csv ^
       --setting independent --model lgbm --scheme all --out results/vus
 
 --scheme all   : train on all five genes, score every VUS (what you would deploy)
@@ -92,7 +92,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
     ap.add_argument("--vus", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--setting", choices=["substitution", "independent", "predictors"], default="independent")
     ap.add_argument("--model", choices=["lr", "lgbm", "mlp"], default="lgbm")
     ap.add_argument("--scheme", choices=["all", "logo"], default="all")

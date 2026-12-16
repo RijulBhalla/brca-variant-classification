@@ -1,5 +1,5 @@
 """Score REVEL / AlphaMissense / ESM1b directly on the same variants as a run_baseline.py run.
-Usage: python score_published.py --results results/lr/independent --annotations annotations.csv
+Usage: python src/score_published.py --results results/lr/independent --annotations data/annotations.csv
 
 AUPRC / AUROC are rank-based, so raw scores are valid. Brier/ECE/MCC are deliberately NOT reported
 (these scores are not probabilities). REVEL and AlphaMissense were trained/tuned on data that
@@ -46,7 +46,7 @@ def score(results, annotations, out=None):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     a = ap.parse_args()
     pd.set_option("display.width", 200)
     print(score(a.results, a.annotations).round(3).to_string(index=False))

@@ -1,7 +1,7 @@
 """Paper-ready figures and tables from every result CSV produced so far.
 
 Usage:
-  python make_figures.py --results results --out paper_figs
+  python src/make_figures.py --results results --out paper_figs
 
 It walks the --results folder (any depth) and looks for these files by name; anything missing is skipped
 with a message, so you can run it after each new experiment:

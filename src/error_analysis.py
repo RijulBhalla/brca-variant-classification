@@ -1,10 +1,10 @@
 """Error analysis on the external (saturation-editing) test sets: WHERE and on WHICH substitutions does the model fail?
 
 Usage:
-  python error_analysis.py --preds results/brca2/b2_predictions.csv results/reverse/rv_predictions.csv ^
+  python src/error_analysis.py --preds results/brca2/b2_predictions.csv results/reverse/rv_predictions.csv ^
       --names BRCA2 BRCA1 ^
-      --variants brca2/brca2_variants.csv findlay/findlay_variants.csv ^
-      --annotations annotations.csv findlay/annotations_findlay.csv brca2/annotations_brca2.csv ^
+      --variants data/brca2_variants.csv data/findlay_variants.csv ^
+      --annotations data/annotations.csv data/annotations_findlay.csv data/annotations_brca2.csv ^
       --out results/errors --model lgbm --setting predictors --schemes A B
 
 Inputs: the prediction files from eval_brca2.py / eval_reverse.py (--names and --variants in the same order as

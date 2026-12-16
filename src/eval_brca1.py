@@ -1,8 +1,8 @@
 """External validation on BRCA1 saturation-genome-editing data (Findlay et al. 2018).
 
 Usage:
-  python eval_brca1.py --labeled real/labeled.csv --annotations annotations.csv ^
-      --findlay findlay/findlay_variants.csv --findlay-annotations findlay/annotations_findlay.csv ^
+  python src/eval_brca1.py --labeled data/labeled.csv --annotations data/annotations.csv ^
+      --findlay data/findlay_variants.csv --findlay-annotations data/annotations_findlay.csv ^
       --setting independent --model lgbm --out results/brca1_external
 
 Label: 1 = loss-of-function (non-functional), 0 = functional. The model never sees SGE measurements.
@@ -105,7 +105,7 @@ def main(labeled, findlay, findlay_ann, annotations, setting, model, use_af, out
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labeled", required=True)
-    ap.add_argument("--annotations", default="annotations.csv")
+    ap.add_argument("--annotations", default="data/annotations.csv")
     ap.add_argument("--findlay", required=True)
     ap.add_argument("--findlay-annotations", required=True)
     ap.add_argument("--setting", choices=["substitution", "independent", "predictors"], default="independent")
