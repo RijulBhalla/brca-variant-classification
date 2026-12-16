@@ -22,3 +22,9 @@ Thumbs.db
 *.bak
 *.bak
 fix_paths.py
+
+# upstream datasets, re-download and do not commit
+data/raw/
+data/vus.csv
+data/**/dbnsfp*_raw.tsv
+data/**/dbnsfp*_region.tsv

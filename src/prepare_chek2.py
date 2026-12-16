@@ -8,17 +8,17 @@ Inputs
          codonChange and aaChange. Used only to find which amino-acid changes a SINGLE-nucleotide change
          can produce and which nucleotide change that is (dbNSFP has rows for SNVs only).
   --dbnsfp  dbNSFP rows for the CHEK2 region, from
-         python fetch_dbnsfp.py --url "<link>/dbNSFP5.4a_grch38.gz" --tbi dbNSFP5.4a_grch38.gz.tbi ^
-             --region 22:28687000-28745000 --gene CHEK2 --out chek2/dbnsfp_chek2_region.tsv
+         python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
+             --region 22:28687000-28745000 --gene CHEK2 --out data/dbnsfp_chek2_region.tsv
          Used only to turn each SNV into a GRCh38 variant_key (chrom:pos:ref:alt).
 
-  python prepare_chek2.py --s5 mmc2.csv --s6 mmc3.csv --dbnsfp chek2/dbnsfp_chek2_region.tsv ^
-      --labeled real/labeled.csv --vus real/vus.csv --out-dir chek2 [--quality hiq|scored] [--cutoff 0.5]
+  python src/prepare_chek2.py --s5 data/raw/mmc2.csv --s6 data/raw/mmc3.csv --dbnsfp data/dbnsfp_chek2_region.tsv ^
+      --labeled data/labeled.csv --vus data/vus.csv --out-dir data [--quality hiq|scored] [--cutoff 0.5]
 Then annotate with the existing scripts (same private dbNSFP link):
-  python fetch_dbnsfp.py --url "<link>" --tbi dbNSFP5.4a_grch38.gz.tbi ^
-      --variants chek2/chek2_variants.csv --out chek2/dbnsfp_chek2_raw.tsv
-  python prepare_annotations.py --raw chek2/dbnsfp_chek2_raw.tsv --variants chek2/chek2_variants.csv ^
-      --out chek2/annotations_chek2.csv
+  python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
+      --variants data/chek2_variants.csv --out data/dbnsfp_chek2_raw.tsv
+  python src/prepare_annotations.py --raw data/dbnsfp_chek2_raw.tsv --variants data/chek2_variants.csv ^
+      --out data/annotations_chek2.csv
 
 Labels (missense only; the model never sees the functional scores):
   score < --cutoff (0.5, the paper's damaging/tolerated cutoff) -> 1 (loss of function); otherwise 0.
@@ -179,7 +179,7 @@ if __name__ == "__main__":
     ap.add_argument("--dbnsfp", required=True)
     ap.add_argument("--labeled", required=True)
     ap.add_argument("--vus", required=True)
-    ap.add_argument("--out-dir", default="chek2")
+    ap.add_argument("--out-dir", default="data")
     ap.add_argument("--quality", choices=["hiq", "scored"], default="hiq")
     ap.add_argument("--cutoff", type=float, default=0.5)
     main(ap.parse_args())
