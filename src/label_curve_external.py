@@ -18,6 +18,7 @@ Training sets (the target gene is never used in any form):
 Reported per n: AUPRC, AUROC, Brier, ECE of Platt-calibrated probabilities (mean and sd over --reps redraws), the
 AlphaMissense reference AUPRC on the same variants, and <tag>_size_matched.csv comparing A, only(n=len(base)) and
 plain(n=len(base)) at the same number of functional labels.
+Also <tag>_paired.csv: residue-clustered paired bootstrap of only/plain vs A, A with a base-rate shift, and AlphaMissense.
 Outputs: <tag>_runs.csv, <tag>_summary.csv, <tag>_reference.csv, <tag>_size_matched.csv, <tag>_fig.png/.pdf."""
 
 import argparse
@@ -27,7 +28,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score
 
-from evaluate import all_metrics
+from evaluate import all_metrics, ece
 from modeling import build_features, fit_predict, load_annotations
 from research_v2 import SETTINGS, pub_score
 from splits import region_groups
@@ -93,6 +94,7 @@ def main(a):
     rng = np.random.default_rng(a.seed)
     modes = ["plain", "upweight"] if a.upweight == "both" else ["upweight" if a.upweight == "yes" else "plain"]
     recs = []
+    store = {}   # (mode, n, setting, model) -> list of test-set Platt predictions, one per repeat
 
     def run(mode, n, rep, tr):
         for s in a.settings:
@@ -100,11 +102,12 @@ def main(a):
                 P, _ = fit_predict(Xs[s], y, groups, tr, te, kind=m, inner_groups=genes, seed=rep,
                                    tune_models=not a.no_tune)
                 mm = all_metrics(y[te], P["platt"])
+                store.setdefault((mode, n, s, m), []).append(np.asarray(P["platt"], float))
                 recs.append({"target": a.target, "mode": mode, "n_sge": n, "setting": s, "model": m, "rep": rep,
                              "n_train_rows": len(tr), **{q: mm[q] for q in ("auprc", "auroc", "brier", "ece")}})
 
     for n in sizes:
-        n_rep = a.reps if 0 < n < len(source) else 1
+        n_rep = a.reps if n < len(source) else 1   # n = 0 (scheme A) also gets --reps training seeds
         for rep in range(n_rep):
             sub = stratified_subset(source, y, n, rng) if n > 0 else np.array([], dtype=int)
             if n == 0:
@@ -134,6 +137,73 @@ def main(a):
                 rows.append({"setting": s, "model": m, "training": label, "auprc": r["auprc"], "auprc_sd": r["auprc_sd"],
                              "brier": r["brier"], "ece": r["ece"], "reps": int(r["reps"])})
     M = pd.DataFrame(rows); M.to_csv(f"{a.out}/{tag}_size_matched.csv", index=False)
+
+    # ---- paired, residue-clustered bootstrap on the same test variants (whole residues resampled) ----
+    if a.n_boot > 0:
+        Y = y[te]
+        pos = comb["pos"].to_numpy()[te]
+        members = {c: np.where(pos == c)[0] for c in pd.unique(pos)}
+        uk = list(members)
+        brng = np.random.default_rng(1)
+        boots = [np.concatenate([members[uk[j]] for j in brng.integers(0, len(uk), len(uk))]) for _ in range(a.n_boot)]
+        amv = pub_score("AlphaMissense", keys[te], ann_i)
+        prev_t = float(Y.mean())
+        lg = lambda p: np.log(np.clip(p, 1e-4, 1 - 1e-4) / (1 - np.clip(p, 1e-4, 1 - 1e-4)))
+
+        def metric(name, yy, pp):
+            if name == "auprc":
+                return average_precision_score(yy, pp) if len(np.unique(yy)) == 2 else np.nan
+            return float(np.mean((pp - yy) ** 2)) if name == "brier" else ece(yy, pp)
+
+        def diff(f1, f2, name, mask=None):
+            k = max(len(f1), len(f2))
+            f1 = f1 * k if len(f1) == 1 else f1
+            f2 = f2 * k if len(f2) == 1 else f2
+
+            def one(ix, r=None):
+                ix = ix if mask is None else ix[mask[ix]]
+                rr = range(k) if r is None else [r]
+                return float(np.mean([metric(name, Y[ix], f1[q][ix]) - metric(name, Y[ix], f2[q][ix]) for q in rr]))
+            allix = np.arange(len(Y))
+            full = one(allix)
+            sd = float(np.std([one(allix, q) for q in range(k)])) if k > 1 else 0.0
+            d = np.array([one(ix) for ix in boots]); d = d[np.isfinite(d)]
+            return full, float(np.quantile(d, 0.025)), float(np.quantile(d, 0.975)), float(np.mean(d < 0)), sd
+
+        psizes = sorted({n for n in (a.paired_sizes or [100, len(base), 1600]) if n in sizes})
+        prow = []
+        for s in a.settings:
+            for m in a.models:
+                A = store.get(("plain", 0, s, m))
+                if not A:
+                    continue
+                shift = lg(np.array(prev_t)) - lg(np.array(y[base].mean()))
+                Ashift = [1 / (1 + np.exp(-(lg(p) + shift))) for p in A]
+                okam = np.isfinite(amv)
+
+                def add(cmp_, n, f1, f2, metrics, mask=None):
+                    for mt in metrics:
+                        d0, lo, hi, pn, sd = diff(f1, f2, mt, mask)
+                        prow.append({"setting": s, "model": m, "n_sge": n, "comparison": cmp_, "metric": mt,
+                                     "diff": d0, "lo": lo, "hi": hi, "frac_boot_negative": pn, "sd_repeats": sd,
+                                     "n_test": int(len(Y) if mask is None else mask.sum())})
+                for n in psizes:
+                    for mode in ("only", "plain"):
+                        F = store.get((mode, n, s, m))
+                        if not F:
+                            continue
+                        add(f"{mode}(n={n}) - A", n, F, A, ("auprc", "brier", "ece"))
+                        add(f"{mode}(n={n}) - A+prior_shift", n, F, Ashift, ("brier", "ece"))
+                        add(f"{mode}(n={n}) - AlphaMissense", n, F, [amv], ("auprc",), okam)
+                    Fo, Fp = store.get(("only", n, s, m)), store.get(("plain", n, s, m))
+                    if Fo and Fp:
+                        add(f"only(n={n}) - plain(n={n})", n, Fo, Fp, ("auprc", "brier", "ece"))
+                add("A - AlphaMissense", 0, A, [amv], ("auprc",), okam)
+                add("A+prior_shift - A", 0, Ashift, A, ("brier", "ece"))
+        PD = pd.DataFrame(prow); PD.to_csv(f"{a.out}/{tag}_paired.csv", index=False)
+        print("\n=== Paired differences (first minus second), residue-clustered bootstrap, "
+              f"{a.n_boot} resamples; sd_repeats = spread across training redraws ===")
+        print(PD.round(3).to_string(index=False))
 
     pd.set_option("display.width", 250); pd.set_option("display.max_rows", 500)
     print("\n=== AUPRC / Brier / ECE (Platt) vs number of functional labels n ===")
@@ -184,4 +254,7 @@ if __name__ == "__main__":
     ap.add_argument("--no-only", action="store_true", help="skip the functional-only training sets")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--no-tune", action="store_true")
+    ap.add_argument("--n-boot", type=int, default=500, help="paired bootstrap resamples (0 = skip)")
+    ap.add_argument("--paired-sizes", nargs="+", type=int, default=None,
+                    help="n values for the paired table (default: 100, len(ClinVar base), 1600)")
     main(ap.parse_args())
