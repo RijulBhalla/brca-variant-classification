@@ -1,0 +1,62 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx,booktabs,amsmath,hyperref,xcolor,natbib}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\title{Functional labels from other genes repair the calibration of ClinVar-trained missense classifiers}
+\author{Rijul Singh Bhalla\\\small University of California, Irvine}
+\date{Draft \today}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Classifiers of rare missense variants in breast-cancer genes are usually trained and evaluated on ClinVar labels, where they look excellent (leave-one-gene-out AUPRC 0.97). On independent functional data from saturation genome editing and a yeast-complementation map, the same models rank variants far worse (external AUPRC 0.34 to 0.57) and are badly calibrated. We ask how much of this gap a modest number of functional labels from \emph{another} gene's assay can close. On CHEK2, training on 793 functional labels from \textit{BRCA1} and \textit{BRCA2} lowers the Brier score from 0.324 to 0.133 and the expected calibration error (ECE) from 0.361 to 0.087 compared with ClinVar alone, a gain that remains after correcting ClinVar-only predictions for the target's base rate. Ranking improves modestly and is comparable to AlphaMissense. \todo{state the confirmatory result once a fourth gene is run}
+\end{abstract}
+
+\section{Introduction}
+Clinical interpretation of rare missense variants depends on computational evidence. Predictors are commonly validated on ClinVar \citep{landrum2018clinvar}, but ClinVar labels also shape the training data and the features, so in-ClinVar performance can overstate performance on variants that are assayed independently. Saturation genome editing (SGE) and other multiplexed functional assays provide labels that do not come from clinical curation \citep{findlay2018sge}. We use them as external tests, and then ask the practical question: if such labels exist for \emph{some} gene, do they help a classifier for a gene without them?
+
+\textbf{Contribution.} (i) A grouped, leave-one-gene-out evaluation showing the gap between ClinVar and functional data across five breast-cancer genes. (ii) A controlled comparison of training sets with the target gene always excluded, including a size-matched control and a base-rate correction, so that gains are not attributable to more rows or to a prevalence shift. (iii) Paired, residue-clustered bootstrap intervals for every comparison.
+
+\section{Data}
+\textbf{Labels.} Missense single-nucleotide variants in \textit{BRCA1}, \textit{BRCA2}, \textit{PALB2}, \textit{ATM} and \textit{CHEK2} with ClinVar review status of at least two stars give 801 labeled variants. \textbf{Features.} Scores from dbNSFP 5.4a \citep{liu2020dbnsfp}; the ``predictors'' setting stacks REVEL \citep{ioannidis2016revel}, AlphaMissense \citep{cheng2023alphamissense} and ESM1b \citep{brandes2023esm1b}.
+
+\textbf{External functional sets.}
+\begin{center}\small
+\begin{tabular}{llrr}\toprule
+Set & Assay & Variants & Loss-of-function rate\\\midrule
+\textit{BRCA1} & SGE \citep{findlay2018sge} & 1,917 & 0.230\\
+\textit{BRCA2} & SGE, strong labels \citep{sahu_brca2} & 4,163 & 0.121\\
+\textit{CHEK2} & yeast complementation \citep{chek2_dms} & 1,658 & 0.212\\\bottomrule
+\end{tabular}
+\end{center}
+ClinVar agreement with the functional labels is 0.988 for \textit{BRCA1} and 0.982 for \textit{BRCA2} (CHEK2 has only three labeled ClinVar overlaps). \todo{one sentence on how CHEK2 labels were derived: S5 HiQ set, score below 0.5, single-nucleotide-reachable changes, canonical transcript ENST00000404276}
+
+\section{Methods}
+\textbf{Training sets.} The target gene is never used in any form. \emph{A}: ClinVar labels of the other genes (793 variants for CHEK2). \emph{Plain}: A plus $n$ functional labels from the other sets, drawn class-stratified. \emph{Only}: $n$ functional labels without ClinVar. At $n=793$, \emph{Only} has the same number of rows as A, which is the size-matched control. \textbf{Models.} LightGBM \citep{ke2017lightgbm} on the predictors setting, Platt-scaled \citep{platt1999}; five training redraws. \textbf{Base-rate control.} A's Platt logits are shifted so their mean matches the target's loss-of-function rate (a label-free oracle). \textbf{Inference.} Differences are computed on the same target variants; whole residues are resampled (500 resamples) and metric differences are averaged over redraws within each resample. \textbf{Reference.} AlphaMissense AUPRC on the same variants. All metrics: AUPRC, Brier score, ECE \citep{guo2017calibration}.
+
+\section{Results}
+\textbf{ClinVar is a poor guide to functional performance.} Leave-one-gene-out AUPRC inside ClinVar is 0.97, against 0.34 to 0.57 on the external sets. \todo{add the table of per-gene external results from results/ for BRCA1 and BRCA2}
+
+\textbf{Functional labels repair calibration on CHEK2 (Fig.~\ref{fig:paired}).} At 793 labels, functional-only training lowers Brier by 0.192 (95\% CI 0.167 to 0.216) and ECE by 0.274 (0.246 to 0.298) relative to A. Against A with its base rate corrected, the gains are 0.114 (0.095 to 0.132) in Brier and 0.184 (0.159 to 0.204) in ECE, so the benefit is more than a prevalence fix; the base-rate shift alone accounts for about 40\% of the Brier gain. Adding ClinVar rows to functional labels makes calibration worse at the same size (Brier +0.061, ECE +0.104; Fig.~\ref{fig:curve}), consistent with ClinVar's label distribution differing from the target's. \todo{check ClinVar pathogenic fraction in labeled.csv against 0.212 before stating this as the mechanism}
+
+\textbf{Ranking improves modestly.} The AUPRC gain of functional-only training over A is +0.031 (95\% CI $-$0.001 to +0.063) at 793 labels, and +0.042 (0.002 to 0.076) at 1{,}600. Functional-trained models are comparable to AlphaMissense ($-$0.017, $-$0.057 to +0.030); A is also not significantly different ($-$0.048, $-$0.096 to +0.011). With very few labels (100), functional-only training ranks worse than A.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig1_curve.pdf}
+\caption{Brier score and AUPRC on CHEK2 as the number of functional labels from \textit{BRCA1} and \textit{BRCA2} grows. Bands show the standard deviation over five training redraws.}\label{fig:curve}\end{figure}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig2_paired.pdf}
+\caption{Paired differences (functional-only minus the comparator) with 95\% residue-clustered bootstrap intervals, CHEK2 target.}\label{fig:paired}\end{figure}
+\begin{figure}[t]\centering
+\includegraphics[width=0.5\linewidth]{figures/fig3_calibration.pdf}
+\caption{Reliability diagram on CHEK2 for ClinVar-only training and ClinVar plus \textit{BRCA1/2} functional labels. \todo{regenerate from real predictions}}\label{fig:cal}\end{figure}
+
+\section{Limitations}
+The CHEK2 analysis is exploratory: the primary configuration was chosen after the first run, and CHEK2 is one gene assayed in yeast. The bootstrap intervals do not include training-run variance beyond the five redraws. Training size is partly confounded with label type, which the size-matched control addresses only at one size. \todo{confirmatory fourth gene (licence check for PALB2) and the per-seed sign check}
+
+\section{Conclusion}
+Functional labels from a different gene's assay improve calibration of ClinVar-trained classifiers beyond a base-rate correction and give ranking comparable to AlphaMissense. If confirmed on a further gene, pooling functional labels across genes is a practical route to better-calibrated variant evidence.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}
