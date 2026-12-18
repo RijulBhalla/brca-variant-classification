@@ -28,3 +28,6 @@ data/raw/
 data/vus.csv
 data/**/dbnsfp*_raw.tsv
 data/**/dbnsfp*_region.tsv
+FinalReport.pdf
+project.ipynb
+project.html
