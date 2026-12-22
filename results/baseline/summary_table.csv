@@ -1,0 +1,37 @@
+split,heldout,calibration,auprc_lo,auprc_hi,params,n,n_pathogenic,auprc,auroc,mcc,brier,ece,model,setting,prevalence,auprc_minus_prevalence,small_n_flag
+leave-one-gene-out,ATM,raw,0.984,1.0,"{'num_leaves': 8, 'n_estimators': 300}",108,75,0.993,0.984,0.765,0.074,0.095,lgbm,predictors,0.694,0.299,
+leave-one-gene-out,ATM,platt,0.984,1.0,"{'num_leaves': 8, 'n_estimators': 300}",108,75,0.993,0.984,0.8,0.09,0.133,lgbm,predictors,0.694,0.299,
+leave-one-gene-out,ATM,isotonic,0.962,0.994,"{'num_leaves': 8, 'n_estimators': 300}",108,75,0.98,0.965,0.774,0.095,0.124,lgbm,predictors,0.694,0.286,
+leave-one-gene-out,BRCA1,raw,0.964,0.994,"{'num_leaves': 8, 'n_estimators': 300}",352,163,0.981,0.984,0.903,0.042,0.036,lgbm,predictors,0.463,0.517,
+leave-one-gene-out,BRCA1,platt,0.964,0.994,"{'num_leaves': 8, 'n_estimators': 300}",352,163,0.981,0.984,0.903,0.04,0.029,lgbm,predictors,0.463,0.517,
+leave-one-gene-out,BRCA1,isotonic,0.928,0.984,"{'num_leaves': 8, 'n_estimators': 300}",352,163,0.958,0.976,0.888,0.047,0.032,lgbm,predictors,0.463,0.495,
+leave-one-gene-out,BRCA2,raw,0.964,0.992,"{'num_leaves': 8, 'n_estimators': 300}",315,100,0.981,0.991,0.895,0.039,0.037,lgbm,predictors,0.317,0.663,
+leave-one-gene-out,BRCA2,platt,0.964,0.992,"{'num_leaves': 8, 'n_estimators': 300}",315,100,0.981,0.991,0.882,0.038,0.034,lgbm,predictors,0.317,0.663,
+leave-one-gene-out,BRCA2,isotonic,0.92,0.979,"{'num_leaves': 8, 'n_estimators': 300}",315,100,0.953,0.973,0.891,0.037,0.029,lgbm,predictors,0.317,0.635,
+leave-one-gene-out,CHEK2,raw,1.0,1.0,"{'num_leaves': 8, 'n_estimators': 100}",8,6,1.0,1.0,1.0,0.042,0.153,lgbm,predictors,0.75,0.25,n<30: unreliable
+leave-one-gene-out,CHEK2,platt,1.0,1.0,"{'num_leaves': 8, 'n_estimators': 100}",8,6,1.0,1.0,1.0,0.042,0.156,lgbm,predictors,0.75,0.25,n<30: unreliable
+leave-one-gene-out,CHEK2,isotonic,1.0,1.0,"{'num_leaves': 8, 'n_estimators': 100}",8,6,1.0,1.0,1.0,0.023,0.127,lgbm,predictors,0.75,0.25,n<30: unreliable
+leave-one-gene-out,PALB2,raw,1.0,1.0,"{'num_leaves': 4, 'n_estimators': 100}",18,6,1.0,1.0,0.877,0.025,0.081,lgbm,predictors,0.333,0.667,n<30: unreliable
+leave-one-gene-out,PALB2,platt,1.0,1.0,"{'num_leaves': 4, 'n_estimators': 100}",18,6,1.0,1.0,1.0,0.019,0.077,lgbm,predictors,0.333,0.667,n<30: unreliable
+leave-one-gene-out,PALB2,isotonic,1.0,1.0,"{'num_leaves': 4, 'n_estimators': 100}",18,6,1.0,1.0,1.0,0.012,0.069,lgbm,predictors,0.333,0.667,n<30: unreliable
+region-block,fold0,raw,0.981,1.0,"{'num_leaves': 16, 'n_estimators': 300}",163,71,0.993,0.994,0.938,0.028,0.031,lgbm,predictors,0.436,0.557,
+region-block,fold0,platt,0.981,1.0,"{'num_leaves': 16, 'n_estimators': 300}",163,71,0.993,0.994,0.881,0.047,0.061,lgbm,predictors,0.436,0.557,
+region-block,fold0,isotonic,0.909,0.996,"{'num_leaves': 16, 'n_estimators': 300}",163,71,0.961,0.979,0.838,0.054,0.065,lgbm,predictors,0.436,0.525,
+region-block,fold1,raw,0.969,0.998,"{'num_leaves': 4, 'n_estimators': 100}",161,70,0.985,0.989,0.894,0.045,0.052,lgbm,predictors,0.435,0.55,
+region-block,fold1,platt,0.969,0.998,"{'num_leaves': 4, 'n_estimators': 100}",161,70,0.985,0.989,0.877,0.043,0.05,lgbm,predictors,0.435,0.55,
+region-block,fold1,isotonic,0.878,0.994,"{'num_leaves': 4, 'n_estimators': 100}",161,70,0.937,0.973,0.891,0.042,0.034,lgbm,predictors,0.435,0.502,
+region-block,fold2,raw,0.986,1.0,"{'num_leaves': 8, 'n_estimators': 100}",159,70,0.994,0.995,0.937,0.025,0.031,lgbm,predictors,0.44,0.554,
+region-block,fold2,platt,0.986,1.0,"{'num_leaves': 8, 'n_estimators': 100}",159,70,0.994,0.995,0.924,0.025,0.027,lgbm,predictors,0.44,0.554,
+region-block,fold2,isotonic,0.966,0.997,"{'num_leaves': 8, 'n_estimators': 100}",159,70,0.983,0.989,0.924,0.033,0.022,lgbm,predictors,0.44,0.542,
+region-block,fold3,raw,0.975,0.998,"{'num_leaves': 8, 'n_estimators': 100}",159,70,0.989,0.99,0.9,0.035,0.041,lgbm,predictors,0.44,0.549,
+region-block,fold3,platt,0.975,0.998,"{'num_leaves': 8, 'n_estimators': 100}",159,70,0.989,0.99,0.9,0.039,0.036,lgbm,predictors,0.44,0.549,
+region-block,fold3,isotonic,0.887,0.99,"{'num_leaves': 8, 'n_estimators': 100}",159,70,0.948,0.973,0.9,0.041,0.043,lgbm,predictors,0.44,0.508,
+region-block,fold4,raw,0.953,0.994,"{'num_leaves': 4, 'n_estimators': 100}",159,69,0.977,0.983,0.846,0.055,0.052,lgbm,predictors,0.434,0.543,
+region-block,fold4,platt,0.953,0.994,"{'num_leaves': 4, 'n_estimators': 100}",159,69,0.977,0.983,0.846,0.064,0.072,lgbm,predictors,0.434,0.543,
+region-block,fold4,isotonic,0.833,0.967,"{'num_leaves': 4, 'n_estimators': 100}",159,69,0.905,0.946,0.898,0.066,0.082,lgbm,predictors,0.434,0.471,
+leave-one-gene-out,POOLED,raw,0.967,0.988,,801,350,0.978,0.983,0.886,0.045,0.034,,,0.437,0.542,
+leave-one-gene-out,POOLED,platt,0.968,0.988,,801,350,0.979,0.984,0.888,0.046,0.024,,,0.437,0.542,
+leave-one-gene-out,POOLED,isotonic,0.941,0.977,,801,350,0.961,0.973,0.881,0.049,0.027,,,0.437,0.524,
+region-block,POOLED,raw,0.977,0.992,,801,350,0.986,0.988,0.901,0.038,0.019,,,0.437,0.549,
+region-block,POOLED,platt,0.971,0.99,,801,350,0.982,0.986,0.884,0.044,0.028,,,0.437,0.545,
+region-block,POOLED,isotonic,0.919,0.967,,801,350,0.946,0.971,0.888,0.047,0.044,,,0.437,0.509,
