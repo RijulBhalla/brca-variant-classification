@@ -1,10 +1,10 @@
-"""Prepare the Sahu et al. BRCA2 DNA-binding-domain saturation genome editing (SGE) data as a second
+"""Prepare the Huang et al. BRCA2 DNA-binding-domain saturation genome editing (SGE) data as a second
 external test set (a gene the model never sees).
 
 Input: the supplementary workbook (Table S3: 'MAVE functional scores and functional categories of
 6959 BRCA2 DBD SNVs'; GRCh38 coordinates are given, so no liftover is needed).
 
-  python src/prepare_brca2.py --sahu data/raw/41586_2024_8388_MOESM3_ESM.xlsx --labeled data/labeled.csv ^
+  python src/prepare_brca2.py --huang data/raw/41586_2024_8388_MOESM3_ESM.xlsx --labeled data/labeled.csv ^
       --vus data/vus.csv --out-dir data [--labels all|strong]
 Then annotate with the existing scripts (same private dbNSFP link as before):
   python src/fetch_dbnsfp.py --url "%DBNSFP_URL%" --tbi data/raw/dbNSFP5.4a_grch38.gz.tbi ^
@@ -32,7 +32,7 @@ ONE2THREE = dict(A="Ala", R="Arg", N="Asn", D="Asp", C="Cys", Q="Gln", E="Glu", 
 
 def main(a):
     os.makedirs(a.out_dir, exist_ok=True)
-    d = pd.read_excel(a.sahu, sheet_name="Table S3", header=1)
+    d = pd.read_excel(a.huang, sheet_name="Table S3", header=1)
     d.columns = [str(c).strip() for c in d.columns]
     need = ["Chrom", "REF", "ALT", "GRCh38Location", "EventType", "Amino acid change (p.)",
             "Functional category", "Model based functional score", "Subdomain"]
@@ -79,7 +79,7 @@ def main(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--sahu", required=True)
+    ap.add_argument("--huang", required=True)
     ap.add_argument("--labeled", required=True)
     ap.add_argument("--vus", required=True)
     ap.add_argument("--out-dir", default="data")

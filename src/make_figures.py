@@ -119,7 +119,7 @@ def fig_external(ctx, v2, v2p, b2, b2p):
     if v2 is not None and v2p is not None:
         panels.append(("BRCA1 (Findlay SGE)",) + external_rows(v2, v2p, "brca1"))
     if b2 is not None and b2p is not None:
-        panels.append(("BRCA2 (Sahu SGE)",) + external_rows(b2, b2p, "brca2"))
+        panels.append(("BRCA2 (Huang SGE)",) + external_rows(b2, b2p, "brca2"))
     if not panels:
         return
     model = ctx.a.model
@@ -160,7 +160,7 @@ def fig_reliability(ctx, v2pred, b2pred):
         sets.append(("BRCA1 (Findlay SGE)", d))
     if b2pred is not None:
         d = b2pred[(b2pred["scheme"] == "A_clinvar_other_genes") & (b2pred["setting"] == "independent") & (b2pred["model"] == ctx.a.model)]
-        sets.append(("BRCA2 (Sahu SGE)", d))
+        sets.append(("BRCA2 (Huang SGE)", d))
     sets = [(t, d) for t, d in sets if len(d)]
     if not sets:
         return

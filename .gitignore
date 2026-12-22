@@ -39,3 +39,5 @@ paper/main.fls
 paper/main.out
 paper/main.pdf
 results/chek2/chek2_predictions.csv
+fix_attribution.py
+*.bak

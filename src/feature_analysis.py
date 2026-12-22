@@ -9,7 +9,7 @@ Usage (same inputs as eval_brca2.py):
 Three evaluation targets, always trained on ClinVar labels of OTHER genes (the target gene is unseen):
   clinvar_logo   leave-one-gene-out on ClinVar (mean per-gene AUPRC over the five genes)
   brca1_sge      train on ClinVar BRCA2/PALB2/ATM/CHEK2, test on Findlay BRCA1 SGE labels
-  brca2_sge      train on ClinVar BRCA1/PALB2/ATM/CHEK2, test on Sahu BRCA2 SGE labels
+  brca2_sge      train on ClinVar BRCA1/PALB2/ATM/CHEK2, test on Huang BRCA2 SGE labels
 Feature groups: substitution (amino-acid change), conservation, allele_freq, predictors (REVEL/AlphaMissense/ESM1b).
 
 Experiments (--only f1,f2,f3,f4,f5 to run a subset):

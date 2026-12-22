@@ -1,4 +1,4 @@
-"""Second external test: a gene the model has never seen (BRCA2, Sahu et al. DNA-binding-domain SGE).
+"""Second external test: a gene the model has never seen (BRCA2, Huang et al. DNA-binding-domain SGE).
 
 Usage (after prepare_brca2.py and annotating the BRCA2 variants):
   python src/eval_brca2.py --labeled data/labeled.csv --annotations data/annotations.csv ^
