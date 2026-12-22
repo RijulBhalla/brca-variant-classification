@@ -31,3 +31,11 @@ data/**/dbnsfp*_region.tsv
 FinalReport.pdf
 project.ipynb
 project.html
+paper/main.aux
+paper/main.bbl
+paper/main.blg
+paper/main.fdb_latexmk
+paper/main.fls
+paper/main.out
+paper/main.pdf
+results/chek2/chek2_predictions.csv

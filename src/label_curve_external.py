@@ -19,6 +19,7 @@ Reported per n: AUPRC, AUROC, Brier, ECE of Platt-calibrated probabilities (mean
 AlphaMissense reference AUPRC on the same variants, and <tag>_size_matched.csv comparing A, only(n=len(base)) and
 plain(n=len(base)) at the same number of functional labels.
 Also <tag>_paired.csv: residue-clustered paired bootstrap of only/plain vs A, A with a base-rate shift, and AlphaMissense.
+Columns seeds_same_sign / n_seeds / rule_met implement the plan's rule: interval excludes 0 AND the sign holds in every seed.
 Outputs: <tag>_runs.csv, <tag>_summary.csv, <tag>_reference.csv, <tag>_size_matched.csv, <tag>_fig.png/.pdf."""
 
 import argparse
@@ -166,9 +167,11 @@ def main(a):
                 return float(np.mean([metric(name, Y[ix], f1[q][ix]) - metric(name, Y[ix], f2[q][ix]) for q in rr]))
             allix = np.arange(len(Y))
             full = one(allix)
-            sd = float(np.std([one(allix, q) for q in range(k)])) if k > 1 else 0.0
+            per_seed = [one(allix, q) for q in range(k)]
+            sd = float(np.std(per_seed)) if k > 1 else 0.0
+            same = int(sum(np.sign(v) == np.sign(full) for v in per_seed))   # seeds whose difference has the pooled sign
             d = np.array([one(ix) for ix in boots]); d = d[np.isfinite(d)]
-            return full, float(np.quantile(d, 0.025)), float(np.quantile(d, 0.975)), float(np.mean(d < 0)), sd
+            return full, float(np.quantile(d, 0.025)), float(np.quantile(d, 0.975)), float(np.mean(d < 0)), sd, same, k
 
         psizes = sorted({n for n in (a.paired_sizes or [100, len(base), 1600]) if n in sizes})
         prow = []
@@ -183,9 +186,11 @@ def main(a):
 
                 def add(cmp_, n, f1, f2, metrics, mask=None):
                     for mt in metrics:
-                        d0, lo, hi, pn, sd = diff(f1, f2, mt, mask)
+                        d0, lo, hi, pn, sd, same, k = diff(f1, f2, mt, mask)
                         prow.append({"setting": s, "model": m, "n_sge": n, "comparison": cmp_, "metric": mt,
                                      "diff": d0, "lo": lo, "hi": hi, "frac_boot_negative": pn, "sd_repeats": sd,
+                                     "seeds_same_sign": same, "n_seeds": k,
+                                     "rule_met": bool((lo > 0 or hi < 0) and same == k),
                                      "n_test": int(len(Y) if mask is None else mask.sum())})
                 for n in psizes:
                     for mode in ("only", "plain"):

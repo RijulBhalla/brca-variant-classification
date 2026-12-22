@@ -39,7 +39,7 @@ def fig_curve(a, out):
     fig, axes = plt.subplots(1, 2, figsize=(6.6, 2.5))
     for ax, col, lab in zip(axes, ("brier", "auprc"), ("Brier score (lower is better)", "AUPRC")):
         for mode, name in (("plain", "ClinVar + functional labels"), ("only", "Functional labels only")):
-            g = S[(S["mode"] == mode) & (S["n_sge"] > 0)].sort_values("n_sge")
+            g = S[(S["mode"] == mode) & (S["n_sge"] > 0) & ~S["n_sge"].isin(a.drop_n)].sort_values("n_sge")
             if mode == "only":
                 g = g[g["n_sge"] >= a.min_only]  # a handful of labels gives a constant prediction
             sd = g[f"{col}_sd"].fillna(0)
@@ -49,7 +49,13 @@ def fig_curve(a, out):
         if col == "auprc":
             ax.axhline(ref, color="k", ls=":", lw=1, label="AlphaMissense")
         ax.set_xscale("log"); ax.set_xlabel("Functional labels from other genes (n)"); ax.set_ylabel(lab)
-    axes[0].legend(frameon=False, loc="upper right")
+        ax.margins(y=0.12)
+    h, l = [], []
+    for ax in axes:
+        for hh, ll in zip(*ax.get_legend_handles_labels()):
+            if ll not in l:
+                h.append(hh); l.append(ll)
+    fig.legend(h, l, frameon=False, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.1))
     fig.tight_layout(); save(fig, out, "fig1_curve")
 
 
@@ -62,7 +68,7 @@ def fig_paired(a, out):
             ("Minus A, base rate corrected", f"only(n={n}) - A+prior_shift"),
             ("Minus ClinVar + functional, same n", f"only(n={n}) - plain(n={n})"),
             ("Minus AlphaMissense", f"only(n={n}) - AlphaMissense")]
-    fig, axes = plt.subplots(1, 3, figsize=(6.8, 2.2), sharey=True, gridspec_kw={"wspace": 0.12})
+    fig, axes = plt.subplots(1, 3, figsize=(6.8, 2.2), sharey=True, gridspec_kw={"wspace": 0.3})
     for ax, mt, ttl in zip(axes, ("brier", "ece", "auprc"),
                            ("Brier (lower is better)", "ECE (lower is better)", "AUPRC (higher is better)")):
         for i, (_, cmp_) in enumerate(rows):
@@ -73,6 +79,7 @@ def fig_paired(a, out):
             ax.errorbar(g["diff"], -i, xerr=[[g["diff"] - g["lo"]], [g["hi"] - g["diff"]]], fmt="o", ms=3,
                         color=COL["only"], capsize=2, lw=1.1)
         ax.axvline(0, color="k", lw=0.7); ax.set_title(ttl); ax.set_xlabel("Paired difference")
+        ax.xaxis.set_major_locator(plt.MaxNLocator(3))
     axes[0].set_yticks(-np.arange(len(rows))); axes[0].set_yticklabels([r[0] for r in rows])
     fig.suptitle(f"Functional-only training ({n} labels) on CHEK2; 95% residue-clustered bootstrap", fontsize=8, y=1.03)
     save(fig, out, "fig2_paired")
@@ -84,7 +91,7 @@ def fig_calibration(a, out):
         print("skipped Figure 3: needs", path); return
     D = pd.read_csv(path, usecols=["repeat", "scheme", "setting", "model", "variant_key", "label", "p_platt"])
     D = D[(D["setting"] == a.setting) & (D["model"] == a.model)]
-    fig, ax = plt.subplots(figsize=(3.2, 3.0))
+    fig, ax = plt.subplots(figsize=(3.2, 3.3))
     ax.plot([0, 1], [0, 1], color="k", lw=0.7, ls=":")
     for sch, lab, c in (("A_clinvar_other_genes", "ClinVar only (A)", COL["A"]),
                         ("B_plus_all", "ClinVar + BRCA1/2 functional labels", COL["plain"])):
@@ -98,7 +105,7 @@ def fig_calibration(a, out):
                                           include_groups=False).sum()) / len(g))
         ax.plot(x, y, marker="o", ms=3, lw=1.2, color=c, label=f"{lab} (ECE {ece:.2f})")
     ax.set_xlabel("Predicted probability of loss of function"); ax.set_ylabel("Observed fraction")
-    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.legend(frameon=False, loc="upper left", fontsize=6)
+    ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.18), fontsize=6.5)
     fig.tight_layout(); save(fig, out, "fig3_calibration")
 
 
@@ -108,6 +115,8 @@ if __name__ == "__main__":
     ap.add_argument("--setting", default="predictors")
     ap.add_argument("--model", default="lgbm")
     ap.add_argument("--n", type=int, default=None, help="functional-label count for Figure 2 (default: the middle paired size)")
+    ap.add_argument("--drop-n", type=int, nargs="*", default=[800],
+                    help="grid sizes left out of Figure 1 because they sit next to the ClinVar-base size (default 800)")
     ap.add_argument("--min-only", type=int, default=100, help="smallest n shown for functional-only training")
     a = ap.parse_args()
     out = f"{a.root}/paper/figures"

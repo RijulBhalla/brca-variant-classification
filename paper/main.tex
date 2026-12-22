@@ -1,10 +1,12 @@
 \documentclass[10pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{graphicx,booktabs,amsmath,hyperref,xcolor,natbib}
+\hypersetup{hidelinks}
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \title{Functional labels from other genes repair the calibration of ClinVar-trained missense classifiers}
 \author{Rijul Singh Bhalla\\\small University of California, Irvine}
 \date{Draft \today}
+\setlength{\textfloatsep}{10pt}\setlength{\floatsep}{8pt}
 \begin{document}
 \maketitle
 
@@ -37,19 +39,20 @@ ClinVar agreement with the functional labels is 0.988 for \textit{BRCA1} and 0.9
 \section{Results}
 \textbf{ClinVar is a poor guide to functional performance.} Leave-one-gene-out AUPRC inside ClinVar is 0.97, against 0.34 to 0.57 on the external sets. \todo{add the table of per-gene external results from results/ for BRCA1 and BRCA2}
 
-\textbf{Functional labels repair calibration on CHEK2 (Fig.~\ref{fig:paired}).} At 793 labels, functional-only training lowers Brier by 0.192 (95\% CI 0.167 to 0.216) and ECE by 0.274 (0.246 to 0.298) relative to A. Against A with its base rate corrected, the gains are 0.114 (0.095 to 0.132) in Brier and 0.184 (0.159 to 0.204) in ECE, so the benefit is more than a prevalence fix; the base-rate shift alone accounts for about 40\% of the Brier gain. Adding ClinVar rows to functional labels makes calibration worse at the same size (Brier +0.061, ECE +0.104; Fig.~\ref{fig:curve}), consistent with ClinVar's label distribution differing from the target's. \todo{check ClinVar pathogenic fraction in labeled.csv against 0.212 before stating this as the mechanism}
+\textbf{Functional labels repair calibration on CHEK2 (Fig.~\ref{fig:paired}).} At 793 labels, functional-only training lowers Brier by 0.192 (95\% CI 0.167 to 0.216) and ECE by 0.274 (0.246 to 0.298) relative to A. Against A with its base rate corrected, the gains are 0.114 (0.095 to 0.132) in Brier and 0.184 (0.159 to 0.204) in ECE, so the benefit is more than a prevalence fix; the base-rate shift alone accounts for about 40\% of the Brier gain. Adding ClinVar rows to functional labels makes calibration worse at the same size (Brier +0.061, ECE +0.104; Fig.~\ref{fig:curve}), consistent with ClinVar's label distribution differing from the target's. The reliability diagram shows the mechanism of the gain: ClinVar-only predictions run well above the observed loss-of-function fraction across most of the probability range, and adding functional labels moves the curve toward the diagonal (Fig.~\ref{fig:cal}). \todo{check ClinVar pathogenic fraction in labeled.csv against 0.212 before stating this as the mechanism}
 
 \textbf{Ranking improves modestly.} The AUPRC gain of functional-only training over A is +0.031 (95\% CI $-$0.001 to +0.063) at 793 labels, and +0.042 (0.002 to 0.076) at 1{,}600. Functional-trained models are comparable to AlphaMissense ($-$0.017, $-$0.057 to +0.030); A is also not significantly different ($-$0.048, $-$0.096 to +0.011). With very few labels (100), functional-only training ranks worse than A.
 
-\begin{figure}[t]\centering
+\begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth]{figures/fig1_curve.pdf}
 \caption{Brier score and AUPRC on CHEK2 as the number of functional labels from \textit{BRCA1} and \textit{BRCA2} grows. Bands show the standard deviation over five training redraws.}\label{fig:curve}\end{figure}
-\begin{figure}[t]\centering
+\begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth]{figures/fig2_paired.pdf}
 \caption{Paired differences (functional-only minus the comparator) with 95\% residue-clustered bootstrap intervals, CHEK2 target.}\label{fig:paired}\end{figure}
-\begin{figure}[t]\centering
-\includegraphics[width=0.5\linewidth]{figures/fig3_calibration.pdf}
-\caption{Reliability diagram on CHEK2 for ClinVar-only training and ClinVar plus \textit{BRCA1/2} functional labels. \todo{regenerate from real predictions}}\label{fig:cal}\end{figure}
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.42\linewidth]{figures/fig3_calibration.pdf}
+\caption{Reliability diagram on CHEK2 for ClinVar-only training and ClinVar plus \textit{BRCA1/2} functional labels. }\label{fig:cal}\end{figure}
 
 \section{Limitations}
 The CHEK2 analysis is exploratory: the primary configuration was chosen after the first run, and CHEK2 is one gene assayed in yeast. The bootstrap intervals do not include training-run variance beyond the five redraws. Training size is partly confounded with label type, which the size-matched control addresses only at one size. \todo{confirmatory fourth gene (licence check for PALB2) and the per-seed sign check}
