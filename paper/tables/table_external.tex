@@ -5,6 +5,7 @@ Target & $n$ & Prevalence & \multicolumn{1}{c}{ClinVar AUPRC} & \multicolumn{3}{
 \textit{BRCA1} & 1,917 & 0.230 & 0.98 & 0.710 $\pm$ 0.002 & 0.262 & 0.311 & 0.775\\
 \textit{BRCA2} & 4,163 & 0.121 & 0.98 & 0.495 $\pm$ 0.018 & 0.299 & 0.355 & 0.553\\
 \textit{CHEK2} & 1,658 & 0.212 & 1.00$^\ast$ & 0.587 $\pm$ 0.016 & 0.324 & 0.361 & 0.635\\
+\textit{PALB2} & 1,511 & 0.068 & 1.00$^\ast$ & 0.447 $\pm$ 0.028 & 0.242 & 0.325 & 0.466\\
 \bottomrule\end{tabular}
 \caption{ClinVar-trained models inside ClinVar and on independent functional data. ``ClinVar AUPRC'' is the leave-one-gene-out AUPRC on ClinVar labels of the target gene ($^\ast$: fewer than 30 labeled variants, unreliable). The A columns are the mean $\pm$ s.d. over five training seeds of the model trained on ClinVar labels of the other genes (predictors setting, LightGBM, Platt calibration). AlphaMissense scores are missing for 9 BRCA1 variants; its AUPRC is on the remaining 1,908.}\label{tab:external}
 \end{table}

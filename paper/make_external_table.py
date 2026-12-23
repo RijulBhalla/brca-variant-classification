@@ -11,7 +11,7 @@ import os
 
 import pandas as pd
 
-TARGETS = [("BRCA1", "findlay"), ("BRCA2", "brca2"), ("CHEK2", "chek2")]
+TARGETS = [("BRCA1", "findlay"), ("BRCA2", "brca2"), ("CHEK2", "chek2"), ("PALB2", "palb2")]
 
 
 def fmt(x, d=3):

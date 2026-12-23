@@ -10,7 +10,7 @@ import os
 
 import pandas as pd
 
-TARGETS = [("BRCA1", "findlay"), ("BRCA2", "brca2"), ("CHEK2", "chek2")]
+TARGETS = [("BRCA1", "findlay"), ("BRCA2", "brca2"), ("CHEK2", "chek2"), ("PALB2", "palb2")]
 ROWS = [  # (label, comparison template, metric)
     ("Brier", "Func.-only $-$ A (ClinVar-only)", "only(n={n}) - A", "brier"),
     ("", "Func.-only $-$ A, base-rate corrected", "only(n={n}) - A+prior_shift", "brier"),
@@ -38,7 +38,7 @@ def main(a):
         sizes[name] = ns[len(ns) // 2]
         data[name] = P
     lines = [r"\begin{table}[t]\centering\scriptsize", r"\setlength{\tabcolsep}{2pt}",
-             r"\begin{tabular}{llccc}\toprule",
+             r"\resizebox{\linewidth}{!}{\begin{tabular}{llcccc}\toprule",
              "Metric & Comparison & " + " & ".join(f"\\textit{{{n}}} ($n={sizes[n]}$)" for n, _ in TARGETS) + r"\\\midrule"]
     for i, (metric_lbl, cmp_lbl, tmpl, mt) in enumerate(ROWS):
         cells = []
@@ -54,8 +54,8 @@ def main(a):
         if i in (3, 6):
             lines.append(r"\midrule")
         lines.append(f"{metric_lbl} & {cmp_lbl} & " + " & ".join(cells) + r"\\")
-    lines += [r"\bottomrule\end{tabular}",
-              r"\caption{Paired differences (first minus second) with 95\% residue-clustered bootstrap intervals, for the named target, using $n$ functional labels from the other two sets (equal to the number of ClinVar rows in A; ``Func.'' = functional labels). Lower is better for Brier and ECE, higher for AUPRC. $^\dagger$: the interval excludes 0 and the sign holds in all five training seeds.}\label{tab:main}",
+    lines += [r"\bottomrule\end{tabular}}",
+              r"\caption{Paired differences (first minus second) with 95\% residue-clustered bootstrap intervals, for the named target, using $n$ functional labels from the other sets (equal to the number of ClinVar rows in A; ``Func.'' = functional labels). Lower is better for Brier and ECE, higher for AUPRC. $^\dagger$: the interval excludes 0 and the sign holds in all five training seeds.}\label{tab:main}",
               r"\end{table}"]
     os.makedirs(f"{a.root}/paper/tables", exist_ok=True)
     out = f"{a.root}/paper/tables/table_main.tex"

@@ -1,18 +1,18 @@
 \begin{table}[t]\centering\scriptsize
 \setlength{\tabcolsep}{2pt}
-\begin{tabular}{llccc}\toprule
-Metric & Comparison & \textit{BRCA1} ($n=449$) & \textit{BRCA2} ($n=486$) & \textit{CHEK2} ($n=793$)\\\midrule
-Brier & Func.-only $-$ A (ClinVar-only) & $-$0.151 ($-$0.181, $-$0.119)$^\dagger$ & $-$0.222 ($-$0.241, $-$0.205)$^\dagger$ & $-$0.192 ($-$0.216, $-$0.167)$^\dagger$\\
- & Func.-only $-$ A, base-rate corrected & $-$0.096 ($-$0.122, $-$0.068)$^\dagger$ & $-$0.093 ($-$0.105, $-$0.081)$^\dagger$ & $-$0.114 ($-$0.132, $-$0.095)$^\dagger$\\
- & Func.-only $-$ ClinVar + func. & 0.015 (0.003, 0.028)$^\dagger$ & $-$0.022 ($-$0.029, $-$0.015) & $-$0.061 ($-$0.075, $-$0.048)$^\dagger$\\
+\resizebox{\linewidth}{!}{\begin{tabular}{llcccc}\toprule
+Metric & Comparison & \textit{BRCA1} ($n=449$) & \textit{BRCA2} ($n=486$) & \textit{CHEK2} ($n=793$) & \textit{PALB2} ($n=783$)\\\midrule
+Brier & Func.-only $-$ A (ClinVar-only) & $-$0.151 ($-$0.181, $-$0.119)$^\dagger$ & $-$0.222 ($-$0.241, $-$0.205)$^\dagger$ & $-$0.192 ($-$0.216, $-$0.167)$^\dagger$ & $-$0.189 ($-$0.216, $-$0.164)$^\dagger$\\
+ & Func.-only $-$ A, base-rate corrected & $-$0.096 ($-$0.122, $-$0.068)$^\dagger$ & $-$0.093 ($-$0.105, $-$0.081)$^\dagger$ & $-$0.114 ($-$0.132, $-$0.095)$^\dagger$ & $-$0.044 ($-$0.057, $-$0.032)$^\dagger$\\
+ & Func.-only $-$ ClinVar + func. & 0.015 (0.003, 0.028)$^\dagger$ & $-$0.022 ($-$0.029, $-$0.015) & $-$0.061 ($-$0.075, $-$0.048)$^\dagger$ & $-$0.006 ($-$0.012, 0.000)\\
 \midrule
-ECE & Func.-only $-$ A (ClinVar-only) & $-$0.236 ($-$0.276, $-$0.189)$^\dagger$ & $-$0.311 ($-$0.327, $-$0.290)$^\dagger$ & $-$0.274 ($-$0.298, $-$0.246)$^\dagger$\\
- & Func.-only $-$ A, base-rate corrected & $-$0.162 ($-$0.201, $-$0.117)$^\dagger$ & $-$0.144 ($-$0.157, $-$0.128)$^\dagger$ & $-$0.184 ($-$0.204, $-$0.159)$^\dagger$\\
- & Func.-only $-$ ClinVar + func. & 0.024 ($-$0.009, 0.051) & $-$0.062 ($-$0.072, $-$0.048)$^\dagger$ & $-$0.104 ($-$0.118, $-$0.085)$^\dagger$\\
+ECE & Func.-only $-$ A (ClinVar-only) & $-$0.236 ($-$0.276, $-$0.189)$^\dagger$ & $-$0.311 ($-$0.327, $-$0.290)$^\dagger$ & $-$0.274 ($-$0.298, $-$0.246)$^\dagger$ & $-$0.248 ($-$0.274, $-$0.220)$^\dagger$\\
+ & Func.-only $-$ A, base-rate corrected & $-$0.162 ($-$0.201, $-$0.117)$^\dagger$ & $-$0.144 ($-$0.157, $-$0.128)$^\dagger$ & $-$0.184 ($-$0.204, $-$0.159)$^\dagger$ & $-$0.047 ($-$0.062, $-$0.028)\\
+ & Func.-only $-$ ClinVar + func. & 0.024 ($-$0.009, 0.051) & $-$0.062 ($-$0.072, $-$0.048)$^\dagger$ & $-$0.104 ($-$0.118, $-$0.085)$^\dagger$ & $-$0.001 ($-$0.011, 0.012)\\
 \midrule
-AUPRC & Func.-only $-$ A (ClinVar-only) & 0.047 (0.006, 0.079)$^\dagger$ & 0.090 (0.053, 0.119)$^\dagger$ & 0.031 ($-$0.001, 0.063)\\
- & Func.-only $-$ AlphaMissense & $-$0.015 ($-$0.048, 0.026) & 0.032 ($-$0.000, 0.064) & $-$0.017 ($-$0.057, 0.030)\\
- & ClinVar-only (A) $-$ AlphaMissense & $-$0.068 ($-$0.102, $-$0.026)$^\dagger$ & $-$0.058 ($-$0.107, $-$0.002)$^\dagger$ & $-$0.048 ($-$0.096, 0.011)\\
-\bottomrule\end{tabular}
-\caption{Paired differences (first minus second) with 95\% residue-clustered bootstrap intervals, for the named target, using $n$ functional labels from the other two sets (equal to the number of ClinVar rows in A; ``Func.'' = functional labels). Lower is better for Brier and ECE, higher for AUPRC. $^\dagger$: the interval excludes 0 and the sign holds in all five training seeds.}\label{tab:main}
+AUPRC & Func.-only $-$ A (ClinVar-only) & 0.047 (0.006, 0.079)$^\dagger$ & 0.090 (0.053, 0.119)$^\dagger$ & 0.031 ($-$0.001, 0.063) & 0.058 ($-$0.007, 0.120)\\
+ & Func.-only $-$ AlphaMissense & $-$0.015 ($-$0.048, 0.026) & 0.032 ($-$0.000, 0.064) & $-$0.017 ($-$0.057, 0.030) & 0.040 ($-$0.045, 0.100)\\
+ & ClinVar-only (A) $-$ AlphaMissense & $-$0.068 ($-$0.102, $-$0.026)$^\dagger$ & $-$0.058 ($-$0.107, $-$0.002)$^\dagger$ & $-$0.048 ($-$0.096, 0.011) & $-$0.018 ($-$0.120, 0.061)\\
+\bottomrule\end{tabular}}
+\caption{Paired differences (first minus second) with 95\% residue-clustered bootstrap intervals, for the named target, using $n$ functional labels from the other sets (equal to the number of ClinVar rows in A; ``Func.'' = functional labels). Lower is better for Brier and ECE, higher for AUPRC. $^\dagger$: the interval excludes 0 and the sign holds in all five training seeds.}\label{tab:main}
 \end{table}
