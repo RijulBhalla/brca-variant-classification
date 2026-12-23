@@ -41,3 +41,48 @@ paper/main.pdf
 results/chek2/chek2_predictions.csv
 fix_attribution.py
 *.bak
+
+# course submission (preserved at tag v1.0-course-submission)
+FinalReport.pdf
+project.html
+project.ipynb
+
+# one-off patch scripts and scratch diagnostics
+fix_attribution.py
+fix_paths.py
+src/diagnose_chek2.py
+src/peek_chek2.py
+
+# editor and tool noise
+.vscode/
+.ipynb_checkpoints/
+.github/modernize/
+__pycache__/
+*.pyc
+*.bak
+
+# raw and licensed data
+data/raw/
+data/dbnsfp_*.tsv
+data/vus.csv
+
+# notebook scratch and per-machine output
+_quick/
+results/provenance.json
+
+# large or regenerable results
+results/chek2/chek2_predictions.csv
+results/baseline/*
+!results/baseline/summary_table.csv
+!results/baseline/baseline_metrics.csv
+
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/main.pdf

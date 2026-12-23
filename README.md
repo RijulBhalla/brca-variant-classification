@@ -1,120 +1,140 @@
-# Gene-aware classification of rare germline missense variants in breast cancer genes
+# Functional labels and the calibration of ClinVar-trained missense classifiers
 
-CS 184A/284A, Fall 2026. Rijul Singh Bhalla.
+Rijul Singh Bhalla. Started as the CS 184A/284A project (Fall 2026); continued independently since 2026-12-15 as a research project, with a workshop paper as the target.
 
-Classifies rare missense variants in BRCA1, BRCA2, PALB2, ATM and CHEK2 (ClinVar labels, dbNSFP 5.4a features) with grouped evaluation, calibration and selective prediction, and tests the models on two independent saturation-genome-editing (SGE) datasets: BRCA1 (Findlay et al. 2018) and BRCA2 (Sahu et al.).
+**Claim.** Classifiers of rare missense variants in breast-cancer genes (BRCA1, BRCA2, PALB2, ATM, CHEK2; ClinVar labels, dbNSFP 5.4a features) look excellent inside ClinVar (pooled leave-one-gene-out AUPRC 0.98) but are badly calibrated on a new gene's functional data. Adding functional labels from *other* genes' assays repairs calibration beyond a base-rate correction on BRCA1, BRCA2 and CHEK2. Ranking gains are established on BRCA1 and BRCA2 but not CHEK2, and no functional-label model is distinguishable from AlphaMissense at the ClinVar base size. The target gene's own labels are never used.
 
-Run every script from the `project/` directory, for example `python src/robustness.py --help`. All scripts in `src/` import each other by plain module name, so keep them together in that one folder.
+Status: working paper (`paper/main.tex`). The analysis configuration was chosen after the first CHEK2 run, and the three target analyses share labels, so results are exploratory. A confirmatory fourth gene (PALB2) is planned; its protocol is fixed in `docs/analysis_plan.md` before it is run.
 
-## Files in project/
-
-| File | Description |
-|---|---|
-| `README.md` | This file. |
-| `project.ipynb` | Demonstration notebook (runs in under 1 minute on the sample data in `data/`). |
-| `project.html` | The same notebook with all outputs shown. |
-| `FinalReport.pdf` | The final report (also submitted separately). |
-
-## data/ (sample data, 5 MB or less in total)
-
-| File | Description |
-|---|---|
-| `data/labeled.csv` | The 801 ClinVar-labeled missense variants (review status of 2 stars or more) with gene, position, amino acids and label. |
-| `data/annotations.csv` | dbNSFP annotations (conservation, allele frequency, REVEL, AlphaMissense, ESM1b) for the ClinVar variants. |
-| `data/findlay_variants.csv` | BRCA1 SGE test variants with functional labels (Findlay et al. 2018). |
-| `data/annotations_findlay.csv` | dbNSFP annotations for the BRCA1 SGE variants. |
-| `data/brca2_variants.csv` | BRCA2 SGE test variants with functional labels (Sahu et al.). |
-| `data/annotations_brca2.csv` | dbNSFP annotations for the BRCA2 SGE variants. |
-| `data/chek2_variants.csv` | CHEK2 yeast-complementation test variants with functional labels (third external set; prepared, evaluation pending). |
-| `data/annotations_chek2.csv` | dbNSFP annotations for the CHEK2 test variants. |
-| `data/results/` | Small result files used by the report and notebook (`rb_main.csv`, `ea_top_errors.csv`, `lc_summary.csv`, `table_*.csv`). |
-
-Large raw downloads are not included. Put them in `data/raw/` (ignored by git; see "Data sources" below).
-
-## src/ (all code)
-
-**Data preparation (scrapes, downloads and reshapes public data; written with AI assistance)**
-
-| File | Description |
-|---|---|
-| `src/curate_clinvar.py` | Filters the ClinVar `variant_summary` file to single-nucleotide missense variants in the five genes and builds the labeled set (`labeled.csv`) and the VUS set. |
-| `src/list_dbnsfp_columns.py` | Lists the column names of the dbNSFP file by reading only its header. |
-| `src/fetch_dbnsfp.py` | Fetches the dbNSFP rows for our variants with tabix range requests (no full download); `--region` mode fetches every row of a gene region. |
-| `src/prepare_annotations.py` | Turns the raw dbNSFP rows into `annotations.csv`, one row per variant, matching transcripts by protein change. |
-| `src/add_extra_scores.py` | Turns raw dbNSFP rows for 16 extra score columns into `annotations_extra.csv`. |
-| `src/prepare_findlay.py` | Converts the Findlay et al. 2018 BRCA1 SGE supplement into the external test table. |
-| `src/prepare_brca2.py` | Converts the Sahu et al. BRCA2 SGE supplement into the second external test table (all classes or `--labels strong`). |
-| `src/prepare_chek2.py` | Converts the CHK2 yeast-complementation map (tables S5 and S6) into a third external test table, mapping single-nucleotide changes to GRCh38 through dbNSFP's canonical transcript. |
-| `src/make_synthetic.py` | Generates small synthetic data used only to smoke-test the scripts. |
-
-**Core modeling (features, splits, models, calibration, metrics)**
-
-| File | Description |
-|---|---|
-| `src/features.py` | Builds substitution, conservation, allele-frequency and published-predictor features. |
-| `src/splits.py` | Grouped splits: leave-one-gene-out and region-block. |
-| `src/modeling.py` | Shared model code: feature builder, logistic regression, LightGBM, MLP, nested-CV tuning, annotation loading. |
-| `src/calibrate.py` | Platt scaling and isotonic regression. |
-| `src/evaluate.py` | AUPRC, AUROC, MCC, Brier score, ECE, bootstrap intervals and selective-prediction curves. |
-| `src/run_baseline.py` | Driver for the baseline run: splits, models, calibration and metrics on the ClinVar set. |
-| `src/run_ablations.py` | Runs every feature ablation and model, and builds the summary tables. |
-| `src/score_published.py` | Scores REVEL, AlphaMissense and ESM1b directly on the same variants. |
-| `src/score_vus.py` | Scores the ClinVar VUS set with a model trained on the labeled variants. |
-
-**External validation and follow-up experiments**
-
-| File | Description |
-|---|---|
-| `src/eval_brca1.py` | Trains on the other genes and tests on the BRCA1 SGE data. |
-| `src/eval_brca2.py` | Tests on BRCA2 SGE, a gene never seen in training, under training schemes A, B and C. |
-| `src/eval_reverse.py` | Reverse direction: ClinVar plus BRCA2 editing labels, tested on BRCA1. |
-| `src/research_v2.py` | Round 2: why performance drops outside ClinVar, region-held-out SGE folds, in-domain labels. |
-| `src/recalibration_curve.py` | How many local labels are needed to repair calibration (Platt refit on 10 to 400 labels). |
-| `src/feature_analysis.py` | Number versus composition of features: random subsets, forward selection, PCA, data size, 16 extra scores. |
-| `src/label_learning_curve.py` | Learning curve: how many editing labels from another gene are needed. |
-| `src/selective_external.py` | Selective prediction and confidence reliability on the external sets. |
-| `src/error_analysis.py` | Where and on which substitutions the model fails (regions, domains, substitution types, top errors). |
-| `src/robustness.py` | Protein-change-collapsed paired bootstrap against AlphaMissense, subgroup intervals and seed variability. |
-
-**Outputs (written with AI assistance)**
-
-| File | Description |
-|---|---|
-| `src/make_figures.py` | Builds the paper figures and tables (`fig_*.png/pdf`, `table_*.csv`) from the result files. |
-| `src/make_report.py` | Assembles the run reports from the result files. |
-
-## Typical run order (from project/)
+## Quick start
 
 ```
-python src/curate_clinvar.py ...           # labels
-python src/fetch_dbnsfp.py ...             # annotations (needs the dbNSFP file or network)
+pip install -r requirements.txt jupyter
+jupyter notebook reproduce_paper.ipynb
+```
+
+`reproduce_paper.ipynb` lays out the methodology as a timeline and re-creates every number in the paper. It has three modes (set `MODE` in its first code cell):
+
+| Mode | What it does | Time |
+|---|---|---|
+| `read` (default) | Loads the saved results in `results/`, rebuilds the paper tables and figures, checks the numbers against the paper | seconds |
+| `quick` | Re-runs every stage with small settings into `_quick/` (does not touch `results/`; numbers differ from the paper; add `_quick/` to `.gitignore`) | minutes |
+| `full` | Re-runs every stage with the paper's settings into `results/` (needs `FORCE = True` to overwrite) | hours |
+
+Run everything from the project root (the folder containing `src/` and `data/`). All scripts in `src/` import each other by plain module name, so keep them together in that one folder.
+
+## Layout
+
+```
+README.md
+reproduce_paper.ipynb     methodology timeline + reproduction of all paper results
+requirements.txt
+docs/analysis_plan.md     question, fixed configuration, decision rules, status of evidence (export from the plan doc)
+paper/                    main.tex, references.bib, make_*.py, tables/, figures/
+src/                      all analysis code
+data/                     prepared inputs (see below); data/raw/ is not committed
+results/                  outputs of the runs used in the paper
+```
+
+The course submission (`FinalReport.pdf`, `project.ipynb`, `project.html`) is no longer on the main branch. It is preserved at the git tag `v1.0-course-submission` (`git checkout v1.0-course-submission`).
+
+## data/
+
+| File | Description |
+|---|---|
+| `labeled.csv` | The 801 ClinVar-labeled missense variants (review status of 2 stars or more): gene, position, amino acids, label. |
+| `annotations.csv` | dbNSFP annotations (conservation, allele frequency, REVEL, AlphaMissense, ESM1b) for those variants. |
+| `findlay_variants.csv`, `annotations_findlay.csv` | BRCA1 functional test set: saturation genome editing, Findlay et al., Nature 562:217 (2018). |
+| `brca2_variants.csv`, `annotations_brca2.csv` | BRCA2 functional test set: SGE in HAP1 cells, exons 15 to 26 (residues 2481 to 3186), strong pathogenic (502) and strong benign (3,661) tiers; Huang et al., Nature 638:528 (2025). |
+| `chek2_variants.csv`, `annotations_chek2.csv` | CHEK2 functional test set: yeast complementation, high-quality set, loss of function below 0.5; Gebbia et al., AJHG 111:2675 (2024). |
+
+Large raw downloads are not included. Put them in `data/raw/` (ignored by git). Expected layout: `variant_summary.txt.gz` (ClinVar snapshot of 25 Nov 2026), `NIHMS1501643-supplement-2.xlsx` (Findlay), `41586_2024_8388_MOESM3_ESM.xlsx` (Huang, Table S3), `mmc2.csv` and `mmc3.csv` (CHEK2 supplement tables S5 and S6), and `dbNSFP5.4a_grch38.gz.tbi` (index only; the dbNSFP data file is read over a private link kept in the `DBNSFP_URL` environment variable, never committed).
+
+## src/
+
+**Data preparation (run once; needs the raw downloads)**
+
+| File | Description |
+|---|---|
+| `curate_clinvar.py` | Filters ClinVar to single-nucleotide missense variants in the five genes and builds `labeled.csv` and the VUS set. |
+| `list_dbnsfp_columns.py` | Lists the dbNSFP column names by reading only the header. |
+| `fetch_dbnsfp.py` | Fetches dbNSFP rows for our variants with tabix range requests (`--region` fetches a whole gene region). |
+| `prepare_annotations.py` | Turns raw dbNSFP rows into `annotations.csv`, one row per variant. |
+| `add_extra_scores.py` | Adds 16 extra score columns (`annotations_extra.csv`). |
+| `prepare_findlay.py` | Findlay et al. supplement to the BRCA1 test table. |
+| `prepare_brca2.py` | Huang et al. supplement to the BRCA2 test table (`--labels strong` for the strong tiers). |
+| `prepare_chek2.py` | CHEK2 yeast-complementation map to the CHEK2 test table. |
+| `make_synthetic.py` | Synthetic data for smoke tests only. |
+
+**Core modeling**
+
+| File | Description |
+|---|---|
+| `features.py`, `modeling.py` | Feature builder, logistic regression, LightGBM, MLP, nested-CV tuning. |
+| `splits.py` | Grouped splits: leave-one-gene-out and region-block. |
+| `calibrate.py`, `evaluate.py` | Platt and isotonic calibration; AUPRC, AUROC, MCC, Brier, ECE, bootstrap intervals. |
+| `run_baseline.py`, `make_report.py` | ClinVar baseline and its summary table (`results/baseline/summary_table.csv`). |
+| `run_ablations.py`, `score_published.py`, `score_vus.py` | Feature ablations, published-predictor scores, VUS scoring. |
+
+**Functional-label analysis (the paper)**
+
+| File | Description |
+|---|---|
+| `eval_external.py` | Gene-agnostic external test: train on ClinVar labels of other genes, with or without functional labels from the other sets (schemes A, B, optional C); recalibration; paired comparisons. Writes `results/chek2/`, which feeds Figure 3. |
+| `label_curve_external.py` | The learning curve: `plain`, `only` and `upweight` schemes, the size-matched control, the base-rate comparator `A+prior_shift`, the residue-clustered paired bootstrap, and the pre-specified rule (`rule_met`). One run per target; writes `results/<tag>_curve/`. |
+
+**Course-project analyses (kept for reference)**
+
+`eval_brca1.py`, `eval_brca2.py`, `eval_reverse.py`, `research_v2.py` (in-gene, region-held-out SGE folds), `recalibration_curve.py`, `feature_analysis.py`, `label_learning_curve.py`, `selective_external.py`, `error_analysis.py`, `robustness.py`, `src/make_figures.py` (course figures and tables).
+
+## paper/
+
+| File | Description |
+|---|---|
+| `main.tex`, `references.bib` | The manuscript. |
+| `make_tables.py` | Main paired table (`tables/table_main.tex`) from the three `*_paired.csv` files. |
+| `make_external_table.py` | Table 1, in-ClinVar versus external performance (`tables/table_external.tex`). Takes `--logo results/baseline/summary_table.csv`. |
+| `make_figures.py` | Figures 1 to 3 (`figures/`). Not the same file as `src/make_figures.py`. |
+
+Build: `python paper/make_tables.py`, `python paper/make_external_table.py --logo results/baseline/summary_table.csv`, `python paper/make_figures.py`, then `cd paper && latexmk -pdf main.tex`.
+
+## Run order (from the project root)
+
+```
+# 0. data preparation (once)
+python src/curate_clinvar.py ...
+python src/fetch_dbnsfp.py ...
 python src/prepare_annotations.py ...
-python src/run_baseline.py ...             # Section 5.1 to 5.3
-python src/run_ablations.py ...            # Section 5.2
-python src/prepare_findlay.py ...          # external data
+python src/prepare_findlay.py ...
 python src/prepare_brca2.py --labels strong ...
-python src/prepare_chek2.py ...            # third external set (data prepared; evaluation pending)
-python src/eval_brca1.py ...               # Section 5.4
-python src/eval_brca2.py ...               # Section 5.7
-python src/eval_reverse.py ...
-python src/research_v2.py ...              # Section 5.5
-python src/recalibration_curve.py ...      # Section 5.6
-python src/feature_analysis.py ...         # Section 5.8
-python src/label_learning_curve.py ...     # Section 5.9
-python src/selective_external.py ...       # Section 5.10
-python src/error_analysis.py ...           # Section 5.10
-python src/robustness.py ...               # Table 2 and Appendix
-python src/make_figures.py ...             # figures and tables
+python src/prepare_chek2.py ...
+
+# 1. ClinVar baseline
+python src/run_baseline.py --labeled data/labeled.csv --setting predictors --model lgbm --out results/baseline
+python src/make_report.py --results results/baseline
+
+# 2. functional-label runs, one per target (findlay = BRCA1)
+python src/label_curve_external.py --labeled data/labeled.csv --annotations data/annotations.csv \
+    --sge findlay=data/findlay_variants.csv,data/annotations_findlay.csv \
+          brca2=data/brca2_variants.csv,data/annotations_brca2.csv \
+          chek2=data/chek2_variants.csv,data/annotations_chek2.csv \
+    --target chek2 --tag chek2 --out results/chek2_curve --models lgbm --settings predictors
+python src/eval_external.py ... --target chek2 --out results/chek2 --models lgbm --settings predictors --repeats 5
+
+# 3. tables, figures, paper (see paper/ above)
 ```
 
-Each script prints its full usage with `--help`.
+Each script prints its full usage with `--help`. On Windows `cmd`, put each command on one line (or use `^` for line continuation). The notebook runs all of this for you, in the right order, without shell syntax differences.
 
-## Data sources (not included; download size too large)
+## Licences and data provenance
 
-- ClinVar `variant_summary.txt.gz` (GRCh38): https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/
-- dbNSFP 5.4a (GRCh38) and its `.tbi` index: https://www.dbnsfp.org
-- Findlay et al. 2018 supplementary table (BRCA1 SGE), Nature 562:217-222.
-- Sahu et al. supplementary table (BRCA2 SGE).
-- CHK2 missense variant effect map (yeast complementation), tables S5 (`mmc2.csv`) and S6 (`mmc3.csv`) from the article's supplement: https://pmc.ncbi.nlm.nih.gov/articles/PMC11639082/ (also MaveDB `urn:mavedb:00001205-a-1`). Check each dataset's licence before redistributing it.
+| Data | Licence | Note |
+|---|---|---|
+| ClinVar | public domain | |
+| dbNSFP 5.4a | academic licence | access link kept in `DBNSFP_URL`; never commit it |
+| Findlay et al. 2018 (BRCA1) | not verified | treat derived tables as not redistributable |
+| Huang et al. 2025 (BRCA2) | CC BY-NC-ND 4.0 | derived tables such as `brca2_variants.csv` must not be redistributed publicly |
+| Gebbia et al. 2024 (CHEK2) | CC BY 4.0 | may be shared with attribution |
+| Boonen et al. 2026 (PALB2, planned) | CC BY-NC-ND 4.0 | same restriction as BRCA2 |
 
-Expected layout of `data/raw/` (not committed): `variant_summary.txt.gz` (ClinVar snapshot of 25 Nov 2026), `NIHMS1501643-supplement-2.xlsx` (Findlay), `41586_2024_8388_MOESM3_ESM.xlsx` (Sahu), `mmc2.csv`, `mmc3.csv` (CHK2) and `dbNSFP5.4a_grch38.gz.tbi` (index; the dbNSFP data file itself is read over a private link, kept in the `DBNSFP_URL` environment variable).
+Keep the repository private until these are settled for the files in `data/`.
